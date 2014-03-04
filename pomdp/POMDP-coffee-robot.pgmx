@@ -1,0 +1,1485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="POMDP">
+    <Variables>
+      <Variable name="User has coffee [0]" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="182" y="45" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Robot is wet [0]" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="185" y="152" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="dry" />
+          <State name="sprinkled" />
+          <State name="drenched" />
+        </States>
+      </Variable>
+      <Variable name="Robot has coffee [0]" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="184" y="98" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Robot has umbrella [0]" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="187" y="268" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Robot's location [0]" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="185" y="329" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="shop" />
+          <State name="office" />
+        </States>
+      </Variable>
+      <Variable name="Raining outside [0]" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="184" y="208" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="light" />
+          <State name="heavy" />
+        </States>
+      </Variable>
+      <Variable name="Battery state [0]" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="189" y="392" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="dead" />
+          <State name="low" />
+          <State name="high" />
+        </States>
+      </Variable>
+      <Variable name="User has coffee [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="703" y="45" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Robot is wet [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="697" y="147" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="dry" />
+          <State name="sprinkled" />
+          <State name="drenched" />
+        </States>
+      </Variable>
+      <Variable name="Robot has coffee [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="712" y="96" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Raining outside [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="707" y="206" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="light" />
+          <State name="heavy" />
+        </States>
+      </Variable>
+      <Variable name="Robot has umbrella [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="715" y="265" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Robot's location [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="705" y="339" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="shop" />
+          <State name="office" />
+        </States>
+      </Variable>
+      <Variable name="Battery state [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="701" y="392" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="dead" />
+          <State name="low" />
+          <State name="high" />
+        </States>
+      </Variable>
+      <Variable name="Charge observed [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="907" y="426" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="zero" />
+          <State name="one" />
+          <State name="two" />
+        </States>
+      </Variable>
+      <Variable name="Wet pavement [1]" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="922" y="236" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="dry" />
+          <State name="wet" />
+        </States>
+      </Variable>
+      <Variable name="Action [0]" timeSlice="0" type="finiteStates" role="decision">
+        <Coordinates x="350" y="452" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="nothing" />
+          <State name="measurewet" />
+          <State name="move" />
+          <State name="deliver coffee" />
+          <State name="get umbrella" />
+          <State name="buy carefully" />
+          <State name="buy fast" />
+          <State name="recharge" />
+          <State name="dry off" />
+        </States>
+      </Variable>
+      <Variable name="Action [1]" timeSlice="1" type="finiteStates" role="decision">
+        <Coordinates x="933" y="486" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Reward for coffee [0]" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="552" y="482" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.0</Precision>
+        <States>
+          <State name="0" />
+        </States>
+      </Variable>
+      <Variable name="Cost of being wet [0]" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="508" y="527" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.0</Precision>
+        <States>
+          <State name="0" />
+        </States>
+      </Variable>
+      <Variable name="Cost of action [0]" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="329" y="513" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.0</Precision>
+        <States>
+          <State name="0" />
+        </States>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="User has coffee [0]" timeSlice="0" />
+        <Variable name="User has coffee [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="User has coffee [0]" timeSlice="0" />
+        <Variable name="Reward for coffee [0]" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot is wet [0]" timeSlice="0" />
+        <Variable name="Robot is wet [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot is wet [0]" timeSlice="0" />
+        <Variable name="Cost of being wet [0]" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot has coffee [0]" timeSlice="0" />
+        <Variable name="User has coffee [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot has coffee [0]" timeSlice="0" />
+        <Variable name="Robot is wet [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot has coffee [0]" timeSlice="0" />
+        <Variable name="Robot has coffee [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot has umbrella [0]" timeSlice="0" />
+        <Variable name="Robot is wet [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot has umbrella [0]" timeSlice="0" />
+        <Variable name="Robot has umbrella [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot's location [0]" timeSlice="0" />
+        <Variable name="User has coffee [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot's location [0]" timeSlice="0" />
+        <Variable name="Robot has coffee [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot's location [0]" timeSlice="0" />
+        <Variable name="Robot has umbrella [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot's location [0]" timeSlice="0" />
+        <Variable name="Robot's location [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot's location [0]" timeSlice="0" />
+        <Variable name="Battery state [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Robot's location [0]" timeSlice="0" />
+        <Variable name="Cost of action [0]" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Raining outside [0]" timeSlice="0" />
+        <Variable name="Robot is wet [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Raining outside [0]" timeSlice="0" />
+        <Variable name="Raining outside [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Battery state [0]" timeSlice="0" />
+        <Variable name="Robot's location [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Battery state [0]" timeSlice="0" />
+        <Variable name="Battery state [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Raining outside [1]" timeSlice="1" />
+        <Variable name="Wet pavement [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Battery state [1]" timeSlice="1" />
+        <Variable name="Charge observed [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Charge observed [1]" timeSlice="1" />
+        <Variable name="Action [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Wet pavement [1]" timeSlice="1" />
+        <Variable name="Action [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Action [0]" timeSlice="0" />
+        <Variable name="User has coffee [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Action [0]" timeSlice="0" />
+        <Variable name="Robot is wet [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Action [0]" timeSlice="0" />
+        <Variable name="Robot has coffee [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Action [0]" timeSlice="0" />
+        <Variable name="Robot has umbrella [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Action [0]" timeSlice="0" />
+        <Variable name="Robot's location [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Action [0]" timeSlice="0" />
+        <Variable name="Charge observed [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Action [0]" timeSlice="0" />
+        <Variable name="Wet pavement [1]" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Action [0]" timeSlice="0" />
+        <Variable name="Cost of action [0]" timeSlice="0" />
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="User has coffee [0]" timeSlice="0" />
+        </Variables>
+        <Values>1.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Robot is wet [0]" timeSlice="0" />
+        </Variables>
+        <Values>1.0 0.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Robot has coffee [0]" timeSlice="0" />
+        </Variables>
+        <Values>1.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Robot has umbrella [0]" timeSlice="0" />
+        </Variables>
+        <Values>1.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Robot's location [0]" timeSlice="0" />
+        </Variables>
+        <Values>0.0 1.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Raining outside [0]" timeSlice="0" />
+        </Variables>
+        <Values>0.3333333333 0.3333333333 0.3333333333</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Battery state [0]" timeSlice="0" />
+        </Variables>
+        <Values>0.0 0.0 1.0</Values>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="User has coffee [1]" timeSlice="1" />
+          <Variable name="User has coffee [0]" timeSlice="0" />
+          <Variable name="Robot has coffee [0]" timeSlice="0" />
+          <Variable name="Robot's location [0]" timeSlice="0" />
+          <Variable name="Action [0]" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Action [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="move" />
+              <State name="buy carefully" />
+              <State name="recharge" />
+              <State name="nothing" />
+              <State name="get umbrella" />
+              <State name="dry off" />
+              <State name="measurewet" />
+              <State name="buy fast" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="User has coffee [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="User has coffee [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>1.0 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="yes" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="User has coffee [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.1 0.9</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="deliver coffee" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="User has coffee [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="yes" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="User has coffee [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.9 0.1</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <TopVariable name="Robot has coffee [0]" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="no" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="User has coffee [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>1.0 0.0</Values>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="yes" />
+                        </States>
+                        <Potential type="Tree/ADD">
+                          <TopVariable name="Robot's location [0]" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="office" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="User has coffee [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.2 0.8</Values>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="shop" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="User has coffee [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>1.0 0.0</Values>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Robot is wet [1]" timeSlice="1" />
+          <Variable name="Robot is wet [0]" timeSlice="0" />
+          <Variable name="Robot has coffee [0]" timeSlice="0" />
+          <Variable name="Raining outside [0]" timeSlice="0" />
+          <Variable name="Robot has umbrella [0]" timeSlice="0" />
+          <Variable name="Action [0]" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Action [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="deliver coffee" />
+              <State name="recharge" />
+              <State name="nothing" />
+              <State name="get umbrella" />
+              <State name="measurewet" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot is wet [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="dry" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot is wet [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>1.0 0.0 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="sprinkled" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot is wet [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="drenched" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot is wet [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States />
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot is wet [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="drenched" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot is wet [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="sprinkled" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <TopVariable name="Raining outside [0]" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="heavy" />
+                        </States>
+                        <Potential type="Tree/ADD">
+                          <TopVariable name="Robot has umbrella [0]" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="yes" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="Robot is wet [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.0 0.9 0.1</Values>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="no" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="Robot is wet [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.0 0.1 0.9</Values>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States />
+                        <Potential type="Tree/ADD">
+                          <TopVariable name="Robot has umbrella [0]" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="yes" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="Robot is wet [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.0 0.95 0.05</Values>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="no" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="Robot is wet [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.0 0.7 0.3</Values>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="no" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot is wet [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>0.1 0.9 0.0</Values>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States />
+                  <Potential type="Tree/ADD">
+                    <TopVariable name="Raining outside [0]" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="heavy" />
+                        </States>
+                        <Potential type="Tree/ADD">
+                          <TopVariable name="Robot has umbrella [0]" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="yes" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="Robot is wet [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.8 0.1 0.1</Values>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="no" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="Robot is wet [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.0 0.1 0.9</Values>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States />
+                        <Potential type="Tree/ADD">
+                          <TopVariable name="Robot has umbrella [0]" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="yes" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="Robot is wet [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.95 0.05 0.0</Values>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="no" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="Robot is wet [1]" timeSlice="1" />
+                                </Variables>
+                                <Values>0.9 0.1 0.0</Values>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="no" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot is wet [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>0.9 0.1 0.0</Values>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Robot has coffee [1]" timeSlice="1" />
+          <Variable name="Robot has coffee [0]" timeSlice="0" />
+          <Variable name="Robot's location [0]" timeSlice="0" />
+          <Variable name="Action [0]" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Action [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="nothing" />
+              <State name="measurewet" />
+              <State name="move" />
+              <State name="get umbrella" />
+              <State name="recharge" />
+              <State name="dry off" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot has coffee [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot has coffee [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>1.0 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="yes" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot has coffee [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="deliver coffee" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot has coffee [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot has coffee [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>1.0 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="yes" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <TopVariable name="Robot's location [0]" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="shop" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot has coffee [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>0.2 0.8</Values>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="office" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot has coffee [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>0.9 0.1</Values>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="buy carefully" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot has coffee [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <TopVariable name="Robot's location [0]" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="shop" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot has coffee [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>0.0 1.0</Values>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="office" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot has coffee [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>1.0 0.0</Values>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="yes" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot has coffee [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="buy fast" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot has coffee [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <TopVariable name="Robot's location [0]" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="shop" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot has coffee [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>0.1 0.9</Values>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="office" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot has coffee [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>1.0 0.0</Values>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="yes" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot has coffee [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Raining outside [1]" timeSlice="1" />
+          <Variable name="Raining outside [0]" timeSlice="0" />
+        </Variables>
+        <Values>0.9 0.1 0.0 0.1 0.8 0.1 0.0 0.1 0.9</Values>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Robot has umbrella [1]" timeSlice="1" />
+          <Variable name="Robot has umbrella [0]" timeSlice="0" />
+          <Variable name="Robot's location [0]" timeSlice="0" />
+          <Variable name="Action [0]" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Action [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="nothing" />
+              <State name="measurewet" />
+              <State name="move" />
+              <State name="deliver coffee" />
+              <State name="buy carefully" />
+              <State name="buy fast" />
+              <State name="recharge" />
+              <State name="dry off" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot has umbrella [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot has umbrella [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>1.0 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="yes" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot has umbrella [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="get umbrella" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot has umbrella [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <TopVariable name="Robot's location [0]" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="shop" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot has umbrella [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>1.0 0.0</Values>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="office" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot has umbrella [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>0.1 0.9</Values>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="yes" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot has umbrella [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Robot's location [1]" timeSlice="1" />
+          <Variable name="Robot's location [0]" timeSlice="0" />
+          <Variable name="Battery state [0]" timeSlice="0" />
+          <Variable name="Action [0]" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Action [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="nothing" />
+              <State name="measurewet" />
+              <State name="deliver coffee" />
+              <State name="get umbrella" />
+              <State name="buy carefully" />
+              <State name="buy fast" />
+              <State name="recharge" />
+              <State name="dry off" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Robot's location [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="shop" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot's location [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>1.0 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="office" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot's location [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="move" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Battery state [0]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="dead" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <TopVariable name="Robot's location [0]" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="shop" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot's location [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>1.0 0.0</Values>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="office" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="Robot's location [1]" timeSlice="1" />
+                          </Variables>
+                          <Values>0.0 1.0</Values>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="low" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot's location [1]" timeSlice="1" />
+                      <Variable name="Robot's location [0]" timeSlice="0" />
+                    </Variables>
+                    <Values>0.1 0.9 0.9 0.1</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="high" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Robot's location [1]" timeSlice="1" />
+                      <Variable name="Robot's location [0]" timeSlice="0" />
+                    </Variables>
+                    <Values>0.1 0.9 0.9 0.1</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Battery state [1]" timeSlice="1" />
+          <Variable name="Robot's location [0]" timeSlice="0" />
+          <Variable name="Battery state [0]" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Battery state [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="dead" />
+            </States>
+            <Potential type="Table">
+              <Variables>
+                <Variable name="Battery state [1]" timeSlice="1" />
+              </Variables>
+              <Values>1.0 0.0 0.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="low" />
+            </States>
+            <Potential type="Table">
+              <Variables>
+                <Variable name="Battery state [1]" timeSlice="1" />
+              </Variables>
+              <Values>0.2 0.8 0.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="high" />
+            </States>
+            <Potential type="Table">
+              <Variables>
+                <Variable name="Battery state [1]" timeSlice="1" />
+              </Variables>
+              <Values>0.0 0.01 0.99</Values>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Charge observed [1]" timeSlice="1" />
+          <Variable name="Battery state [1]" timeSlice="1" />
+          <Variable name="Action [0]" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Action [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="nothing" />
+              <State name="measurewet" />
+              <State name="move" />
+              <State name="deliver coffee" />
+              <State name="get umbrella" />
+              <State name="buy carefully" />
+              <State name="buy fast" />
+              <State name="recharge" />
+              <State name="dry off" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Battery state [1]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="dead" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Charge observed [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>1.0 0.0 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="low" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Charge observed [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.1 0.9 0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="high" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Charge observed [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 0.2 0.8</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Wet pavement [1]" timeSlice="1" />
+          <Variable name="Action [0]" timeSlice="0" />
+          <Variable name="Raining outside [1]" timeSlice="1" />
+        </Variables>
+        <TopVariable name="Action [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="nothing" />
+              <State name="move" />
+              <State name="deliver coffee" />
+              <State name="get umbrella" />
+              <State name="buy carefully" />
+              <State name="buy fast" />
+              <State name="recharge" />
+              <State name="dry off" />
+            </States>
+            <Potential type="Table">
+              <Variables>
+                <Variable name="Wet pavement [1]" timeSlice="1" />
+              </Variables>
+              <Values>0.5 0.5</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="measurewet" />
+            </States>
+            <Potential type="Tree/ADD">
+              <TopVariable name="Raining outside [1]" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="no" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Wet pavement [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.8 0.2</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="light" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Wet pavement [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="heavy" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Wet pavement [1]" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 1.0</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Reward for coffee [0]" timeSlice="0" />
+        <Variables>
+          <Variable name="User has coffee [0]" timeSlice="0" />
+        </Variables>
+        <Values>0.0 5.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost of being wet [0]" timeSlice="0" />
+        <Variables>
+          <Variable name="Robot is wet [0]" timeSlice="0" />
+        </Variables>
+        <Values>0.0 0.0 -3.0</Values>
+      </Potential>
+      <Potential type="Tree/ADD" role="utility">
+        <UtilityVariable name="Cost of action [0]" timeSlice="0" />
+        <Variables>
+          <Variable name="Action [0]" timeSlice="0" />
+          <Variable name="Robot's location [0]" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Action [0]" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="nothing" />
+              <State name="measurewet" />
+              <State name="deliver coffee" />
+              <State name="recharge" />
+              <State name="dry off" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="Cost of action [0]" timeSlice="0" />
+              <Values>0.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="move" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="Cost of action [0]" timeSlice="0" />
+              <Variables>
+                <Variable name="Robot's location [0]" timeSlice="0" />
+              </Variables>
+              <Values>0.1 0.2</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="get umbrella" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="Cost of action [0]" timeSlice="0" />
+              <Variables>
+                <Variable name="Robot's location [0]" timeSlice="0" />
+              </Variables>
+              <Values>0.0 1.6</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="buy carefully" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="Cost of action [0]" timeSlice="0" />
+              <Variables>
+                <Variable name="Robot's location [0]" timeSlice="0" />
+              </Variables>
+              <Values>0.3 0.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="buy fast" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="Cost of action [0]" timeSlice="0" />
+              <Variables>
+                <Variable name="Robot's location [0]" timeSlice="0" />
+              </Variables>
+              <Values>0.1 0.0</Values>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+    </Potentials>
+  </ProbNet>
+  <Evidence>
+    <EvidenceCase />
+    <EvidenceCase />
+  </Evidence>
+</ProbModelXML>
+

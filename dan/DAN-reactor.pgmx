@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="DAN">
+    <Variables>
+      <Variable name="Result of advanced reactor" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="459" y="321" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="success" />
+          <State name="limited accident" />
+          <State name="major accident" />
+        </States>
+      </Variable>
+      <Variable name="Result of test" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="273" y="143" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="bad" />
+          <State name="good" />
+          <State name="excellent" />
+        </States>
+      </Variable>
+      <Variable name="Result of conventional reactor" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="174" y="323" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="success" />
+          <State name="failure" />
+        </States>
+      </Variable>
+      <Variable name="Advanced reactor reliability" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="443" y="64" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="success" />
+          <State name="limited accident" />
+          <State name="major accident" />
+        </States>
+      </Variable>
+      <Variable name="Test decision" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="146" y="64" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="test" />
+          <State name="notest" />
+        </States>
+      </Variable>
+      <Variable name="Build decision" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="288" y="230" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="build advanced" />
+          <State name="build conventional" />
+          <State name="build none" />
+        </States>
+      </Variable>
+      <Variable name="Cost of test" type="numeric" role="utility" isInput="false">
+        <Coordinates x="99" y="141" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="0" />
+        </States>
+      </Variable>
+      <Variable name="Benefit of advanced reactor" type="numeric" role="utility" isInput="false">
+        <Coordinates x="459" y="397" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="0" />
+        </States>
+      </Variable>
+      <Variable name="Benefit of conventional reactor" type="numeric" role="utility" isInput="false">
+        <Coordinates x="174" y="395" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="5.0" />
+        </AdditionalProperties>
+        <Precision>0.01</Precision>
+        <States>
+          <State name="0" />
+        </States>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="Result of advanced reactor" />
+        <Variable name="Benefit of advanced reactor" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Result of test" />
+        <Variable name="Build decision" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Result of test" />
+            <Variable name="Build decision" />
+          </Variables>
+          <Values>0.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="Result of conventional reactor" />
+        <Variable name="Benefit of conventional reactor" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Advanced reactor reliability" />
+        <Variable name="Result of test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Advanced reactor reliability" />
+        <Variable name="Result of advanced reactor" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Test decision" />
+        <Variable name="Cost of test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Test decision" />
+        <Variable name="Result of test" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Test decision" />
+            <Variable name="Result of test" />
+          </Variables>
+          <Values>1.0 0.0 1.0 0.0 1.0 0.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="test" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Build decision" />
+        <Variable name="Result of advanced reactor" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Build decision" />
+            <Variable name="Result of advanced reactor" />
+          </Variables>
+          <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="build advanced" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Build decision" />
+        <Variable name="Result of conventional reactor" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Build decision" />
+            <Variable name="Result of conventional reactor" />
+          </Variables>
+          <Values>0.0 1.0 0.0 0.0 1.0 0.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="build conventional" />
+        </RevelationCondition>
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Result of advanced reactor" />
+          <Variable name="Build decision" />
+          <Variable name="Advanced reactor reliability" />
+        </Variables>
+        <Values>1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Result of test" />
+          <Variable name="Test decision" />
+          <Variable name="Advanced reactor reliability" />
+        </Variables>
+        <Values>0.3333333334 0.3333333333 0.3333333333 0.0 0.0 0.0 0.3333333337 0.333333333 0.3333333333 0.0 0.0 0.0 0.3333333334 0.3333333333 0.3333333333 0.0 0.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Result of conventional reactor" />
+          <Variable name="Build decision" />
+        </Variables>
+        <Values>0.0 0.0 0.98 0.02 0.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Advanced reactor reliability" />
+        </Variables>
+        <Values>0.3333333333 0.3333333333 0.3333333333</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost of test" />
+        <Variables>
+          <Variable name="Test decision" />
+        </Variables>
+        <Values>1.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Benefit of advanced reactor" />
+        <Variables>
+          <Variable name="Result of advanced reactor" />
+        </Variables>
+        <Values>12.0 -6.0 -10.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Benefit of conventional reactor" />
+        <Variables>
+          <Variable name="Result of conventional reactor" />
+        </Variables>
+        <Values>8.0 -4.0</Values>
+      </Potential>
+    </Potentials>
+    <AdditionalProperties />
+  </ProbNet>
+</ProbModelXML>
+

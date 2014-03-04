@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="DAN">
+    <Variables>
+      <Variable name="Urine test result" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="533" y="248" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Symptom" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="290" y="92" />
+        <Unit />
+        <AlwaysObserved />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="absent" />
+          <State name="present" />
+        </States>
+      </Variable>
+      <Variable name="Diabetes" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="387" y="42" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="absent" />
+          <State name="present" />
+        </States>
+      </Variable>
+      <Variable name="Blood test result" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="271" y="243" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Dec: Blood Test" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="172" y="160" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Dec: Urine test" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="573" y="161" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Therapy" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="305" y="364" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Cost of blood test" type="numeric" role="utility" isInput="false">
+        <Coordinates x="109" y="242" />
+        <Unit />
+        <Precision>0.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Cost of urine test" type="numeric" role="utility" isInput="false">
+        <Coordinates x="699" y="248" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Quality of life" type="numeric" role="utility" isInput="false">
+        <Coordinates x="418" y="427" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="Diabetes" />
+        <Variable name="Symptom" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Diabetes" />
+        <Variable name="Urine test result" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Diabetes" />
+        <Variable name="Blood test result" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Diabetes" />
+        <Variable name="Quality of life" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Blood Test" />
+        <Variable name="Blood test result" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec: Blood Test" />
+            <Variable name="Blood test result" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Blood Test" />
+        <Variable name="Therapy" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Blood Test" />
+        <Variable name="Cost of blood test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Urine test" />
+        <Variable name="Urine test result" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec: Urine test" />
+            <Variable name="Urine test result" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Urine test" />
+        <Variable name="Therapy" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Urine test" />
+        <Variable name="Cost of urine test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="Quality of life" />
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Urine test result" />
+          <Variable name="Dec: Urine test" />
+          <Variable name="Diabetes" />
+        </Variables>
+        <Values>0.0 0.0 0.99 0.01 0.0 0.0 0.03 0.97</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Symptom" />
+          <Variable name="Diabetes" />
+        </Variables>
+        <Values>0.999 0.001 0.15 0.85</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Diabetes" />
+        </Variables>
+        <Values>0.93 0.07</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Blood test result" />
+          <Variable name="Dec: Blood Test" />
+          <Variable name="Diabetes" />
+        </Variables>
+        <Values>0.0 0.0 0.98 0.02 0.0 0.0 0.04 0.96</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost of blood test" />
+        <Variables>
+          <Variable name="Dec: Blood Test" />
+        </Variables>
+        <Values>0.0 -50.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost of urine test" />
+        <Variables>
+          <Variable name="Dec: Urine test" />
+        </Variables>
+        <Values>0.0 -30.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Quality of life" />
+        <Variables>
+          <Variable name="Diabetes" />
+          <Variable name="Therapy" />
+        </Variables>
+        <Values>1000.0 300.0 900.0 800.0</Values>
+      </Potential>
+    </Potentials>
+    <AdditionalProperties />
+  </ProbNet>
+</ProbModelXML>
