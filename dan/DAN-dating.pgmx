@@ -4,6 +4,7 @@
     <Variables>
       <Variable name="Accept" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="262" y="345" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -12,6 +13,7 @@
       </Variable>
       <Variable name="ToDo" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="385" y="424" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="restaurant" />
@@ -20,6 +22,7 @@
       </Variable>
       <Variable name="LikesMe" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="180" y="463" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -28,6 +31,7 @@
       </Variable>
       <Variable name="TV" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="415" y="30" />
+        <Unit />
         <AlwaysObserved />
         <Precision>0.01</Precision>
         <States>
@@ -37,6 +41,7 @@
       </Variable>
       <Variable name="TVExp" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="581" y="73" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="negative" />
@@ -45,6 +50,7 @@
       </Variable>
       <Variable name="Club" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="578" y="154" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="negative" />
@@ -53,6 +59,7 @@
       </Variable>
       <Variable name="MeetFr" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="583" y="216" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="negative" />
@@ -61,6 +68,7 @@
       </Variable>
       <Variable name="NCExp" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="751" y="183" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="negative" />
@@ -69,6 +77,7 @@
       </Variable>
       <Variable name="mMood" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="648" y="308" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="bad" />
@@ -77,6 +86,7 @@
       </Variable>
       <Variable name="mExp" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="740" y="371" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="negative" />
@@ -85,6 +95,7 @@
       </Variable>
       <Variable name="rMood" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="648" y="433" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="bad" />
@@ -93,6 +104,7 @@
       </Variable>
       <Variable name="rExp" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="756" y="491" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="negative" />
@@ -101,6 +113,7 @@
       </Variable>
       <Variable name="Ask?" type="finiteStates" role="decision" isInput="false">
         <Coordinates x="117" y="237" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -109,6 +122,7 @@
       </Variable>
       <Variable name="NClub?" type="finiteStates" role="decision" isInput="false">
         <Coordinates x="370" y="176" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -117,6 +131,7 @@
       </Variable>
       <Variable name="Movie" type="finiteStates" role="decision" isInput="false">
         <Coordinates x="546" y="371" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="romantic" />
@@ -125,6 +140,7 @@
       </Variable>
       <Variable name="Rest" type="finiteStates" role="decision" isInput="false">
         <Coordinates x="541" y="491" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="cheap" />
@@ -132,31 +148,35 @@
         </States>
       </Variable>
       <Variable name="U TVExp" type="numeric" role="utility" isInput="false">
-        <Coordinates x="861" y="72" />
+        <Coordinates x="861" y="73" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="0" />
+          <State name="" />
         </States>
       </Variable>
       <Variable name="U NCExp" type="numeric" role="utility" isInput="false">
         <Coordinates x="864" y="181" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="0" />
+          <State name="" />
         </States>
       </Variable>
       <Variable name="U mExp" type="numeric" role="utility" isInput="false">
         <Coordinates x="863" y="371" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="0" />
+          <State name="" />
         </States>
       </Variable>
       <Variable name="U rExp" type="numeric" role="utility" isInput="false">
         <Coordinates x="870" y="491" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="0" />
+          <State name="" />
         </States>
       </Variable>
     </Variables>
@@ -260,12 +280,16 @@
             <Variable name="Ask?" />
             <Variable name="Accept" />
           </Variables>
-          <Values>1.0 1.0 0.0 1.0</Values>
+          <Values>0.0 1.0 0.0 1.0</Values>
         </Potential>
         <RevelationCondition>
           <State name="yes" />
           <State name="no" />
         </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Ask?" />
+        <Variable name="NClub?" />
       </Link>
       <Link directed="true">
         <Variable name="NClub?" />
@@ -338,10 +362,10 @@
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Accept" />
-          <Variable name="Ask?" />
           <Variable name="LikesMe" />
+          <Variable name="Ask?" />
         </Variables>
-        <Values>1.0 0.0 0.99 0.01 1.0 0.0 0.9 0.1</Values>
+        <Values>0.0 0.0 0.0 0.0 0.99 0.01 0.25 0.75</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
@@ -385,12 +409,12 @@
         <Values>0.0 0.0 0.16 0.84</Values>
       </Potential>
       <Potential type="ICIModel" role="conditionalProbability">
-        <Model>OR / MAX</Model>
         <Variables>
           <Variable name="NCExp" />
           <Variable name="MeetFr" />
           <Variable name="Club" />
         </Variables>
+        <Model>OR / MAX</Model>
         <Subpotentials>
           <Potential type="Table">
             <Variables>
@@ -476,4 +500,3 @@
     <AdditionalProperties />
   </ProbNet>
 </ProbModelXML>
-
