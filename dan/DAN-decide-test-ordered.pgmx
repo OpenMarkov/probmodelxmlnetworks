@@ -138,10 +138,10 @@
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Result of test" />
-          <Variable name="Do test?" />
           <Variable name="Disease" />
+          <Variable name="Do test?" />
         </Variables>
-        <Values>0.0 0.0 0.97 0.03 0.0 0.0 0.09 0.91</Values>
+        <Values>0.0 0.0 0.0 0.0 0.97 0.03 0.09 0.91</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Health state" />
