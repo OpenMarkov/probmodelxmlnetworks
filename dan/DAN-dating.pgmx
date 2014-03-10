@@ -290,6 +290,13 @@
       <Link directed="true">
         <Variable name="Ask?" />
         <Variable name="NClub?" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Ask?" />
+            <Variable name="NClub?" />
+          </Variables>
+          <Values>1.0 0.0 1.0 0.0</Values>
+        </Potential>
       </Link>
       <Link directed="true">
         <Variable name="NClub?" />
