@@ -3,10 +3,8 @@
   <ProbNet type="DAN">
     <Variables>
       <Variable name="Result of advanced reactor" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="459" y="321" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Coordinates x="472" y="321" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="success" />
@@ -15,10 +13,8 @@
         </States>
       </Variable>
       <Variable name="Result of test" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="273" y="143" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Coordinates x="310" y="146" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="bad" />
@@ -28,9 +24,7 @@
       </Variable>
       <Variable name="Result of conventional reactor" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="174" y="323" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="success" />
@@ -38,10 +32,8 @@
         </States>
       </Variable>
       <Variable name="Advanced reactor reliability" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="443" y="64" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Coordinates x="438" y="67" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="success" />
@@ -51,9 +43,7 @@
       </Variable>
       <Variable name="Test decision" type="finiteStates" role="decision" isInput="false">
         <Coordinates x="146" y="64" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="test" />
@@ -61,10 +51,8 @@
         </States>
       </Variable>
       <Variable name="Build decision" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="288" y="230" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Coordinates x="310" y="233" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="build advanced" />
@@ -74,32 +62,26 @@
       </Variable>
       <Variable name="Cost of test" type="numeric" role="utility" isInput="false">
         <Coordinates x="99" y="141" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="0" />
+          <State name="" />
         </States>
       </Variable>
       <Variable name="Benefit of advanced reactor" type="numeric" role="utility" isInput="false">
-        <Coordinates x="459" y="397" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Coordinates x="472" y="397" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="0" />
+          <State name="" />
         </States>
       </Variable>
       <Variable name="Benefit of conventional reactor" type="numeric" role="utility" isInput="false">
         <Coordinates x="174" y="395" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="5.0" />
-        </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="0" />
+          <State name="" />
         </States>
       </Variable>
     </Variables>
@@ -233,4 +215,3 @@
     <AdditionalProperties />
   </ProbNet>
 </ProbModelXML>
-
