@@ -129,6 +129,13 @@
       <Link directed="true">
         <Variable name="Dec: Blood Test" />
         <Variable name="Cost of blood test" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec: Blood Test" />
+            <Variable name="Cost of blood test" />
+          </Variables>
+          <Values>0.0 1.0</Values>
+        </Potential>
       </Link>
       <Link directed="true">
         <Variable name="Dec: Urine test" />
@@ -151,6 +158,13 @@
       <Link directed="true">
         <Variable name="Dec: Urine test" />
         <Variable name="Cost of urine test" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec: Urine test" />
+            <Variable name="Cost of urine test" />
+          </Variables>
+          <Values>0.0 1.0</Values>
+        </Potential>
       </Link>
       <Link directed="true">
         <Variable name="Therapy" />
@@ -182,10 +196,10 @@
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Blood test result" />
-          <Variable name="Dec: Blood Test" />
           <Variable name="Diabetes" />
+          <Variable name="Dec: Blood Test" />
         </Variables>
-        <Values>0.0 0.0 0.98 0.02 0.0 0.0 0.04 0.96</Values>
+        <Values>0.0 0.0 0.0 0.0 0.98 0.02 0.04 0.96</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Cost of blood test" />
