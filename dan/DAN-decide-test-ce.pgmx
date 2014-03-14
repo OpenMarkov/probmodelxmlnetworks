@@ -116,17 +116,6 @@
       </Link>
       <Link directed="true">
         <Variable name="Do test?" />
-        <Variable name="Cost of test" />
-        <Potential type="Table" role="linkRestriction">
-          <Variables>
-            <Variable name="Do test?" />
-            <Variable name="Cost of test" />
-          </Variables>
-          <Values>0.0 1.0</Values>
-        </Potential>
-      </Link>
-      <Link directed="true">
-        <Variable name="Do test?" />
         <Variable name="Result of test" />
         <Potential type="Table" role="linkRestriction">
           <Variables>
@@ -138,6 +127,10 @@
         <RevelationCondition>
           <State name="yes" />
         </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Do test?" />
+        <Variable name="Cost of test" />
       </Link>
     </Links>
     <Potentials>

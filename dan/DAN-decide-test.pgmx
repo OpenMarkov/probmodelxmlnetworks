@@ -70,7 +70,7 @@
         </States>
       </Variable>
       <Variable name="Cost of test" type="numeric" role="utility" isInput="false">
-        <Coordinates x="515" y="138" />
+        <Coordinates x="517" y="140" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -101,13 +101,6 @@
       <Link directed="true">
         <Variable name="Do test?" />
         <Variable name="Cost of test" />
-        <Potential type="Table" role="linkRestriction">
-          <Variables>
-            <Variable name="Do test?" />
-            <Variable name="Cost of test" />
-          </Variables>
-          <Values>0.0 1.0</Values>
-        </Potential>
       </Link>
       <Link directed="true">
         <Variable name="Do test?" />
