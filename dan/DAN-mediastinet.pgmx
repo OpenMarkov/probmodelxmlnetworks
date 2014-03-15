@@ -553,6 +553,10 @@
           </Variables>
           <Values>1.0 0.0 0.0 1.0 0.0 1.0</Values>
         </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+          <State name="no" />
+        </RevelationCondition>
       </Link>
       <Link directed="true">
         <Variable name="Dec:PET" />
