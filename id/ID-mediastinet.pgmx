@@ -40,7 +40,7 @@
         </States>
       </Variable>
       <Variable name="PET" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="610" y="143" />
+        <Coordinates x="601" y="132" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -103,7 +103,7 @@
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Decision_TBNA" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Dec:TBNA" type="finiteStates" role="decision" isInput="false">
         <Coordinates x="130" y="178" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -115,8 +115,8 @@
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Decision_PET" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="472" y="175" />
+      <Variable name="Dec:PET" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="475" y="173" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -127,7 +127,7 @@
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Decision_MED" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Dec:MED" type="finiteStates" role="decision" isInput="false">
         <Coordinates x="1135" y="58" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -139,8 +139,8 @@
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Decision_EBUS_EUS" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="869" y="137" />
+      <Variable name="Dec:EBUS-EUS" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="819" y="101" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -478,7 +478,7 @@
       </Link>
       <Link directed="true">
         <Variable name="CT_scan" />
-        <Variable name="Decision_TBNA" />
+        <Variable name="Dec:TBNA" />
       </Link>
       <Link directed="true">
         <Variable name="CT_scan" />
@@ -502,11 +502,11 @@
       </Link>
       <Link directed="true">
         <Variable name="TBNA" />
-        <Variable name="Decision_PET" />
+        <Variable name="Dec:PET" />
       </Link>
       <Link directed="true">
         <Variable name="PET" />
-        <Variable name="Decision_EBUS_EUS" />
+        <Variable name="Dec:EBUS-EUS" />
       </Link>
       <Link directed="true">
         <Variable name="PET" />
@@ -522,11 +522,11 @@
       </Link>
       <Link directed="true">
         <Variable name="EBUS" />
-        <Variable name="Decision_MED" />
+        <Variable name="Dec:MED" />
       </Link>
       <Link directed="true">
         <Variable name="EUS" />
-        <Variable name="Decision_MED" />
+        <Variable name="Dec:MED" />
       </Link>
       <Link directed="true">
         <Variable name="MED" />
@@ -541,59 +541,59 @@
         <Variable name="MED_Survival" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_TBNA" />
+        <Variable name="Dec:TBNA" />
         <Variable name="Economic_Cost_TBNA" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_TBNA" />
+        <Variable name="Dec:TBNA" />
         <Variable name="TBNA" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_TBNA" />
+        <Variable name="Dec:TBNA" />
         <Variable name="TBNA_Morbidity" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_PET" />
+        <Variable name="Dec:PET" />
         <Variable name="Economic_Cost_PET" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_PET" />
+        <Variable name="Dec:PET" />
         <Variable name="PET" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_MED" />
+        <Variable name="Dec:MED" />
         <Variable name="Economic_Cost_MED" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_MED" />
+        <Variable name="Dec:MED" />
         <Variable name="MED" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_MED" />
+        <Variable name="Dec:MED" />
         <Variable name="MED_Sv" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_EBUS_EUS" />
+        <Variable name="Dec:EBUS-EUS" />
         <Variable name="EBUS" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_EBUS_EUS" />
+        <Variable name="Dec:EBUS-EUS" />
         <Variable name="EBUS_Morbidity" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_EBUS_EUS" />
+        <Variable name="Dec:EBUS-EUS" />
         <Variable name="EUS" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_EBUS_EUS" />
+        <Variable name="Dec:EBUS-EUS" />
         <Variable name="EUS_Morbidity" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_EBUS_EUS" />
+        <Variable name="Dec:EBUS-EUS" />
         <Variable name="Economic_Cost_EBUS" />
       </Link>
       <Link directed="true">
-        <Variable name="Decision_EBUS_EUS" />
+        <Variable name="Dec:EBUS-EUS" />
         <Variable name="Economic_Cost_EUS" />
       </Link>
       <Link directed="true">
@@ -697,60 +697,60 @@
           <Variable name="CT_scan" />
           <Variable name="N2_N3" />
         </Variables>
-        <Values>0.8567567567567568 0.14324324324324322 0.4896551724137931 0.5103448275862069</Values>
+        <Values>0.8567567568 0.1432432432 0.4896551724 0.5103448276</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="TBNA" />
           <Variable name="CT_scan" />
-          <Variable name="Decision_TBNA" />
           <Variable name="N2_N3" />
+          <Variable name="Dec:TBNA" />
         </Variables>
-        <Values>1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9214285714285714 0.07857142857142863 0.0 0.9043478260869565 0.09565217391304348 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.98 0.02 0.0 0.5403225806451613 0.4596774193548387</Values>
+        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9214285714 0.0785714286 0.0 0.9043478261 0.0956521739 0.0 0.98 0.02 0.0 0.5403225806 0.4596774194</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="PET" />
           <Variable name="CT_scan" />
-          <Variable name="Decision_PET" />
           <Variable name="N2_N3" />
+          <Variable name="Dec:PET" />
         </Variables>
-        <Values>1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9247311827956989 0.07526881720430112 0.0 0.775 0.22499999999999998 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.2597402597402597 0.7402597402597403 0.0 0.09523809523809523 0.9047619047619048</Values>
+        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9247311828 0.0752688172 0.0 0.775 0.225 0.0 0.2597402597 0.7402597403 0.0 0.0952380952 0.9047619048</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="EBUS" />
-          <Variable name="CT_scan" />
-          <Variable name="Decision_EBUS_EUS" />
-          <Variable name="N2_N3" />
           <Variable name="PET" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
+          <Variable name="Dec:EBUS-EUS" />
         </Variables>
-        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9777777777777777 0.022222222222222254 0.0 0.9736842105263158 0.02631578947368418 0.0 0.9777777777777777 0.022222222222222254 0.0 0.9736842105263158 0.02631578947368418 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.10810810810810811 0.8918918918918919 0.0 0.08108108108108103 0.918918918918919 0.0 0.10810810810810811 0.8918918918918919 0.0 0.08108108108108103 0.918918918918919 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.975 0.025000000000000022 0.0 0.975609756097561 0.024390243902439046 0.0 0.975 0.025000000000000022 0.0 0.975609756097561 0.024390243902439046 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.11904761904761907 0.8809523809523809 0.0 0.11111111111111116 0.8888888888888888 0.0 0.11904761904761907 0.8809523809523809 0.0 0.11111111111111116 0.8888888888888888 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9666666666666667 0.033333333333333326 0.0 0.9655172413793104 0.03448275862068961 0.0 0.9666666666666667 0.033333333333333326 0.0 0.9655172413793104 0.03448275862068961 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.10810810810810811 0.8918918918918919 0.0 0.12121212121212122 0.8787878787878788 0.0 0.10810810810810811 0.8918918918918919 0.0 0.12121212121212122 0.8787878787878788</Values>
+        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9777777778 0.0222222222 0.0 0.975 0.025 0.0 0.9666666667 0.0333333333 0.0 0.9736842105 0.0263157895 0.0 0.9756097561 0.0243902439 0.0 0.9655172414 0.0344827586 0.0 0.1081081081 0.8918918919 0.0 0.119047619 0.880952381 0.0 0.1081081081 0.8918918919 0.0 0.0810810811 0.9189189189 0.0 0.1111111111 0.8888888889 0.0 0.1212121212 0.8787878788 0.0 0.9777777778 0.0222222222 0.0 0.975 0.025 0.0 0.9666666667 0.0333333333 0.0 0.9736842105 0.0263157895 0.0 0.9756097561 0.0243902439 0.0 0.9655172414 0.0344827586 0.0 0.1081081081 0.8918918919 0.0 0.119047619 0.880952381 0.0 0.1081081081 0.8918918919 0.0 0.0810810811 0.9189189189 0.0 0.1111111111 0.8888888889 0.0 0.1212121212 0.8787878788</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="EUS" />
-          <Variable name="CT_scan" />
-          <Variable name="Decision_EBUS_EUS" />
-          <Variable name="N2_N3" />
           <Variable name="PET" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
+          <Variable name="Dec:EBUS-EUS" />
         </Variables>
-        <Values>1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9230769230769231 0.07692307692307687 0.0 0.9285714285714286 0.0714285714285714 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9230769230769231 0.07692307692307687 0.0 0.9285714285714286 0.0714285714285714 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.23809523809523814 0.7619047619047619 0.0 0.1428571428571429 0.8571428571428571 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.23809523809523814 0.7619047619047619 0.0 0.1428571428571429 0.8571428571428571 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9375 0.0625 0.0 0.9333333333333333 0.06666666666666665 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9375 0.0625 0.0 0.9333333333333333 0.06666666666666665 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.43333333333333335 0.5666666666666667 0.0 0.13157894736842102 0.868421052631579 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.43333333333333335 0.5666666666666667 0.0 0.13157894736842102 0.868421052631579 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9259259259259259 0.07407407407407407 0.0 0.9354838709677419 0.06451612903225812 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9259259259259259 0.07407407407407407 0.0 0.9354838709677419 0.06451612903225812 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.4193548387096774 0.5806451612903226 0.0 0.13888888888888884 0.8611111111111112 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.4193548387096774 0.5806451612903226 0.0 0.13888888888888884 0.8611111111111112</Values>
+        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9230769231 0.0769230769 0.0 0.9375 0.0625 0.0 0.9259259259 0.0740740741 0.0 0.9285714286 0.0714285714 0.0 0.9333333333 0.0666666667 0.0 0.935483871 0.064516129 0.0 0.2380952381 0.7619047619 0.0 0.4333333333 0.5666666667 0.0 0.4193548387 0.5806451613 0.0 0.1428571429 0.8571428571 0.0 0.1315789474 0.8684210526 0.0 0.1388888889 0.8611111111 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9230769231 0.0769230769 0.0 0.9375 0.0625 0.0 0.9259259259 0.0740740741 0.0 0.9285714286 0.0714285714 0.0 0.9333333333 0.0666666667 0.0 0.935483871 0.064516129 0.0 0.2380952381 0.7619047619 0.0 0.4333333333 0.5666666667 0.0 0.4193548387 0.5806451613 0.0 0.1428571429 0.8571428571 0.0 0.1315789474 0.8684210526 0.0 0.1388888889 0.8611111111</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="MED" />
-          <Variable name="CT_scan" />
-          <Variable name="Decision_MED" />
-          <Variable name="N2_N3" />
           <Variable name="PET" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
+          <Variable name="Dec:MED" />
         </Variables>
-        <Values>1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9444444444444444 0.05555555555555558 0.0 0.9285714285714286 0.0714285714285714 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.2727272727272727 0.7272727272727273 0.0 0.1875 0.8125 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9375 0.0625 0.0 0.9411764705882353 0.05882352941176472 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.19999999999999996 0.8 0.0 0.1875 0.8125 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9473684210526315 0.052631578947368474 0.0 0.95 0.050000000000000044 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.2142857142857143 0.7857142857142857 0.0 0.19999999999999996 0.8</Values>
+        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9444444444 0.0555555556 0.0 0.9375 0.0625 0.0 0.9473684211 0.0526315789 0.0 0.9285714286 0.0714285714 0.0 0.9411764706 0.0588235294 0.0 0.95 0.05 0.0 0.2727272727 0.7272727273 0.0 0.2 0.8 0.0 0.2142857143 0.7857142857 0.0 0.1875 0.8125 0.0 0.1875 0.8125 0.0 0.2 0.8</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="MED_Sv" />
-          <Variable name="Decision_MED" />
+          <Variable name="Dec:MED" />
         </Variables>
         <Values>0.0 1.0 0.03703703703703709 0.9629629629629629</Values>
       </Potential>
@@ -787,7 +787,7 @@
       <Potential type="Table" role="utility">
         <UtilityVariable name="TBNA_Morbidity" />
         <Variables>
-          <Variable name="Decision_TBNA" />
+          <Variable name="Dec:TBNA" />
         </Variables>
         <Values>0.0 -1.0E-4</Values>
       </Potential>
@@ -801,14 +801,14 @@
       <Potential type="Table" role="utility">
         <UtilityVariable name="EUS_Morbidity" />
         <Variables>
-          <Variable name="Decision_EBUS_EUS" />
+          <Variable name="Dec:EBUS-EUS" />
         </Variables>
         <Values>0.0 -0.03 0.0 -0.03</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="EBUS_Morbidity" />
         <Variables>
-          <Variable name="Decision_EBUS_EUS" />
+          <Variable name="Dec:EBUS-EUS" />
         </Variables>
         <Values>0.0 0.0 -0.03 -0.03</Values>
       </Potential>
@@ -829,35 +829,35 @@
       <Potential type="Table" role="utility">
         <UtilityVariable name="Economic_Cost_TBNA" />
         <Variables>
-          <Variable name="Decision_TBNA" />
+          <Variable name="Dec:TBNA" />
         </Variables>
         <Values>0.0 80.0</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Economic_Cost_EBUS" />
         <Variables>
-          <Variable name="Decision_EBUS_EUS" />
+          <Variable name="Dec:EBUS-EUS" />
         </Variables>
         <Values>0.0 0.0 620.0 620.0</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Economic_Cost_EUS" />
         <Variables>
-          <Variable name="Decision_EBUS_EUS" />
+          <Variable name="Dec:EBUS-EUS" />
         </Variables>
         <Values>0.0 620.0 0.0 620.0</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Economic_Cost_MED" />
         <Variables>
-          <Variable name="Decision_MED" />
+          <Variable name="Dec:MED" />
         </Variables>
         <Values>0.0 1620.0</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Economic_Cost_PET" />
         <Variables>
-          <Variable name="Decision_PET" />
+          <Variable name="Dec:PET" />
         </Variables>
         <Values>0.0 2250.0</Values>
       </Potential>

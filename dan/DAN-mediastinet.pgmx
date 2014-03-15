@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="DAN">
+    <Variables>
+      <Variable name="N2 N3" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="331" y="25" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="CT scan" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="634" y="27" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <AlwaysObserved />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="TBNA" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="200" y="197" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="PET" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="357" y="177" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no result" />
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="EBUS" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="480" y="239" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="EUS" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="671" y="244" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="MED" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="866" y="224" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="MED Sv" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="966" y="220" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Dec:TBNA" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="134" y="93" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Dec:PET" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="287" y="103" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Dec:MED" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="901" y="131" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Treatment" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="587" y="397" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="palliative" />
+          <State name="chemotherapy" />
+          <State name="thoracotomy" />
+        </States>
+      </Variable>
+      <Variable name="Dec:EBUS" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="500" y="153" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Dec:EUS" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="711" y="142" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Survivors QALE" type="numeric" role="utility" isInput="false">
+        <Coordinates x="553" y="467" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Inmediate Survival" type="numeric" role="utility" isInput="false">
+        <Coordinates x="857" y="414" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="MED Survival" type="numeric" role="utility" isInput="false">
+        <Coordinates x="1052" y="260" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Net QALE" type="numeric" role="utility" isInput="false">
+        <Coordinates x="909" y="505" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="TBNA Morbidity" type="numeric" role="utility" isInput="false">
+        <Coordinates x="157" y="232" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="MED Morbidity" type="numeric" role="utility" isInput="false">
+        <Coordinates x="977" y="292" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="EUS Morbidity" type="numeric" role="utility" isInput="false">
+        <Coordinates x="776" y="314" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="EBUS Morbidity" type="numeric" role="utility" isInput="false">
+        <Coordinates x="564" y="310" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Total QALE" type="numeric" role="utility" isInput="false">
+        <Coordinates x="804" y="557" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Cost:CT scan" type="numeric" role="utility" isInput="false">
+        <Coordinates x="80" y="448" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Cost:TBNA" type="numeric" role="utility" isInput="false">
+        <Coordinates x="89" y="184" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Cost:EBUS" type="numeric" role="utility" isInput="false">
+        <Coordinates x="528" y="271" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Cost:EUS" type="numeric" role="utility" isInput="false">
+        <Coordinates x="708" y="278" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Cost:MED" type="numeric" role="utility" isInput="false">
+        <Coordinates x="915" y="257" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Cost:PET" type="numeric" role="utility" isInput="false">
+        <Coordinates x="332" y="212" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Cost:Treatment" type="numeric" role="utility" isInput="false">
+        <Coordinates x="385" y="470" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Total Economic Cost" type="numeric" role="utility" isInput="false">
+        <Coordinates x="180" y="499" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="C2E" type="numeric" role="utility" isInput="false">
+        <Coordinates x="418" y="548" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Weighted Economic Cost" type="numeric" role="utility" isInput="false">
+        <Coordinates x="253" y="554" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="Net Effectiveness" type="numeric" role="utility" isInput="false">
+        <Coordinates x="534" y="612" />
+        <AdditionalProperties>
+          <Property name="Relevance" value="7.0" />
+          <Property name="Precision" value="2.0" />
+          <Property name="Max" value="1.0" />
+          <Property name="Min" value="0.0" />
+        </AdditionalProperties>
+        <Unit />
+        <Precision>2.0</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="N2 N3" />
+        <Variable name="CT scan" />
+      </Link>
+      <Link directed="true">
+        <Variable name="N2 N3" />
+        <Variable name="EBUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="N2 N3" />
+        <Variable name="EUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="N2 N3" />
+        <Variable name="MED" />
+      </Link>
+      <Link directed="true">
+        <Variable name="N2 N3" />
+        <Variable name="PET" />
+      </Link>
+      <Link directed="true">
+        <Variable name="N2 N3" />
+        <Variable name="Survivors QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="N2 N3" />
+        <Variable name="TBNA" />
+      </Link>
+      <Link directed="true">
+        <Variable name="CT scan" />
+        <Variable name="EBUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="CT scan" />
+        <Variable name="MED" />
+      </Link>
+      <Link directed="true">
+        <Variable name="CT scan" />
+        <Variable name="PET" />
+      </Link>
+      <Link directed="true">
+        <Variable name="CT scan" />
+        <Variable name="TBNA" />
+      </Link>
+      <Link directed="true">
+        <Variable name="CT scan" />
+        <Variable name="EUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="PET" />
+        <Variable name="EBUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="PET" />
+        <Variable name="EUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="PET" />
+        <Variable name="MED" />
+      </Link>
+      <Link directed="true">
+        <Variable name="MED Sv" />
+        <Variable name="MED Morbidity" />
+      </Link>
+      <Link directed="true">
+        <Variable name="MED Sv" />
+        <Variable name="MED Survival" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:TBNA" />
+        <Variable name="Cost:TBNA" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:TBNA" />
+        <Variable name="TBNA" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec:TBNA" />
+            <Variable name="TBNA" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:TBNA" />
+        <Variable name="TBNA Morbidity" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:PET" />
+        <Variable name="Cost:PET" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:PET" />
+        <Variable name="PET" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec:PET" />
+            <Variable name="PET" />
+          </Variables>
+          <Values>1.0 0.0 0.0 1.0 0.0 1.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:PET" />
+        <Variable name="Dec:EBUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:PET" />
+        <Variable name="Dec:EUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:PET" />
+        <Variable name="Dec:MED" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:MED" />
+        <Variable name="Cost:MED" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:MED" />
+        <Variable name="MED" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec:MED" />
+            <Variable name="MED" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:MED" />
+        <Variable name="MED Sv" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Treatment" />
+        <Variable name="Cost:Treatment" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Treatment" />
+        <Variable name="Inmediate Survival" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Treatment" />
+        <Variable name="Survivors QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:EBUS" />
+        <Variable name="EBUS" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec:EBUS" />
+            <Variable name="EBUS" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:EBUS" />
+        <Variable name="Cost:EBUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:EBUS" />
+        <Variable name="EBUS Morbidity" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:EUS" />
+        <Variable name="EUS" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec:EUS" />
+            <Variable name="EUS" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:EUS" />
+        <Variable name="EUS Morbidity" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:EUS" />
+        <Variable name="Cost:EUS" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Survivors QALE" />
+        <Variable name="Net QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Inmediate Survival" />
+        <Variable name="Net QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="MED Survival" />
+        <Variable name="Net QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Net QALE" />
+        <Variable name="Total QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="TBNA Morbidity" />
+        <Variable name="Total QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="MED Morbidity" />
+        <Variable name="Total QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="EUS Morbidity" />
+        <Variable name="Total QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="EBUS Morbidity" />
+        <Variable name="Total QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Total QALE" />
+        <Variable name="Net Effectiveness" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Cost:CT scan" />
+        <Variable name="Total Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Cost:TBNA" />
+        <Variable name="Total Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Cost:EBUS" />
+        <Variable name="Total Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Cost:EUS" />
+        <Variable name="Total Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Cost:MED" />
+        <Variable name="Total Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Cost:PET" />
+        <Variable name="Total Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Cost:Treatment" />
+        <Variable name="Total Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Total Economic Cost" />
+        <Variable name="Weighted Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="C2E" />
+        <Variable name="Weighted Economic Cost" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Weighted Economic Cost" />
+        <Variable name="Net Effectiveness" />
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="N2 N3" />
+        </Variables>
+        <Values>0.7192982456140351 0.2807017543859649</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="CT scan" />
+          <Variable name="N2 N3" />
+        </Variables>
+        <Values>0.8567567567567568 0.14324324324324322 0.4896551724137931 0.5103448275862069</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="TBNA" />
+          <Variable name="CT scan" />
+          <Variable name="N2 N3" />
+          <Variable name="Dec:TBNA" />
+        </Variables>
+        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.9214285714 0.0785714286 0.9043478261 0.0956521739 0.98 0.02 0.5403225806 0.4596774194</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="PET" />
+          <Variable name="CT scan" />
+          <Variable name="N2 N3" />
+          <Variable name="Dec:PET" />
+        </Variables>
+        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9247311828 0.0752688172 0.0 0.775 0.225 0.0 0.2597402597 0.7402597403 0.0 0.0952380952 0.9047619048</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="EBUS" />
+          <Variable name="PET" />
+          <Variable name="CT scan" />
+          <Variable name="N2 N3" />
+          <Variable name="Dec:EBUS" />
+        </Variables>
+        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.9777777778 0.0222222222 0.975 0.025 0.9666666667 0.0333333333 0.9736842105 0.0263157895 0.9756097561 0.0243902439 0.9655172414 0.0344827586 0.1081081081 0.8918918919 0.119047619 0.880952381 0.1081081081 0.8918918919 0.0810810811 0.9189189189 0.1111111111 0.8888888889 0.1212121212 0.8787878788</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="EUS" />
+          <Variable name="PET" />
+          <Variable name="CT scan" />
+          <Variable name="N2 N3" />
+          <Variable name="Dec:EUS" />
+        </Variables>
+        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.9230769231 0.0769230769 0.9375 0.0625 0.9259259259 0.0740740741 0.9285714286 0.0714285714 0.9333333333 0.0666666667 0.935483871 0.064516129 0.2380952381 0.7619047619 0.4333333333 0.5666666667 0.4193548387 0.5806451613 0.1428571429 0.8571428571 0.1315789474 0.8684210526 0.1388888889 0.8611111111</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="MED" />
+          <Variable name="PET" />
+          <Variable name="CT scan" />
+          <Variable name="N2 N3" />
+          <Variable name="Dec:MED" />
+        </Variables>
+        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.9444444444 0.0555555556 0.9375 0.0625 0.9473684211 0.0526315789 0.9285714286 0.0714285714 0.9411764706 0.0588235294 0.95 0.05 0.2727272727 0.7272727273 0.2 0.8 0.2142857143 0.7857142857 0.1875 0.8125 0.1875 0.8125 0.2 0.8</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="MED Sv" />
+          <Variable name="Dec:MED" />
+        </Variables>
+        <Values>0.0 1.0 0.03703703703703709 0.9629629629629629</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Survivors QALE" />
+        <Variables>
+          <Variable name="N2 N3" />
+          <Variable name="Treatment" />
+        </Variables>
+        <Values>1.25 0.5 2.0 0.83 3.0 0.66</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Inmediate Survival" />
+        <Variables>
+          <Variable name="Treatment" />
+        </Variables>
+        <Values>0.9811320754716981 0.9803921568627451 0.9090909090909091</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="MED Survival" />
+        <Variables>
+          <Variable name="MED Sv" />
+        </Variables>
+        <Values>0.0 1.0</Values>
+      </Potential>
+      <Potential type="Product" role="utility">
+        <UtilityVariable name="Net QALE" />
+        <Variables>
+          <Variable name="Inmediate Survival" />
+          <Variable name="MED Survival" />
+          <Variable name="Survivors QALE" />
+        </Variables>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="TBNA Morbidity" />
+        <Variables>
+          <Variable name="Dec:TBNA" />
+        </Variables>
+        <Values>0.0 -1.0E-4</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="MED Morbidity" />
+        <Variables>
+          <Variable name="MED Sv" />
+        </Variables>
+        <Values>0.0 -0.05</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="EUS Morbidity" />
+        <Variables>
+          <Variable name="Dec:EUS" />
+        </Variables>
+        <Values>0.0 -0.03</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="EBUS Morbidity" />
+        <Variables>
+          <Variable name="Dec:EBUS" />
+        </Variables>
+        <Values>0.0 -0.03</Values>
+      </Potential>
+      <Potential type="Sum" role="utility">
+        <UtilityVariable name="Total QALE" />
+        <Variables>
+          <Variable name="EBUS Morbidity" />
+          <Variable name="EUS Morbidity" />
+          <Variable name="MED Morbidity" />
+          <Variable name="Net QALE" />
+          <Variable name="TBNA Morbidity" />
+        </Variables>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost:CT scan" />
+        <Values>670.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost:TBNA" />
+        <Variables>
+          <Variable name="Dec:TBNA" />
+        </Variables>
+        <Values>0.0 80.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost:EBUS" />
+        <Variables>
+          <Variable name="Dec:EBUS" />
+        </Variables>
+        <Values>0.0 620.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost:EUS" />
+        <Variables>
+          <Variable name="Dec:EUS" />
+        </Variables>
+        <Values>0.0 620.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost:MED" />
+        <Variables>
+          <Variable name="Dec:MED" />
+        </Variables>
+        <Values>0.0 1620.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost:PET" />
+        <Variables>
+          <Variable name="Dec:PET" />
+        </Variables>
+        <Values>0.0 2250.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost:Treatment" />
+        <Variables>
+          <Variable name="Treatment" />
+        </Variables>
+        <Values>3000.0 11242.0 19646.0</Values>
+      </Potential>
+      <Potential type="Sum" role="utility">
+        <UtilityVariable name="Total Economic Cost" />
+        <Variables>
+          <Variable name="Cost:CT scan" />
+          <Variable name="Cost:EBUS" />
+          <Variable name="Cost:EUS" />
+          <Variable name="Cost:MED" />
+          <Variable name="Cost:PET" />
+          <Variable name="Cost:TBNA" />
+          <Variable name="Cost:Treatment" />
+        </Variables>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="C2E" />
+        <Values>-3.3333333333333335E-5</Values>
+      </Potential>
+      <Potential type="Product" role="utility">
+        <UtilityVariable name="Weighted Economic Cost" />
+        <Variables>
+          <Variable name="C2E" />
+          <Variable name="Total Economic Cost" />
+        </Variables>
+      </Potential>
+      <Potential type="Sum" role="utility">
+        <UtilityVariable name="Net Effectiveness" />
+        <Variables>
+          <Variable name="Total QALE" />
+          <Variable name="Weighted Economic Cost" />
+        </Variables>
+      </Potential>
+    </Potentials>
+    <AdditionalProperties>
+      <Property name="VisualPrecision" value="0.0" />
+      <Property name="KindOfGraph" value="directed" />
+      <Property name="Version" value="1.0" />
+    </AdditionalProperties>
+  </ProbNet>
+</ProbModelXML>
