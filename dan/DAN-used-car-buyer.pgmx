@@ -25,19 +25,6 @@
           <State name="peach" />
         </States>
       </Variable>
-      <Variable name="Second Result" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="565" y="254" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
-        <States>
-          <State name="not performed" />
-          <State name="no defect" />
-          <State name="one defect" />
-        </States>
-      </Variable>
       <Variable name="First Result" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="165" y="254" />
         <AdditionalProperties>
@@ -50,6 +37,15 @@
           <State name="no defect" />
           <State name="one defect" />
           <State name="two defects" />
+        </States>
+      </Variable>
+      <Variable name="Second result" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="555" y="254" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no defect" />
+          <State name="one defect" />
         </States>
       </Variable>
       <Variable name="Dec: Purchase" type="finiteStates" role="decision" isInput="false">
@@ -154,15 +150,22 @@
       </Link>
       <Link directed="true">
         <Variable name="Car's Condition" />
-        <Variable name="Second Result" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Car's Condition" />
         <Variable name="Cost: Repair" />
       </Link>
       <Link directed="true">
+        <Variable name="Car's Condition" />
+        <Variable name="Second result" />
+      </Link>
+      <Link directed="true">
         <Variable name="First Result" />
-        <Variable name="Second Result" />
+        <Variable name="Second result" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="First Result" />
+            <Variable name="Second result" />
+          </Variables>
+          <Values>0.0 1.0 1.0 1.0 0.0 1.0 1.0 1.0</Values>
+        </Potential>
       </Link>
       <Link directed="true">
         <Variable name="Dec: Purchase" />
@@ -182,21 +185,21 @@
       </Link>
       <Link directed="true">
         <Variable name="Dec: Second Test" />
-        <Variable name="Second Result" />
+        <Variable name="Cost: Second Test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Second Test" />
+        <Variable name="Second result" />
         <Potential type="Table" role="linkRestriction">
           <Variables>
             <Variable name="Dec: Second Test" />
-            <Variable name="Second Result" />
+            <Variable name="Second result" />
           </Variables>
-          <Values>1.0 0.0 0.0 1.0 0.0 1.0</Values>
+          <Values>0.0 1.0 0.0 1.0</Values>
         </Potential>
         <RevelationCondition>
           <State name="differential" />
         </RevelationCondition>
-      </Link>
-      <Link directed="true">
-        <Variable name="Dec: Second Test" />
-        <Variable name="Cost: Second Test" />
       </Link>
       <Link directed="true">
         <Variable name="Dec: First Test" />
@@ -227,11 +230,18 @@
       </Link>
       <Link directed="true">
         <Variable name="Dec: First Test" />
-        <Variable name="Second Result" />
+        <Variable name="Cost: First test" />
       </Link>
       <Link directed="true">
         <Variable name="Dec: First Test" />
-        <Variable name="Cost: First test" />
+        <Variable name="Second result" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Dec: First Test" />
+            <Variable name="Second result" />
+          </Variables>
+          <Values>0.0 0.0 1.0 0.0 0.0 0.0 1.0 0.0</Values>
+        </Potential>
       </Link>
       <Link directed="true">
         <Variable name="Cost: First test" />
@@ -263,21 +273,21 @@
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="Second Result" />
-          <Variable name="Car's Condition" />
-          <Variable name="Dec: Second Test" />
-          <Variable name="First Result" />
-          <Variable name="Dec: First Test" />
-        </Variables>
-        <Values>1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.67 0.33 0.0 0.89 0.11 1.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.44 0.56 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0</Values>
-      </Potential>
-      <Potential type="Table" role="conditionalProbability">
-        <Variables>
           <Variable name="First Result" />
           <Variable name="Car's Condition" />
           <Variable name="Dec: First Test" />
         </Variables>
         <Values>1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.13 0.53 0.34 0.0 0.8 0.2 0.0 0.0 0.4 0.6 0.0 0.0 0.9 0.1 0.0 0.0 0.4 0.6 0.0 0.0 0.9 0.1 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Second result" />
+          <Variable name="Car's Condition" />
+          <Variable name="Dec: Second Test" />
+          <Variable name="First Result" />
+          <Variable name="Dec: First Test" />
+        </Variables>
+        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.67 0.33 0.89 0.11 0.0 0.0 0.0 0.0 0.44 0.56 1.0 0.0 0.0 0.0 0.0 0.0 0.44 0.56 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Cost: First test" />
