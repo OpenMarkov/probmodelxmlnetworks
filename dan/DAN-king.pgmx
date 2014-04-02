@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
-    <Comment showWhenOpeningNetwork="false"><![CDATA[<<Double click to add/modify comment>>]]></Comment>
     <Variables>
       <Variable name="Result 1" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="322" y="127" />
+        <Coordinates x="240" y="68" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -13,7 +12,7 @@
         </States>
       </Variable>
       <Variable name="Result 2" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="325" y="262" />
+        <Coordinates x="240" y="166" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -22,7 +21,7 @@
         </States>
       </Variable>
       <Variable name="Result 3" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="332" y="398" />
+        <Coordinates x="240" y="259" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -31,16 +30,16 @@
         </States>
       </Variable>
       <Variable name="Quality of wooer" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="499" y="85" />
+        <Coordinates x="504" y="57" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="absent" />
+          <State name="bad" />
           <State name="good" />
         </States>
       </Variable>
       <Variable name="Wedding" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="675" y="341" />
+        <Coordinates x="592" y="217" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -49,25 +48,25 @@
         </States>
       </Variable>
       <Variable name="Quality of general" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="780" y="209" />
+        <Coordinates x="701" y="137" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="absent" />
-          <State name="present" />
+          <State name="bad" />
+          <State name="good" />
         </States>
       </Variable>
       <Variable name="Wealth" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="919" y="270" />
+        <Coordinates x="843" y="219" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
-          <State name="absent" />
+          <State name="poor" />
           <State name="wealthy" />
         </States>
       </Variable>
       <Variable name="Offspring" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="836" y="341" />
+        <Coordinates x="719" y="219" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -76,7 +75,7 @@
         </States>
       </Variable>
       <Variable name="Noble descent" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="140" y="501" />
+        <Coordinates x="111" y="391" />
         <Unit />
         <AlwaysObserved />
         <Precision>0.01</Precision>
@@ -86,7 +85,7 @@
         </States>
       </Variable>
       <Variable name="Task 1" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="162" y="127" />
+        <Coordinates x="100" y="68" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -95,7 +94,7 @@
         </States>
       </Variable>
       <Variable name="Task 2" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="165" y="262" />
+        <Coordinates x="100" y="166" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -103,8 +102,8 @@
           <State name="night in tomb" />
         </States>
       </Variable>
-      <Variable name="Dec Task 3" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="167" y="398" />
+      <Variable name="Task 3" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="100" y="261" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -113,7 +112,7 @@
         </States>
       </Variable>
       <Variable name="Marriage" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="506" y="341" />
+        <Coordinates x="467" y="217" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -122,7 +121,7 @@
         </States>
       </Variable>
       <Variable name="War" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="845" y="52" />
+        <Coordinates x="710" y="33" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -131,7 +130,7 @@
         </States>
       </Variable>
       <Variable name="Retire" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="969" y="160" />
+        <Coordinates x="836" y="107" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -140,73 +139,73 @@
         </States>
       </Variable>
       <Variable name="U1" type="numeric" role="utility" isInput="false">
-        <Coordinates x="517" y="159" />
+        <Coordinates x="504" y="136" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
       </Variable>
       <Variable name="U2" type="numeric" role="utility" isInput="false">
-        <Coordinates x="1036" y="418" />
+        <Coordinates x="960" y="348" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
       </Variable>
       <Variable name="U3" type="numeric" role="utility" isInput="false">
-        <Coordinates x="1165" y="171" />
+        <Coordinates x="954" y="107" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
       </Variable>
       <Variable name="cost task 1" type="numeric" role="utility" isInput="false">
-        <Coordinates x="162" y="175" />
+        <Coordinates x="100" y="113" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
       </Variable>
       <Variable name="cost task 2" type="numeric" role="utility" isInput="false">
-        <Coordinates x="165" y="308" />
+        <Coordinates x="100" y="210" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
       </Variable>
       <Variable name="cost task 3" type="numeric" role="utility" isInput="false">
-        <Coordinates x="167" y="442" />
+        <Coordinates x="100" y="306" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
       </Variable>
       <Variable name="cost marriage" type="numeric" role="utility" isInput="false">
-        <Coordinates x="516" y="387" />
+        <Coordinates x="469" y="271" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
       </Variable>
       <Variable name="cost war" type="numeric" role="utility" isInput="false">
-        <Coordinates x="948" y="52" />
+        <Coordinates x="836" y="33" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
       </Variable>
       <Variable name="cost retirement" type="numeric" role="utility" isInput="false">
-        <Coordinates x="1094" y="253" />
+        <Coordinates x="969" y="199" />
         <Unit />
-        <Precision>0.01</Precision>
+        <Precision>0.0</Precision>
         <States>
           <State name="" />
         </States>
@@ -309,15 +308,15 @@
         </RevelationCondition>
       </Link>
       <Link directed="true">
-        <Variable name="Dec Task 3" />
+        <Variable name="Task 3" />
         <Variable name="cost task 3" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec Task 3" />
+        <Variable name="Task 3" />
         <Variable name="Marriage" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec Task 3" />
+        <Variable name="Task 3" />
         <Variable name="Result 3" />
         <RevelationCondition>
           <State name="swim" />
@@ -381,37 +380,41 @@
       </Link>
     </Links>
     <Potentials>
-      <Potential type="Uniform" role="conditionalProbability">
+      <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Result 1" />
           <Variable name="Quality of wooer" />
           <Variable name="Task 1" />
         </Variables>
+        <Values>0.97 0.03 0.75 0.25 0.75 0.25 0.25 0.75</Values>
       </Potential>
-      <Potential type="Uniform" role="conditionalProbability">
+      <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Result 2" />
           <Variable name="Quality of wooer" />
           <Variable name="Task 2" />
         </Variables>
+        <Values>0.9 0.1 0.2 0.8 0.75 0.25 0.25 0.75</Values>
       </Potential>
-      <Potential type="Uniform" role="conditionalProbability">
+      <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Result 3" />
           <Variable name="Quality of wooer" />
-          <Variable name="Dec Task 3" />
+          <Variable name="Task 3" />
         </Variables>
+        <Values>0.6 0.4 0.4 0.6 0.55 0.45 0.45 0.55</Values>
       </Potential>
       <Potential type="Uniform" role="conditionalProbability">
         <Variables>
           <Variable name="Quality of wooer" />
         </Variables>
       </Potential>
-      <Potential type="Uniform" role="conditionalProbability">
+      <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Wedding" />
           <Variable name="Marriage" />
         </Variables>
+        <Values>1.0 0.0 0.0 1.0</Values>
       </Potential>
       <Potential type="Uniform" role="conditionalProbability">
         <Variables>
@@ -420,20 +423,22 @@
           <Variable name="Wedding" />
         </Variables>
       </Potential>
-      <Potential type="Uniform" role="conditionalProbability">
+      <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Wealth" />
           <Variable name="Quality of general" />
           <Variable name="War" />
           <Variable name="Offspring" />
         </Variables>
+        <Values>0.5 0.5 0.5 0.5 0.85 0.15 0.15 0.85 0.6 0.4 0.6 0.4 0.9 0.1 0.2 0.8</Values>
       </Potential>
-      <Potential type="Uniform" role="conditionalProbability">
+      <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Offspring" />
           <Variable name="Quality of wooer" />
           <Variable name="Wedding" />
         </Variables>
+        <Values>1.0 0.0 1.0 0.0 0.6 0.4 0.2 0.8</Values>
       </Potential>
       <Potential type="Uniform" role="conditionalProbability">
         <Variables>
@@ -446,39 +451,44 @@
           <Variable name="Quality of wooer" />
         </Variables>
       </Potential>
-      <Potential type="Uniform" role="utility">
+      <Potential type="Table" role="utility">
         <UtilityVariable name="U2" />
         <Variables>
           <Variable name="Noble descent" />
           <Variable name="Offspring" />
           <Variable name="Retire" />
         </Variables>
+        <Values>0.0 0.0 2.0 3.0 1.0 3.0 4.0 7.0</Values>
       </Potential>
-      <Potential type="Uniform" role="utility">
+      <Potential type="Table" role="utility">
         <UtilityVariable name="U3" />
         <Variables>
           <Variable name="Retire" />
           <Variable name="War" />
           <Variable name="Wealth" />
         </Variables>
+        <Values>0.0 1.0 2.0 3.0 6.0 8.0 7.0 10.0</Values>
       </Potential>
-      <Potential type="Uniform" role="utility">
+      <Potential type="Table" role="utility">
         <UtilityVariable name="cost task 1" />
         <Variables>
           <Variable name="Task 1" />
         </Variables>
+        <Values>-1.0 -0.2</Values>
       </Potential>
-      <Potential type="Uniform" role="utility">
+      <Potential type="Table" role="utility">
         <UtilityVariable name="cost task 2" />
         <Variables>
           <Variable name="Task 2" />
         </Variables>
+        <Values>-0.5 -0.2</Values>
       </Potential>
-      <Potential type="Uniform" role="utility">
+      <Potential type="Table" role="utility">
         <UtilityVariable name="cost task 3" />
         <Variables>
-          <Variable name="Dec Task 3" />
+          <Variable name="Task 3" />
         </Variables>
+        <Values>-0.1 -0.05</Values>
       </Potential>
       <Potential type="Uniform" role="utility">
         <UtilityVariable name="cost marriage" />
@@ -486,11 +496,12 @@
           <Variable name="Marriage" />
         </Variables>
       </Potential>
-      <Potential type="Uniform" role="utility">
+      <Potential type="Table" role="utility">
         <UtilityVariable name="cost war" />
         <Variables>
           <Variable name="War" />
         </Variables>
+        <Values>0.0 -5.0</Values>
       </Potential>
       <Potential type="Uniform" role="utility">
         <UtilityVariable name="cost retirement" />

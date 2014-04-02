@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="MPAD">
+    <Variables>
+      <Variable name="State" timeSlice="0" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Health state of the VIH patient: State A (200&lt;cd4 cells/mm3&lt;500); State 
+      B (cd4&lt;200); State C (AIDs); Death
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="241" y="265" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="Dead" />
+          <State name="State C" />
+          <State name="State B" />
+          <State name="State A" />
+        </States>
+      </Variable>
+      <Variable name="State" timeSlice="1" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="624" y="265" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="Dead" />
+          <State name="State C" />
+          <State name="State B" />
+          <State name="State A" />
+        </States>
+      </Variable>
+      <Variable name="Time in treatment" timeSlice="0" type="numeric" role="chance" isInput="false">
+        <Coordinates x="183" y="173" />
+        <Unit />
+        <Precision>1.0</Precision>
+        <Thresholds>
+          <Threshold value="0.0" belongsTo="right" />
+          <Threshold value="Infinity" belongsTo="right" />
+        </Thresholds>
+        <States>
+          <State name="Only one state" />
+        </States>
+      </Variable>
+      <Variable name="Time in treatment" timeSlice="1" type="numeric" role="chance" isInput="false">
+        <Coordinates x="553" y="174" />
+        <Unit />
+        <Precision>1.0</Precision>
+        <Thresholds>
+          <Threshold value="0.0" belongsTo="right" />
+          <Threshold value="Infinity" belongsTo="right" />
+        </Thresholds>
+        <States>
+          <State name="Only one state" />
+        </States>
+      </Variable>
+      <Variable name="Therapy type" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="439" y="46" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="combination therapy" />
+          <State name="monotherapy" />
+        </States>
+      </Variable>
+      <Variable name="Cost" timeSlice="1" type="numeric" role="utility" isInput="false">
+        <Coordinates x="601" y="392" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="cost" />
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="QoL" timeSlice="1" type="numeric" role="utility" isInput="false">
+        <Coordinates x="503" y="393" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="effectiveness" />
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="State" timeSlice="0" />
+        <Variable name="State" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="State" timeSlice="0" />
+        <Variable name="QoL" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="State" timeSlice="1" />
+        <Variable name="Cost" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Time in treatment" timeSlice="0" />
+        <Variable name="State" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Time in treatment" timeSlice="0" />
+        <Variable name="Time in treatment" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Time in treatment" timeSlice="1" />
+        <Variable name="Cost" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy type" />
+        <Variable name="State" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy type" />
+        <Variable name="Cost" timeSlice="1" />
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="State" timeSlice="0" />
+        </Variables>
+        <Values>0.0 0.0 0.0 1.0</Values>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="State" timeSlice="1" />
+          <Variable name="State" timeSlice="0" />
+          <Variable name="Time in treatment" timeSlice="0" />
+          <Variable name="Therapy type" />
+        </Variables>
+        <TopVariable name="Therapy type" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="monotherapy" />
+            </States>
+            <Label>monotherapy</Label>
+            <Potential type="Table">
+              <Variables>
+                <Variable name="State" timeSlice="1" />
+                <Variable name="State" timeSlice="0" />
+              </Variables>
+              <Values>1.0 0.0 0.0 0.0 0.25 0.75 0.0 0.0 0.012 0.407 0.581 0.0 0.01 0.067 0.202 0.721</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="combination therapy" />
+            </States>
+            <Potential type="Tree/ADD">
+              <Variables>
+                <Variable name="State" timeSlice="1" />
+                <Variable name="State" timeSlice="0" />
+                <Variable name="Time in treatment" timeSlice="0" />
+              </Variables>
+              <TopVariable name="Time in treatment" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <Thresholds>
+                    <Threshold value="0.0" belongsTo="right" />
+                    <Threshold value="2.0" belongsTo="right" />
+                  </Thresholds>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="State" timeSlice="1" />
+                      <Variable name="State" timeSlice="0" />
+                    </Variables>
+                    <Values>1.0 0.0 0.0 0.0 0.12725 0.87275 0.0 0.0 0.006108 0.207163 0.786729 0.0 0.00509 0.034103 0.102818 0.857989</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <Thresholds>
+                    <Threshold value="2.0" belongsTo="right" />
+                    <Threshold value="Infinity" belongsTo="right" />
+                  </Thresholds>
+                  <Reference>monotherapy</Reference>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Delta" role="conditionalProbability">
+        <Variables>
+          <Variable name="Time in treatment" timeSlice="0" />
+        </Variables>
+        <NumericValue>0.0</NumericValue>
+      </Potential>
+      <Potential type="CycleLengthShift" role="conditionalProbability">
+        <Variables>
+          <Variable name="Time in treatment" timeSlice="1" />
+          <Variable name="Time in treatment" timeSlice="0" />
+        </Variables>
+      </Potential>
+      <Potential type="Tree/ADD" role="utility">
+        <UtilityVariable name="Cost" timeSlice="1" />
+        <Variables>
+          <Variable name="State" timeSlice="1" />
+          <Variable name="Time in treatment" timeSlice="1" />
+          <Variable name="Therapy type" />
+        </Variables>
+        <TopVariable name="Therapy type" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="monotherapy" />
+            </States>
+            <Label>monotherapy</Label>
+            <Potential type="Table">
+              <UtilityVariable name="Cost" timeSlice="1" />
+              <Variables>
+                <Variable name="State" timeSlice="1" />
+              </Variables>
+              <Values>0.0 11285.0 5330.0 5034.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="combination therapy" />
+            </States>
+            <Potential type="Tree/ADD">
+              <UtilityVariable name="Cost" timeSlice="1" />
+              <Variables>
+                <Variable name="State" timeSlice="1" />
+                <Variable name="Time in treatment" timeSlice="1" />
+              </Variables>
+              <TopVariable name="Time in treatment" timeSlice="1" />
+              <Branches>
+                <Branch>
+                  <Thresholds>
+                    <Threshold value="0.0" belongsTo="right" />
+                    <Threshold value="2.0" belongsTo="left" />
+                  </Thresholds>
+                  <Potential type="Table">
+                    <UtilityVariable name="Cost" timeSlice="1" />
+                    <Variables>
+                      <Variable name="State" timeSlice="1" />
+                    </Variables>
+                    <Values>0.0 13371.0 7416.0 7120.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <Thresholds>
+                    <Threshold value="2.0" belongsTo="left" />
+                    <Threshold value="Infinity" belongsTo="right" />
+                  </Thresholds>
+                  <Reference>monotherapy</Reference>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="utility">
+        <UtilityVariable name="QoL" timeSlice="1" />
+        <Variables>
+          <Variable name="State" timeSlice="0" />
+        </Variables>
+        <TopVariable name="State" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="State C" />
+              <State name="State B" />
+              <State name="State A" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="QoL" timeSlice="1" />
+              <Values>1.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="Dead" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="QoL" timeSlice="1" />
+              <Values>0.0</Values>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+    </Potentials>
+    <DecisionCriteria>
+      <Criterion name="cost" />
+      <Criterion name="effectiveness" />
+    </DecisionCriteria>
+    <AdditionalProperties />
+  </ProbNet>
+</ProbModelXML>
