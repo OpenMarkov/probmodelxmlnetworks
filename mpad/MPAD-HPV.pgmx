@@ -1,47 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="MPAD">
-    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    <p style="margin-top: 0">
-      MPAD for analyzing the cost-effectiveness of a the HPV vaccine.
-    </p>
-    <p style="margin-top: 0">
-      
-    </p>
-    <p style="margin-top: 0">
-      Reference:
-    </p>
-    <p style="margin-top: 0">
-      Callejo D, Lopez-Polin A, Blasco JA.
-    </p>
-    <p style="margin-top: 0">
-      Cost utility of human papiloma virus vaccine in Spain.
-    </p>
-    <p style="margin-top: 0">
-      <i>Value in Health</i> 2010;13:A258.
-    </p>
-    <p style="margin-top: 0">
-      
-    </p>
-    <p style="margin-top: 0">
-      MPAD built by Miguel A. Palacios-Alonso and F. Javier D&#237;ez in July 2011 
-      in collaborations with Callejo et al.
-    </p>
-    <p style="margin-top: 0">
-      
-    </p>
-    <p style="margin-top: 0">
-      Open the properties dialog of each node to obtain additional 
-      information. See also the chapter on MPADs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
-      tutorial</a>.
-    </p>
-  </body>
-</html>
-<!--StartFragment-->]]></Comment>
     <Variables>
       <Variable name="Age" timeSlice="0" type="numeric" role="chance" isInput="false">
         <Coordinates x="156" y="215" />
@@ -321,6 +280,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -342,6 +302,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -353,6 +314,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -374,6 +336,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="effectiveness" />
         <States>
           <State name="" />
         </States>
@@ -395,6 +358,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="effectiveness" />
         <States>
           <State name="" />
         </States>
@@ -416,6 +380,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="effectiveness" />
         <States>
           <State name="" />
         </States>
@@ -427,6 +392,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -438,6 +404,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -449,6 +416,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -460,6 +428,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -471,6 +440,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -482,6 +452,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>0.0</Precision>
+        <Criterion name="cost" />
         <States>
           <State name="" />
         </States>
@@ -690,10 +661,11 @@
       </Link>
     </Links>
     <Potentials>
-      <Potential type="Uniform" role="conditionalProbability">
+      <Potential type="Delta" role="conditionalProbability">
         <Variables>
           <Variable name="Age" timeSlice="0" />
         </Variables>
+        <NumericValue>12.0</NumericValue>
       </Potential>
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
@@ -2257,7 +2229,7 @@
           </Branch>
         </Branches>
       </Potential>
-      <Potential type="ICIModel" role="conditionalProbability">
+      <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Treatment" timeSlice="0" />
           <Variable name="Chemotherapy" timeSlice="0" />
@@ -2265,43 +2237,7 @@
           <Variable name="Histerectomy" timeSlice="0" />
           <Variable name="Conization" timeSlice="0" />
         </Variables>
-        <Model>OR / MAX</Model>
-        <Subpotentials>
-          <Potential type="Table">
-            <Variables>
-              <Variable name="Treatment [0]" />
-              <Variable name="Chemotherapy [0]" />
-            </Variables>
-            <Values>1.0 0.0 0.0 1.0</Values>
-          </Potential>
-          <Potential type="Table">
-            <Variables>
-              <Variable name="Treatment [0]" />
-              <Variable name="Radiotherapy [0]" />
-            </Variables>
-            <Values>1.0 0.0 0.0 1.0</Values>
-          </Potential>
-          <Potential type="Table">
-            <Variables>
-              <Variable name="Treatment [0]" />
-              <Variable name="Histerectomy [0]" />
-            </Variables>
-            <Values>1.0 0.0 0.0 1.0</Values>
-          </Potential>
-          <Potential type="Table">
-            <Variables>
-              <Variable name="Treatment [0]" />
-              <Variable name="Conization [0]" />
-            </Variables>
-            <Values>1.0 0.0 0.0 1.0</Values>
-          </Potential>
-          <Potential type="Table">
-            <Variables>
-              <Variable name="Treatment [0]" />
-            </Variables>
-            <Values>1.0 0.0</Values>
-          </Potential>
-        </Subpotentials>
+        <Values>1.0 0.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0 0.0 1.0</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
