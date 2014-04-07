@@ -1,12 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="MPAD">
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      MPAD for analyzing the cost-effectiveness of a the HPV vaccine.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Reference:
+    </p>
+    <p style="margin-top: 0">
+      Callejo D, Lopez-Polin A, Blasco JA.
+    </p>
+    <p style="margin-top: 0">
+      Cost utility of human papiloma virus vaccine in Spain.
+    </p>
+    <p style="margin-top: 0">
+      <i>Value in Health</i> 2010;13:A258.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      MPAD built by Miguel A. Palacios-Alonso and F. Javier D&#237;ez in July 2011 
+      in collaborations with Callejo et al.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Open the properties dialog of each node to obtain additional 
+      information. See also the chapter on MPADs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      tutorial</a>.
+    </p>
+  </body>
+</html>
+<!--StartFragment-->]]></Comment>
     <Variables>
       <Variable name="Age" timeSlice="0" type="numeric" role="chance" isInput="false">
         <Coordinates x="156" y="215" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <Thresholds>
           <Threshold value="10.0" belongsTo="right" />
@@ -31,6 +73,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -42,6 +85,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="negative" />
@@ -61,6 +105,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -72,6 +117,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -83,6 +129,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -94,6 +141,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -105,6 +153,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <Thresholds>
           <Threshold value="10.0" belongsTo="right" />
@@ -119,6 +168,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="negative" />
@@ -138,6 +188,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -149,6 +200,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="not-performed" />
@@ -158,6 +210,7 @@
       </Variable>
       <Variable name="Effective vaccine" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="593" y="116" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -166,6 +219,7 @@
       </Variable>
       <Variable name="Vaccinated" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="426" y="69" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -174,6 +228,7 @@
       </Variable>
       <Variable name="Do colposcopy &amp; biopsy" timeSlice="0" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="351" y="552" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -182,6 +237,7 @@
       </Variable>
       <Variable name="Histerectomy" timeSlice="0" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="132" y="627" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -190,6 +246,7 @@
       </Variable>
       <Variable name="Radiotherapy" timeSlice="0" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="216" y="692" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -198,6 +255,7 @@
       </Variable>
       <Variable name="Chemotherapy" timeSlice="0" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="311" y="644" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -206,6 +264,7 @@
       </Variable>
       <Variable name="Treatment" timeSlice="0" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="610" y="770" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -214,6 +273,7 @@
       </Variable>
       <Variable name="Ever screened" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="445" y="169" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -222,6 +282,7 @@
       </Variable>
       <Variable name="Conization" timeSlice="0" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="406" y="691" />
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -233,6 +294,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="no" />
@@ -244,6 +306,7 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="citology" />
@@ -256,8 +319,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -277,8 +340,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -288,8 +351,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -309,8 +372,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="effectiveness" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="effectiveness" />
         <States>
           <State name="" />
         </States>
@@ -330,8 +393,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="effectiveness" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="effectiveness" />
         <States>
           <State name="" />
         </States>
@@ -351,8 +414,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="effectiveness" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="effectiveness" />
         <States>
           <State name="" />
         </States>
@@ -362,8 +425,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -373,8 +436,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -384,8 +447,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -395,8 +458,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -406,8 +469,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -417,8 +480,8 @@
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
+        <Unit />
         <Precision>0.0</Precision>
-        <DecisionCriteria name="cost" />
         <States>
           <State name="" />
         </States>
@@ -2203,13 +2266,6 @@
           <Variable name="Conization" timeSlice="0" />
         </Variables>
         <Model>OR / MAX</Model>
-        <Variables>
-          <Variable name="Treatment [0]" />
-          <Variable name="Chemotherapy [0]" />
-          <Variable name="Radiotherapy [0]" />
-          <Variable name="Histerectomy [0]" />
-          <Variable name="Conization [0]" />
-        </Variables>
         <Subpotentials>
           <Potential type="Table">
             <Variables>

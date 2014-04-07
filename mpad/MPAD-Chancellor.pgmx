@@ -1,6 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="MPAD">
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      MPAD for analyzing the cost-effectiveness of two therapies for HIV.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Reference:
+    </p>
+    <p style="margin-top: 0">
+      Chancellor JV, et al.
+    </p>
+    <p style="margin-top: 0">
+      Modelling the cost effectiveness of lamivudine/zidovudine combination 
+      therapy in HIV infection.
+    </p>
+    <p style="margin-top: 0">
+      <i>Pharmacoeconomics </i>1997;12:54-66.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      An Excel version of this model is available at
+    </p>
+    <p style="margin-top: 0">
+      <a href="http://www.herc.ox.ac.uk/pubs/books/material_modelling">http://www.herc.ox.ac.uk/pubs/books/material_modelling</a>, 
+      exercise 2.5, or
+    </p>
+    <p style="margin-top: 0">
+      <a href="http://www.herc.ox.ac.uk/pubs/books/decision/Ex57sol">http://www.herc.ox.ac.uk/pubs/books/decision/Ex25sol</a>.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      MPAD built by I&#241;igo Bermejo and F. Javier D&#237;ez in July 2013.
+    </p>
+    <p style="margin-top: 0">
+      Revised: 24 January 2014.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Open the properties dialog of each node to obtain additional 
+      information. See also the chapter on MPADs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      tutorial</a>.
+    </p>
+  </body>
+</html>
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->]]></Comment>
     <Variables>
       <Variable name="State" timeSlice="0" type="finiteStates" role="chance" isInput="false">
         <Comment><![CDATA[<html>
@@ -48,7 +108,7 @@
         </States>
       </Variable>
       <Variable name="Time in treatment" timeSlice="1" type="numeric" role="chance" isInput="false">
-        <Coordinates x="553" y="174" />
+        <Coordinates x="554" y="173" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
@@ -129,6 +189,17 @@
         <Values>0.0 0.0 0.0 1.0</Values>
       </Potential>
       <Potential type="Tree/ADD" role="conditionalProbability">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    This transition probability does not allow patients to recover to a less 
+    severe state: they can only remain in the same state or get worse. If the 
+    therapy chosen is <i>combination therapy</i>, this is applied in the first 
+    three cycles--0, 1, and 2--but then monotherapy is applied in all cases.
+  </body>
+</html>]]></Comment>
         <Variables>
           <Variable name="State" timeSlice="1" />
           <Variable name="State" timeSlice="0" />

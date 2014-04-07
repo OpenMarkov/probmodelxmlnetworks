@@ -14,18 +14,6 @@
       
     </p>
     <p style="margin-top: 0">
-      Original model built by Andrew Briggs et al.
-    </p>
-    <p style="margin-top: 0">
-      MPAD built by I&#241;igo Bermejo and F. Javier D&#237;ez in July 2013.
-    </p>
-    <p style="margin-top: 0">
-      Revised: 24 January 2014.
-    </p>
-    <p style="margin-top: 0">
-      
-    </p>
-    <p style="margin-top: 0">
       Reference:
     </p>
     <p style="margin-top: 0">
@@ -55,8 +43,17 @@
       
     </p>
     <p style="margin-top: 0">
+      MPAD built by I&#241;igo Bermejo and F. Javier D&#237;ez in July 2013.
+    </p>
+    <p style="margin-top: 0">
+      Revised: 24 January 2014.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
       Open the properties dialog of each node to obtain additional 
-      information. See also the chapter on MPADs on <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      information. See also the chapter on MPADs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
       tutorial</a>.
     </p>
   </body>
