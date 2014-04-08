@@ -57,14 +57,27 @@
         </States>
       </Variable>
       <Variable name="State" timeSlice="0" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      The state is defined as a function of the CD4%. Ryan et al. &quot;prefer CD4% 
+      over CD4 cell count as a predictive marker because of the rapid natural 
+      reduction in CD4 cell count with increasing age in uninfected young 
+      children.&quot;
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="316" y="193" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
           <State name="dead" />
-          <State name="CD4 lt 7" />
-          <State name="CD4 8_15" />
-          <State name="CD4 gt 15" />
+          <State name="CD4% &lt; 8" />
+          <State name="CD4% 8–15" />
+          <State name="CD4% &gt; 15" />
         </States>
       </Variable>
       <Variable name="State" timeSlice="1" type="finiteStates" role="chance" isInput="false">
@@ -73,9 +86,9 @@
         <Precision>0.01</Precision>
         <States>
           <State name="dead" />
-          <State name="CD4 lt 7" />
-          <State name="CD4 8_15" />
-          <State name="CD4 gt 15" />
+          <State name="CD4% &lt; 8" />
+          <State name="CD4% 8–15" />
+          <State name="CD4% &gt; 15" />
         </States>
       </Variable>
       <Variable name="Death" timeSlice="1" type="finiteStates" role="chance" isInput="false">
@@ -104,15 +117,12 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Transition between live states, either from &quot;CD4% gt= 16&quot; to &quot;8le CD4% le 
-      15&quot;, or from
-    </p>
-    <p style="margin-top: 0">
-      &quot;8le CD4% le 15&quot; to &quot;CD4% le 7&quot;
+      Transition between live states, either from <i>CD4% &lt; 8</i> to <i>CD4% 8&#8211;15</i> 
+      of from <i>CD4% 8&#8211;15</i> to <i>CD4% &gt; 15</i>.
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="619" y="298" />
+        <Coordinates x="639" y="303" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -121,7 +131,19 @@
         </States>
       </Variable>
       <Variable name="Age at state entry" timeSlice="0" type="numeric" role="chance" isInput="false">
-        <Coordinates x="516" y="126" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Age at which the patient entered the current state. It is relevant 
+      because the transition probability depends more on that age than on the 
+      current age.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="546" y="126" />
         <Unit />
         <Precision>0.1</Precision>
         <Thresholds>
@@ -157,7 +179,7 @@
         </States>
       </Variable>
       <Variable name="Age" timeSlice="1" type="numeric" role="chance" isInput="false">
-        <Coordinates x="819" y="30" />
+        <Coordinates x="821" y="22" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
@@ -168,8 +190,8 @@
           <State name="Only one state" />
         </States>
       </Variable>
-      <Variable name="CD4 gt 15" timeSlice="0" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="139" y="249" />
+      <Variable name="CD4% &gt; 15" timeSlice="0" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="117" y="248" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -177,8 +199,8 @@
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="CD4 8_15" timeSlice="0" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="235" y="309" />
+      <Variable name="CD4% 8–15" timeSlice="0" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="226" y="307" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -298,11 +320,11 @@
       </Link>
       <Link directed="true">
         <Variable name="State" timeSlice="0" />
-        <Variable name="CD4 gt 15" timeSlice="0" />
+        <Variable name="CD4% &gt; 15" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="State" timeSlice="0" />
-        <Variable name="CD4 8_15" timeSlice="0" />
+        <Variable name="CD4% 8–15" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="State" timeSlice="0" />
@@ -353,19 +375,19 @@
         <Variable name="Age at state entry" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="CD4 gt 15" timeSlice="0" />
+        <Variable name="CD4% &gt; 15" timeSlice="0" />
         <Variable name="Inpatient costs" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="CD4 gt 15" timeSlice="0" />
+        <Variable name="CD4% &gt; 15" timeSlice="0" />
         <Variable name="Outpatient costs" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="CD4 8_15" timeSlice="0" />
+        <Variable name="CD4% 8–15" timeSlice="0" />
         <Variable name="Outpatient costs" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="CD4 8_15" timeSlice="0" />
+        <Variable name="CD4% 8–15" timeSlice="0" />
         <Variable name="Inpatient costs" timeSlice="0" />
       </Link>
       <Link directed="true">
@@ -452,7 +474,7 @@
               <Branches>
                 <Branch>
                   <States>
-                    <State name="CD4 gt 15" />
+                    <State name="CD4% &gt; 15" />
                   </States>
                   <Potential type="Tree/ADD">
                     <Variables>
@@ -469,7 +491,7 @@
                           <Variables>
                             <Variable name="State" timeSlice="1" />
                           </Variables>
-                          <State>CD4 8_15</State>
+                          <State>CD4% 8–15</State>
                         </Potential>
                       </Branch>
                       <Branch>
@@ -480,7 +502,7 @@
                           <Variables>
                             <Variable name="State" timeSlice="1" />
                           </Variables>
-                          <State>CD4 gt 15</State>
+                          <State>CD4% &gt; 15</State>
                         </Potential>
                       </Branch>
                     </Branches>
@@ -488,7 +510,7 @@
                 </Branch>
                 <Branch>
                   <States>
-                    <State name="CD4 8_15" />
+                    <State name="CD4% 8–15" />
                   </States>
                   <Potential type="Tree/ADD">
                     <Variables>
@@ -505,7 +527,7 @@
                           <Variables>
                             <Variable name="State" timeSlice="1" />
                           </Variables>
-                          <State>CD4 lt 7</State>
+                          <State>CD4% &lt; 8</State>
                         </Potential>
                       </Branch>
                       <Branch>
@@ -516,7 +538,7 @@
                           <Variables>
                             <Variable name="State" timeSlice="1" />
                           </Variables>
-                          <State>CD4 8_15</State>
+                          <State>CD4% 8–15</State>
                         </Potential>
                       </Branch>
                     </Branches>
@@ -524,13 +546,13 @@
                 </Branch>
                 <Branch>
                   <States>
-                    <State name="CD4 lt 7" />
+                    <State name="CD4% &lt; 8" />
                   </States>
                   <Potential type="Delta">
                     <Variables>
                       <Variable name="State" timeSlice="1" />
                     </Variables>
-                    <State>CD4 lt 7</State>
+                    <State>CD4% &lt; 8</State>
                   </Potential>
                 </Branch>
                 <Branch>
@@ -560,7 +582,7 @@
         <Branches>
           <Branch>
             <States>
-              <State name="CD4 gt 15" />
+              <State name="CD4% &gt; 15" />
             </States>
             <Potential type="Hazard (Exponential)">
               <Variables>
@@ -580,7 +602,7 @@
           </Branch>
           <Branch>
             <States>
-              <State name="CD4 8_15" />
+              <State name="CD4% 8–15" />
             </States>
             <Potential type="Hazard (Exponential)">
               <Variables>
@@ -600,7 +622,7 @@
           </Branch>
           <Branch>
             <States>
-              <State name="CD4 lt 7" />
+              <State name="CD4% &lt; 8" />
             </States>
             <Potential type="Hazard (Exponential)">
               <Variables>
@@ -643,7 +665,7 @@
         <Branches>
           <Branch>
             <States>
-              <State name="CD4 gt 15" />
+              <State name="CD4% &gt; 15" />
             </States>
             <Potential type="Hazard (Weibull)">
               <Variables>
@@ -666,7 +688,7 @@
           </Branch>
           <Branch>
             <States>
-              <State name="CD4 8_15" />
+              <State name="CD4% 8–15" />
             </States>
             <Potential type="Hazard (Weibull)">
               <Variables>
@@ -689,7 +711,7 @@
           </Branch>
           <Branch>
             <States>
-              <State name="CD4 lt 7" />
+              <State name="CD4% &lt; 8" />
             </States>
             <Potential type="Delta">
               <Variables>
@@ -712,6 +734,16 @@
         </Branches>
       </Potential>
       <Potential type="Linear regression" role="conditionalProbability">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    The age at which the patient entered the current state is computed as the 
+    current age minus the time spent in the current state: Age at state entry 
+    [i] = Age [i] - Time in state [i]
+  </body>
+</html>]]></Comment>
         <Variables>
           <Variable name="Age at state entry" timeSlice="0" />
           <Variable name="Age" timeSlice="0" />
@@ -770,7 +802,7 @@
       </Potential>
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
-          <Variable name="CD4 gt 15" timeSlice="0" />
+          <Variable name="CD4% &gt; 15" timeSlice="0" />
           <Variable name="State" timeSlice="0" />
         </Variables>
         <TopVariable name="State" timeSlice="0" />
@@ -778,23 +810,23 @@
           <Branch>
             <States>
               <State name="dead" />
-              <State name="CD4 lt 7" />
-              <State name="CD4 8_15" />
+              <State name="CD4% &lt; 8" />
+              <State name="CD4% 8–15" />
             </States>
             <Potential type="Table">
               <Variables>
-                <Variable name="CD4 gt 15" timeSlice="0" />
+                <Variable name="CD4% &gt; 15" timeSlice="0" />
               </Variables>
               <Values>1.0 0.0</Values>
             </Potential>
           </Branch>
           <Branch>
             <States>
-              <State name="CD4 gt 15" />
+              <State name="CD4% &gt; 15" />
             </States>
             <Potential type="Table">
               <Variables>
-                <Variable name="CD4 gt 15" timeSlice="0" />
+                <Variable name="CD4% &gt; 15" timeSlice="0" />
               </Variables>
               <Values>0.0 1.0</Values>
             </Potential>
@@ -803,7 +835,7 @@
       </Potential>
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
-          <Variable name="CD4 8_15" timeSlice="0" />
+          <Variable name="CD4% 8–15" timeSlice="0" />
           <Variable name="State" timeSlice="0" />
         </Variables>
         <TopVariable name="State" timeSlice="0" />
@@ -811,23 +843,23 @@
           <Branch>
             <States>
               <State name="dead" />
-              <State name="CD4 lt 7" />
-              <State name="CD4 gt 15" />
+              <State name="CD4% &lt; 8" />
+              <State name="CD4% &gt; 15" />
             </States>
             <Potential type="Table">
               <Variables>
-                <Variable name="CD4 8_15" timeSlice="0" />
+                <Variable name="CD4% 8–15" timeSlice="0" />
               </Variables>
               <Values>1.0 0.0</Values>
             </Potential>
           </Branch>
           <Branch>
             <States>
-              <State name="CD4 8_15" />
+              <State name="CD4% 8–15" />
             </States>
             <Potential type="Table">
               <Variables>
-                <Variable name="CD4 8_15" timeSlice="0" />
+                <Variable name="CD4% 8–15" timeSlice="0" />
               </Variables>
               <Values>0.0 1.0</Values>
             </Potential>
@@ -845,8 +877,8 @@
         <UtilityVariable name="Inpatient costs" timeSlice="0" />
         <Variables>
           <Variable name="Therapy" />
-          <Variable name="CD4 gt 15" timeSlice="0" />
-          <Variable name="CD4 8_15" timeSlice="0" />
+          <Variable name="CD4% &gt; 15" timeSlice="0" />
+          <Variable name="CD4% 8–15" timeSlice="0" />
           <Variable name="Age" timeSlice="0" />
           <Variable name="State" timeSlice="0" />
         </Variables>
@@ -854,23 +886,23 @@
         <Branches>
           <Branch>
             <States>
-              <State name="CD4 lt 7" />
-              <State name="CD4 8_15" />
-              <State name="CD4 gt 15" />
+              <State name="CD4% &lt; 8" />
+              <State name="CD4% 8–15" />
+              <State name="CD4% &gt; 15" />
             </States>
             <Potential type="Exponential">
               <UtilityVariable name="Inpatient costs" timeSlice="0" />
               <Variables>
                 <Variable name="Therapy" />
-                <Variable name="CD4 gt 15" timeSlice="0" />
-                <Variable name="CD4 8_15" timeSlice="0" />
+                <Variable name="CD4% &gt; 15" timeSlice="0" />
+                <Variable name="CD4% 8–15" timeSlice="0" />
                 <Variable name="Age" timeSlice="0" />
               </Variables>
               <Coefficients>-0.0016163 -0.9416483 -1.226022 -0.8080182 4.016486</Coefficients>
               <Covariates>
                 <Covariate>Age [0]*12</Covariate>
-                <Covariate>CD4 8_15 [0]</Covariate>
-                <Covariate>CD4 gt 15 [0]</Covariate>
+                <Covariate>CD4% 8–15 [0]</Covariate>
+                <Covariate>CD4% &gt; 15 [0]</Covariate>
                 <Covariate>Therapy</Covariate>
                 <Covariate>Constant</Covariate>
               </Covariates>
@@ -892,8 +924,8 @@
         <UtilityVariable name="Outpatient costs" timeSlice="0" />
         <Variables>
           <Variable name="Therapy" />
-          <Variable name="CD4 gt 15" timeSlice="0" />
-          <Variable name="CD4 8_15" timeSlice="0" />
+          <Variable name="CD4% &gt; 15" timeSlice="0" />
+          <Variable name="CD4% 8–15" timeSlice="0" />
           <Variable name="Age" timeSlice="0" />
           <Variable name="State" timeSlice="0" />
         </Variables>
@@ -901,23 +933,23 @@
         <Branches>
           <Branch>
             <States>
-              <State name="CD4 lt 7" />
-              <State name="CD4 8_15" />
-              <State name="CD4 gt 15" />
+              <State name="CD4% &lt; 8" />
+              <State name="CD4% 8–15" />
+              <State name="CD4% &gt; 15" />
             </States>
             <Potential type="Exponential">
               <UtilityVariable name="Outpatient costs" timeSlice="0" />
               <Variables>
                 <Variable name="Therapy" />
-                <Variable name="CD4 gt 15" timeSlice="0" />
-                <Variable name="CD4 8_15" timeSlice="0" />
+                <Variable name="CD4% &gt; 15" timeSlice="0" />
+                <Variable name="CD4% 8–15" timeSlice="0" />
                 <Variable name="Age" timeSlice="0" />
               </Variables>
               <Coefficients>-5.999E-4 0.0095913 -0.0572336 -0.0215848 3.025844</Coefficients>
               <Covariates>
                 <Covariate>Age [0]*12</Covariate>
-                <Covariate>CD4 8_15 [0]</Covariate>
-                <Covariate>CD4 gt 15 [0]</Covariate>
+                <Covariate>CD4% 8–15 [0]</Covariate>
+                <Covariate>CD4% &gt; 15 [0]</Covariate>
                 <Covariate>Therapy</Covariate>
                 <Covariate>Constant</Covariate>
               </Covariates>
@@ -945,9 +977,9 @@
         <Branches>
           <Branch>
             <States>
-              <State name="CD4 lt 7" />
-              <State name="CD4 8_15" />
-              <State name="CD4 gt 15" />
+              <State name="CD4% &lt; 8" />
+              <State name="CD4% 8–15" />
+              <State name="CD4% &gt; 15" />
             </States>
             <Potential type="Table">
               <UtilityVariable name="QALYs" timeSlice="0" />
@@ -979,9 +1011,9 @@
         <Branches>
           <Branch>
             <States>
-              <State name="CD4 lt 7" />
-              <State name="CD4 8_15" />
-              <State name="CD4 gt 15" />
+              <State name="CD4% &lt; 8" />
+              <State name="CD4% 8–15" />
+              <State name="CD4% &gt; 15" />
             </States>
             <Potential type="Tree/ADD">
               <UtilityVariable name="Drug costs" timeSlice="0" />
