@@ -3,7 +3,7 @@
   <ProbNet type="DAN">
     <Variables>
       <Variable name="Result 1" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="240" y="68" />
+        <Coordinates x="245" y="78" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -12,7 +12,7 @@
         </States>
       </Variable>
       <Variable name="Result 2" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="240" y="166" />
+        <Coordinates x="245" y="176" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -21,7 +21,7 @@
         </States>
       </Variable>
       <Variable name="Result 3" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="240" y="259" />
+        <Coordinates x="245" y="269" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -30,7 +30,7 @@
         </States>
       </Variable>
       <Variable name="Quality of wooer" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="504" y="57" />
+        <Coordinates x="497" y="32" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -48,7 +48,7 @@
         </States>
       </Variable>
       <Variable name="Quality of general" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="701" y="137" />
+        <Coordinates x="736" y="152" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -75,7 +75,7 @@
         </States>
       </Variable>
       <Variable name="Noble descent" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="111" y="391" />
+        <Coordinates x="677" y="303" />
         <Unit />
         <AlwaysObserved />
         <Precision>0.01</Precision>
@@ -85,7 +85,7 @@
         </States>
       </Variable>
       <Variable name="Task 1" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="100" y="68" />
+        <Coordinates x="105" y="78" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -94,7 +94,7 @@
         </States>
       </Variable>
       <Variable name="Task 2" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="100" y="166" />
+        <Coordinates x="105" y="176" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -103,7 +103,7 @@
         </States>
       </Variable>
       <Variable name="Task 3" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="100" y="261" />
+        <Coordinates x="105" y="271" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -121,7 +121,7 @@
         </States>
       </Variable>
       <Variable name="War" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="710" y="33" />
+        <Coordinates x="745" y="48" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -130,7 +130,7 @@
         </States>
       </Variable>
       <Variable name="Retire" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="836" y="107" />
+        <Coordinates x="871" y="122" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -139,7 +139,7 @@
         </States>
       </Variable>
       <Variable name="U1" type="numeric" role="utility" isInput="false">
-        <Coordinates x="504" y="136" />
+        <Coordinates x="511" y="122" />
         <Unit />
         <Precision>0.0</Precision>
         <States>
@@ -147,7 +147,7 @@
         </States>
       </Variable>
       <Variable name="U2" type="numeric" role="utility" isInput="false">
-        <Coordinates x="960" y="348" />
+        <Coordinates x="925" y="349" />
         <Unit />
         <Precision>0.0</Precision>
         <States>
@@ -155,7 +155,7 @@
         </States>
       </Variable>
       <Variable name="U3" type="numeric" role="utility" isInput="false">
-        <Coordinates x="954" y="107" />
+        <Coordinates x="989" y="122" />
         <Unit />
         <Precision>0.0</Precision>
         <States>
@@ -163,7 +163,7 @@
         </States>
       </Variable>
       <Variable name="cost task 1" type="numeric" role="utility" isInput="false">
-        <Coordinates x="100" y="113" />
+        <Coordinates x="105" y="123" />
         <Unit />
         <Precision>0.0</Precision>
         <States>
@@ -171,7 +171,7 @@
         </States>
       </Variable>
       <Variable name="cost task 2" type="numeric" role="utility" isInput="false">
-        <Coordinates x="100" y="210" />
+        <Coordinates x="105" y="220" />
         <Unit />
         <Precision>0.0</Precision>
         <States>
@@ -179,7 +179,7 @@
         </States>
       </Variable>
       <Variable name="cost task 3" type="numeric" role="utility" isInput="false">
-        <Coordinates x="100" y="306" />
+        <Coordinates x="105" y="316" />
         <Unit />
         <Precision>0.0</Precision>
         <States>
@@ -195,7 +195,7 @@
         </States>
       </Variable>
       <Variable name="cost war" type="numeric" role="utility" isInput="false">
-        <Coordinates x="836" y="33" />
+        <Coordinates x="871" y="48" />
         <Unit />
         <Precision>0.0</Precision>
         <States>
@@ -203,7 +203,7 @@
         </States>
       </Variable>
       <Variable name="cost retirement" type="numeric" role="utility" isInput="false">
-        <Coordinates x="969" y="199" />
+        <Coordinates x="1004" y="214" />
         <Unit />
         <Precision>0.0</Precision>
         <States>
