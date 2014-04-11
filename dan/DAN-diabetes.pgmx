@@ -1,6 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      &quot;Diabetes diagnosis problem&quot;, proposed in:
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      R. Demirer and P. P. Shenoy, &quot;Sequential valuation networks for 
+      asymmetric decision problems&quot;, <i>European Journal of Operational 
+      Research</i>, vol. 169, pp. 286&#8211;309, 2006.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      It is described as followed:
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      &quot;Consider a physician who is trying to diagnose whether or not a patient 
+      is suffering from Diabetes. Diabetes has two symptoms, glucose in urine, 
+      and glucose in blood. Assume we have a Bayes net model for the three 
+      variables&#8212;Diabetes (D), glucose in blood (B) and glucose in urine (U)&#8212;in 
+      which the joint distribution for the three variables P(D, B, U) factors 
+      into three conditionals, P(D), P(B | D), and P(U | D, B). Furthermore, 
+      assume that D has two states, d for Diabetes is present, and ~d for 
+      Diabetes is absent, U has two states, u for elevated glucose levels in 
+      urine, and ~u for normal glucose level in urine, and B has two states, b 
+      for elevated glucose levels in blood, and ~b for normal glucose level in 
+      blood. The physician first decides (FT) whether to order a urine test 
+      (ut) or a blood test (bt) or neither (nt). After the physician has made 
+      this decision and observed the results (if any), she next has to decide 
+      whether or not to order a second test (ST). The choices available for 
+      the second test decision depend on the decision made at FT. If FT = bt, 
+      then the choices for ST are either ut or nt. If FT = ut, then the 
+      choices for ST are either bt or nt. Finally, after the physician has 
+      observed the results of the second test (if any), she then has to decide 
+      whether to treat the patient for Diabetes or not. As described so far, 
+      one model of the problem has three chance variables, D, U, B, and three 
+      decision variables FT (first test), ST (second test), and TD (treat for 
+      Diabetes).&quot;
+    </p>
+  </body>
+</html>]]></Comment>
     <Variables>
       <Variable name="Urine test result" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="533" y="248" />
@@ -12,6 +63,16 @@
         </States>
       </Variable>
       <Variable name="Symptom" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Whether the patient has the symptom.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="290" y="92" />
         <Unit />
         <AlwaysObserved />
@@ -22,6 +83,16 @@
         </States>
       </Variable>
       <Variable name="Diabetes" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Whether the patient has diabetes.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="387" y="42" />
         <Unit />
         <Precision>0.01</Precision>
@@ -40,6 +111,16 @@
         </States>
       </Variable>
       <Variable name="Dec: Blood Test" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Whether to do the blood test or not.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="172" y="160" />
         <Unit />
         <Precision>0.01</Precision>
@@ -49,6 +130,16 @@
         </States>
       </Variable>
       <Variable name="Dec: Urine test" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Whether to do the urine test or not.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="573" y="161" />
         <Unit />
         <Precision>0.01</Precision>
@@ -58,6 +149,16 @@
         </States>
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Whether to do apply the diabetes therpy to the patient or not.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="305" y="364" />
         <Unit />
         <Precision>0.01</Precision>

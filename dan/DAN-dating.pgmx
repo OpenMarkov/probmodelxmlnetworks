@@ -1,8 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      &quot;The dating problem&quot;, proposed in:
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      T. D. Nielsen and F. Jensen, &quot;Representing and solving asymmetric 
+      bayesian decision problems,&quot; in <i>Proceedings of the 16th Annual 
+      Conference on Uncertainty in Artificial Intelligence</i> (UAI-2000), (S 
+      an Francisco, CA), pp. 416&#8211;425, Morgan Kaufmann, 2000.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      It is described as follows:
+    </p>
+    <p style="margin-top: 0">
+      &quot;Joe has to decide whether or not to ask a girl he has recently met on a 
+      date. If Joe decides ot to ask her out he can choose either to stay at 
+      home and watch TV or visit a night club; before taking that decision Joe 
+      observes what programs will be on TV that night. The pleasure of staying 
+      at home is influenced by his liking of the program watched, whereas the 
+      pleasure of going to a night club is dependent on the comfort of going 
+      to that night club and the entrance fee; comfort is dependent on whether 
+      Joe likes the night club and whether he meets any friends there.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      If Joe decides to ask her out her response will depend on her feelings 
+      towards him. If she declunes the date, Joe can decide to go to a night 
+      club or stay at home and watch TV; we assume that the two &quot;staying at 
+      home scenarios are the same&quot;. If she accepts to go on a date with him, 
+      Joe will ask her whether she wants to go to a restaurant or to the 
+      movies. The choice of movie (decided by Joe) may influence her mood 
+      which in turn may influence Joe's satisfaction concerning the evening. 
+      Similarly, the choice of the menu (decided by Joe) might influence Joe's 
+      satisfaction.&quot;
+    </p>
+  </body>
+</html>]]></Comment>
     <Variables>
       <Variable name="Accept" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents whether Emily accepts to go out on a date with 
+      Joe.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="262" y="345" />
         <Unit />
         <Precision>0.01</Precision>
@@ -12,6 +72,17 @@
         </States>
       </Variable>
       <Variable name="ToDo" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents Emily's choice about what to do on the date: 
+      either watch a movie or go to a restaurant.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="385" y="424" />
         <Unit />
         <Precision>0.01</Precision>
@@ -21,7 +92,17 @@
         </States>
       </Variable>
       <Variable name="LikesMe" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="180" y="463" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents whether Emily likes Joe.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="181" y="463" />
         <Unit />
         <Precision>0.01</Precision>
         <States>
@@ -30,6 +111,16 @@
         </States>
       </Variable>
       <Variable name="TV" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents whether Joe likes what they are putting on TV.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="415" y="30" />
         <Unit />
         <AlwaysObserved />
@@ -40,6 +131,16 @@
         </States>
       </Variable>
       <Variable name="TVExp" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents whether Joe enjoys or not watching TV.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="581" y="73" />
         <Unit />
         <Precision>0.01</Precision>
@@ -49,6 +150,16 @@
         </States>
       </Variable>
       <Variable name="Club" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents whether Joe likes the night club he visits.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="578" y="154" />
         <Unit />
         <Precision>0.01</Precision>
@@ -58,6 +169,16 @@
         </States>
       </Variable>
       <Variable name="MeetFr" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents whether Joe meets his friends in the night club.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="583" y="216" />
         <Unit />
         <Precision>0.01</Precision>
@@ -67,6 +188,16 @@
         </States>
       </Variable>
       <Variable name="NCExp" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents whether Joe enjoys or not going to a night club.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="751" y="183" />
         <Unit />
         <Precision>0.01</Precision>
@@ -76,6 +207,16 @@
         </States>
       </Variable>
       <Variable name="mMood" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents Emily's node and it is influenced by Joe&#180;s choice of movie.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="648" y="308" />
         <Unit />
         <Precision>0.01</Precision>
@@ -85,6 +226,16 @@
         </States>
       </Variable>
       <Variable name="mExp" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents whether Joe has a go time on the date with Emily
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="740" y="371" />
         <Unit />
         <Precision>0.01</Precision>
@@ -94,6 +245,16 @@
         </States>
       </Variable>
       <Variable name="rMood" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents Emily's node and it is influenced by Joe&#180;s choice of menu.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="648" y="433" />
         <Unit />
         <Precision>0.01</Precision>
@@ -103,6 +264,16 @@
         </States>
       </Variable>
       <Variable name="rExp" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents whether Joe has a go time on the date with Emily
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="756" y="491" />
         <Unit />
         <Precision>0.01</Precision>
@@ -112,6 +283,19 @@
         </States>
       </Variable>
       <Variable name="Ask?" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents whether Joe decides to ask Emily on a date or 
+      not. If he decides to ask, the Accept variable is revealed and otherwise 
+      it is restricted, i.e., the Accept variable makes no sense if he decides 
+      not to ask.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="117" y="237" />
         <Unit />
         <Precision>0.01</Precision>
@@ -121,6 +305,17 @@
         </States>
       </Variable>
       <Variable name="NClub?" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents the decision whether to visit a night club or 
+      not (and therefore stay at home).
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="370" y="176" />
         <Unit />
         <Precision>0.01</Precision>
@@ -130,6 +325,17 @@
         </States>
       </Variable>
       <Variable name="Movie" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      The decision about what kind of movie to watch: an action movie or a 
+      romantic comedy.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="546" y="371" />
         <Unit />
         <Precision>0.01</Precision>
@@ -139,6 +345,17 @@
         </States>
       </Variable>
       <Variable name="Rest" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      The decision on what kind of menu to choose: an expensive one or a cheap 
+      one.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="541" y="491" />
         <Unit />
         <Precision>0.01</Precision>
@@ -148,6 +365,16 @@
         </States>
       </Variable>
       <Variable name="U TVExp" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents the pleasure of watching TV.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="861" y="73" />
         <Unit />
         <Precision>0.01</Precision>
@@ -156,6 +383,16 @@
         </States>
       </Variable>
       <Variable name="U NCExp" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents the fun Joe has in the night club.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="864" y="181" />
         <Unit />
         <Precision>0.01</Precision>
@@ -164,6 +401,16 @@
         </States>
       </Variable>
       <Variable name="U mExp" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents how much Joe enjoys going to the movies with Emily.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="863" y="371" />
         <Unit />
         <Precision>0.01</Precision>
@@ -172,6 +419,16 @@
         </States>
       </Variable>
       <Variable name="U rExp" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents how much Joe enjoys going to a restaurant with Emily.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="870" y="491" />
         <Unit />
         <Precision>0.01</Precision>

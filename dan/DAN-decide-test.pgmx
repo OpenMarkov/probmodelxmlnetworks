@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
+    <Comment showWhenOpeningNetwork="false"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This problem consists in deciding how to treat a patient that may suffer 
+      from a certain disease. The decision maker may order a test to be done 
+      and treat the patient depending on the result of the test.
+    </p>
+  </body>
+</html>]]></Comment>
     <Variables>
       <Variable name="Disease" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="125" y="58" />

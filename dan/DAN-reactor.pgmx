@@ -1,6 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      &quot;The Choice of a Power Reactor&quot;
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      It was proposed in:
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Z. Covaliu and R. M. Oliver, &quot;Representation and solution of decision 
+      problems using sequential decision diagrams&quot;, <i>Management Science</i>, 
+      vol. 41,
+    </p>
+    <p style="margin-top: 0">
+      pp. 1860&#8211;1881, 1995.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      And it is described as follows:
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      &quot;Consider the problem of choosing a nuclear power reactor to provide 
+      future energy needs. If the decision maker decides to build such a 
+      reactor he or she can either select a &quot;conventional&quot; type or an 
+      &quot;advanced&quot; type. The latter, if successful, is more promising in its 
+      economic return, but having larger uncertainties is riskier. Before 
+      making the main decision, the decision maker can conduct tests, at a 
+      known cost, of critical components of the advanced reactor, the results 
+      of which will reduce some uncertainties related to the prospects of 
+      this, but not of the conventional, reactor. There are at most two 
+      decisions to be made denoted by D1 and D2. Initially, one of three 
+      alternatives has to be chosen: doing nothing (Di = dn), building with no 
+      test (Dl = nt), and testing (Dl = t). If the initial decision is to 
+      build without testing, a second decision must be made on the reactor 
+      type: conventional (D2 c) or advanced (D2 = a). If D1 = t, the test 
+      outcome, denoted by T, may be excellent (T = e), good (T = g), or bad (T 
+      = b). In the latter case, the advanced option is not viable, and the 
+      conventional reactor will be constructed.&quot;
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      It is worth noting we have added the possibility of not building any 
+      reactor at all.
+    </p>
+  </body>
+</html>]]></Comment>
     <Variables>
       <Variable name="Result of advanced reactor" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="472" y="321" />
@@ -13,6 +75,16 @@
         </States>
       </Variable>
       <Variable name="Result of test" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      The result of the test of of critical components of the advanced reactor.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="310" y="146" />
         <Unit />
         <Precision>0.01</Precision>
@@ -32,6 +104,17 @@
         </States>
       </Variable>
       <Variable name="Advanced reactor reliability" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents the probability to have a limited or a major accident in an 
+      advanced reactor.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="438" y="67" />
         <Unit />
         <Precision>0.01</Precision>
@@ -42,6 +125,17 @@
         </States>
       </Variable>
       <Variable name="Test decision" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Represents the decision over to do or not the test of the critical 
+      components of an advanced reactor
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="146" y="64" />
         <Unit />
         <Precision>0.01</Precision>
@@ -51,6 +145,17 @@
         </States>
       </Variable>
       <Variable name="Build decision" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      The decision over what kind of reactor to build (or not to build a 
+      reactor at all).
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="310" y="233" />
         <Unit />
         <Precision>0.01</Precision>
@@ -61,6 +166,16 @@
         </States>
       </Variable>
       <Variable name="Cost of test" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      The cost of the test of of critical components of the advanced reactor.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="99" y="141" />
         <Unit />
         <Precision>0.01</Precision>

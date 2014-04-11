@@ -1,8 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
+    <Comment showWhenOpeningNetwork="false"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      &quot;MEDIASTINET&quot; is an influence diagram proposed in next references:
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      M. Luque, &quot;Probabilistic Graphical Models for Decision Making in 
+      Medicine&quot;. PhD thesis, UNED, Madrid, 2009.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      M. Luque and F. J. D&#237;ez and C. Disdier, &quot;A decision support system for 
+      the mediastinal staging of non-small cell lung cancer&quot;. In <i>Proceedings 
+      of the 8th Bayesian Modelling Applications Workshop</i>, (Barcelona, 
+      Spain).
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      This is a decision analysis network (DAN) adapted from the influence 
+      diagram of MEDIASTINET. The DAN is described as follows:
+    </p>
+    <p style="margin-top: 0">
+      &quot;A doctor has to decide how to treat a patient that suffers from 
+      non-small cell lung cancer. The doctor first has to determine whether 
+      there are metastasis or not. A CT scan is always performed to a patient. 
+      Additionally, the doctor can perform other tests to study the 
+      mediastinum: TBNA, PET, mediastinoscopy, EBUS and EUS...&quot;
+    </p>
+  </body>
+</html>]]></Comment>
     <Variables>
       <Variable name="N2 N3" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Even though the N factor of TNM classification of lung cancer takes on 
+      four possible values, from N0 to N3, we have modeled it as a binary 
+      variable: we have grouped N0 and N1 into a state (value absent), which 
+      means that the cancer is operable, and N2 and N3 into another state 
+      (value present), which means that it is inoperable.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="331" y="25" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -15,6 +72,16 @@
         </States>
       </Variable>
       <Variable name="CT scan" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Result of CT scan.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="634" y="27" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -28,6 +95,16 @@
         </States>
       </Variable>
       <Variable name="TBNA" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Result of TBNA.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="200" y="197" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -40,6 +117,16 @@
         </States>
       </Variable>
       <Variable name="PET" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Result of PET.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="357" y="177" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -53,6 +140,16 @@
         </States>
       </Variable>
       <Variable name="EBUS" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Result of EBUS.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="480" y="239" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -65,7 +162,17 @@
         </States>
       </Variable>
       <Variable name="EUS" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="671" y="244" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Result of EUS.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="646" y="230" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -77,6 +184,16 @@
         </States>
       </Variable>
       <Variable name="MED" type="finiteStates" role="chance" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Result of mediastinoscopy.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="866" y="224" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -89,7 +206,18 @@
         </States>
       </Variable>
       <Variable name="MED Sv" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="966" y="220" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents whether the patient has survived to the 
+      mediastinoscopy.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="995" y="189" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -101,6 +229,16 @@
         </States>
       </Variable>
       <Variable name="Dec:TBNA" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Decision about whether to perform the TBNA.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="134" y="93" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -113,7 +251,17 @@
         </States>
       </Variable>
       <Variable name="Dec:PET" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="287" y="103" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Decision about whether to perform the PET.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="272" y="92" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -125,6 +273,16 @@
         </States>
       </Variable>
       <Variable name="Dec:MED" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Decision about whether to perform the mediastinoscopy.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="901" y="131" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -150,6 +308,16 @@
         </States>
       </Variable>
       <Variable name="Dec:EBUS" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Decision about whether to perform the EBUS.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="500" y="153" />
         <Unit />
         <Precision>0.01</Precision>
@@ -159,6 +327,16 @@
         </States>
       </Variable>
       <Variable name="Dec:EUS" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Decision about whether to perform the EUS.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="711" y="142" />
         <Unit />
         <Precision>0.01</Precision>
@@ -182,6 +360,16 @@
         </States>
       </Variable>
       <Variable name="Inmediate Survival" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variables represents the probability of survival to the treatment.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="857" y="414" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -196,7 +384,18 @@
         </States>
       </Variable>
       <Variable name="MED Survival" type="numeric" role="utility" isInput="false">
-        <Coordinates x="1052" y="260" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents whether the patient has survived to the 
+      mediastinoscopy.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="1154" y="303" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -224,7 +423,17 @@
         </States>
       </Variable>
       <Variable name="TBNA Morbidity" type="numeric" role="utility" isInput="false">
-        <Coordinates x="157" y="232" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Morbidity of TBNA.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="164" y="244" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -238,7 +447,17 @@
         </States>
       </Variable>
       <Variable name="MED Morbidity" type="numeric" role="utility" isInput="false">
-        <Coordinates x="977" y="292" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Morbidity of mediastinoscopy.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="961" y="322" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -252,6 +471,16 @@
         </States>
       </Variable>
       <Variable name="EUS Morbidity" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Morbidity of EUS.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="776" y="314" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -266,6 +495,16 @@
         </States>
       </Variable>
       <Variable name="EBUS Morbidity" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Morbidity of EBUS.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="564" y="310" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -294,6 +533,16 @@
         </States>
       </Variable>
       <Variable name="Cost:CT scan" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Economic cost of CT scan.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="80" y="448" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -308,6 +557,16 @@
         </States>
       </Variable>
       <Variable name="Cost:TBNA" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Economic cost of TBNA.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="89" y="184" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -322,6 +581,16 @@
         </States>
       </Variable>
       <Variable name="Cost:EBUS" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Economic cost of EBUS.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="528" y="271" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -336,6 +605,16 @@
         </States>
       </Variable>
       <Variable name="Cost:EUS" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Economic cost of EUS.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="708" y="278" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -350,6 +629,16 @@
         </States>
       </Variable>
       <Variable name="Cost:MED" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Economic cost of mediastinoscopy.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="915" y="257" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -364,7 +653,17 @@
         </States>
       </Variable>
       <Variable name="Cost:PET" type="numeric" role="utility" isInput="false">
-        <Coordinates x="332" y="212" />
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Economic cost of PET.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="331" y="240" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -378,6 +677,16 @@
         </States>
       </Variable>
       <Variable name="Cost:Treatment" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Economic cost of treatment.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="385" y="470" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -792,7 +1101,7 @@
           <Variable name="MED Sv" />
           <Variable name="Dec:MED" />
         </Variables>
-        <Values>0.0 1.0 0.03703703703703709 0.9629629629629629</Values>
+        <Values>0.0 1.0 0.037037037 0.962962963</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Survivors QALE" />
