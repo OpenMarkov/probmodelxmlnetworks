@@ -1,0 +1,30 @@
+##### Files to ignore 
+syntax: glob
+
+### General files to ignore
+*~
+*.bak
+
+### Microsoft Office backups
+*.wbk
+
+### LaTeX auxiliary files
+# Gedit LaTeX ini file
+.*.ini
+# LaTeX compilation artifacts
+*.aux
+*.bbl
+*.blg
+*.brf
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.thm
+*.toc
+*.vrb
+*.fdb_latexmk
+*.pdfsync

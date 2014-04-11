@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="DAN">
+    <Variables>
+      <Variable name="Accept" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="262" y="345" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="ToDo" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="385" y="424" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="restaurant" />
+          <State name="movie" />
+        </States>
+      </Variable>
+      <Variable name="LikesMe" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="180" y="463" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="TV" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="415" y="30" />
+        <Unit />
+        <AlwaysObserved />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="good" />
+          <State name="bad" />
+        </States>
+      </Variable>
+      <Variable name="TVExp" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="581" y="73" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Club" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="578" y="154" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="MeetFr" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="583" y="216" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="NCExp" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="751" y="183" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="mMood" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="648" y="308" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="bad" />
+          <State name="good" />
+        </States>
+      </Variable>
+      <Variable name="mExp" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="740" y="371" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="rMood" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="648" y="433" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="bad" />
+          <State name="good" />
+        </States>
+      </Variable>
+      <Variable name="rExp" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="756" y="491" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Ask?" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="117" y="237" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="NClub?" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="370" y="176" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Movie" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="546" y="371" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="romantic" />
+          <State name="action" />
+        </States>
+      </Variable>
+      <Variable name="Rest" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="541" y="491" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="cheap" />
+          <State name="expensive" />
+        </States>
+      </Variable>
+      <Variable name="U TVExp" type="numeric" role="utility" isInput="false">
+        <Coordinates x="861" y="73" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="U NCExp" type="numeric" role="utility" isInput="false">
+        <Coordinates x="864" y="181" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="U mExp" type="numeric" role="utility" isInput="false">
+        <Coordinates x="863" y="371" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+      <Variable name="U rExp" type="numeric" role="utility" isInput="false">
+        <Coordinates x="870" y="491" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <States>
+          <State name="" />
+        </States>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="Accept" />
+        <Variable name="NClub?" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Accept" />
+            <Variable name="NClub?" />
+          </Variables>
+          <Values>1.0 0.0 1.0 0.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="Accept" />
+        <Variable name="ToDo" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Accept" />
+            <Variable name="ToDo" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="ToDo" />
+        <Variable name="Movie" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="ToDo" />
+            <Variable name="Movie" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0 0.0 1.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="ToDo" />
+        <Variable name="Rest" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="ToDo" />
+            <Variable name="Rest" />
+          </Variables>
+          <Values>1.0 0.0 1.0 0.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="LikesMe" />
+        <Variable name="Accept" />
+      </Link>
+      <Link directed="true">
+        <Variable name="LikesMe" />
+        <Variable name="ToDo" />
+      </Link>
+      <Link directed="true">
+        <Variable name="TV" />
+        <Variable name="TVExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="TVExp" />
+        <Variable name="U TVExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Club" />
+        <Variable name="NCExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="MeetFr" />
+        <Variable name="NCExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="NCExp" />
+        <Variable name="U NCExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="mMood" />
+        <Variable name="mExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="mExp" />
+        <Variable name="U mExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="rMood" />
+        <Variable name="rExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="rExp" />
+        <Variable name="U rExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Ask?" />
+        <Variable name="Accept" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Ask?" />
+            <Variable name="Accept" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+          <State name="no" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Ask?" />
+        <Variable name="NClub?" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Ask?" />
+            <Variable name="NClub?" />
+          </Variables>
+          <Values>1.0 0.0 1.0 0.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="NClub?" />
+        <Variable name="Club" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="NClub?" />
+            <Variable name="Club" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="NClub?" />
+        <Variable name="MeetFr" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="NClub?" />
+            <Variable name="MeetFr" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="yes" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="NClub?" />
+        <Variable name="TVExp" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="NClub?" />
+            <Variable name="TVExp" />
+          </Variables>
+          <Values>1.0 0.0 1.0 0.0</Values>
+        </Potential>
+        <RevelationCondition>
+          <State name="no" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Movie" />
+        <Variable name="mMood" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Movie" />
+        <Variable name="mExp" />
+        <RevelationCondition>
+          <State name="action" />
+          <State name="romantic" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Rest" />
+        <Variable name="rMood" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Rest" />
+        <Variable name="rExp" />
+        <RevelationCondition>
+          <State name="expensive" />
+          <State name="cheap" />
+        </RevelationCondition>
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Accept" />
+          <Variable name="LikesMe" />
+          <Variable name="Ask?" />
+        </Variables>
+        <Values>0.0 0.0 0.0 0.0 0.99 0.01 0.25 0.75</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="ToDo" />
+          <Variable name="Accept" />
+          <Variable name="LikesMe" />
+        </Variables>
+        <Values>0.0 0.0 0.65 0.35 0.0 0.0 0.15 0.85</Values>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="LikesMe" />
+        </Variables>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="TV" />
+        </Variables>
+        <Values>0.15 0.85</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="TVExp" />
+          <Variable name="NClub?" />
+          <Variable name="TV" />
+        </Variables>
+        <Values>0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Club" />
+          <Variable name="NClub?" />
+        </Variables>
+        <Values>0.0 0.0 0.22 0.78</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="MeetFr" />
+          <Variable name="NClub?" />
+        </Variables>
+        <Values>0.0 0.0 0.16 0.84</Values>
+      </Potential>
+      <Potential type="ICIModel" role="conditionalProbability">
+        <Variables>
+          <Variable name="NCExp" />
+          <Variable name="MeetFr" />
+          <Variable name="Club" />
+        </Variables>
+        <Model>OR / MAX</Model>
+        <Subpotentials>
+          <Potential type="Table">
+            <Variables>
+              <Variable name="NCExp" />
+              <Variable name="MeetFr" />
+            </Variables>
+            <Values>1.0 0.0 0.0 1.0</Values>
+          </Potential>
+          <Potential type="Table">
+            <Variables>
+              <Variable name="NCExp" />
+              <Variable name="Club" />
+            </Variables>
+            <Values>1.0 0.0 0.0 1.0</Values>
+          </Potential>
+          <Potential type="Table">
+            <Variables>
+              <Variable name="NCExp" />
+            </Variables>
+            <Values>0.99 0.01</Values>
+          </Potential>
+        </Subpotentials>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="mMood" />
+          <Variable name="Movie" />
+        </Variables>
+        <Values>0.25 0.75 0.88 0.12</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="mExp" />
+          <Variable name="Movie" />
+          <Variable name="mMood" />
+        </Variables>
+        <Values>0.99 0.01 0.95 0.05 0.15 0.85 0.01 0.99</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="rMood" />
+          <Variable name="Rest" />
+        </Variables>
+        <Values>0.5 0.5 0.2 0.8</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="rExp" />
+          <Variable name="Rest" />
+          <Variable name="rMood" />
+        </Variables>
+        <Values>0.95 0.05 1.0 0.0 0.01 0.99 0.08 0.92</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="U TVExp" />
+        <Variables>
+          <Variable name="TVExp" />
+        </Variables>
+        <Values>-10.0 10.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="U NCExp" />
+        <Variables>
+          <Variable name="NCExp" />
+        </Variables>
+        <Values>-10.0 10.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="U mExp" />
+        <Variables>
+          <Variable name="mExp" />
+        </Variables>
+        <Values>-10.0 10.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="U rExp" />
+        <Variables>
+          <Variable name="rExp" />
+        </Variables>
+        <Values>-10.0 10.0</Values>
+      </Potential>
+    </Potentials>
+    <AdditionalProperties />
+  </ProbNet>
+</ProbModelXML>
