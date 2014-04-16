@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
-    <Comment showWhenOpeningNetwork="false"><![CDATA[<html>
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
   <head>
     
   </head>
@@ -29,18 +29,58 @@
       
     </p>
     <p style="margin-top: 0">
-      
-    </p>
-    <p style="margin-top: 0">
       This is a decision analysis network (DAN) adapted from the influence 
-      diagram of MEDIASTINET. The DAN is described as follows:
+      diagram of MEDIASTINET. The problem represented by this DAN is described 
+      as follows:
     </p>
     <p style="margin-top: 0">
       &quot;A doctor has to decide how to treat a patient that suffers from 
       non-small cell lung cancer. The doctor first has to determine whether 
       there are metastasis or not. A CT scan is always performed to a patient. 
       Additionally, the doctor can perform other tests to study the 
-      mediastinum: TBNA, PET, mediastinoscopy, EBUS and EUS...&quot;
+      mediastinum: TBNA, PET, mediastinoscopy (MED), EBUS and EUS. The 
+      physician can also decide the order of the tests, but according to the 
+      next constraints. The selected tests cannot be performed before the TAC. 
+      The physician can perform an EBUS, an EUS or a mediastinoscopy if she/he 
+      previously performed a PET. After deciding on the tests, the physican 
+      has to decide the treatment. The physician has to consider all the 
+      morbidities, quality adjusted life expectancy, probabilities of 
+      survival, economic costs and value of lambda parameter that were 
+      considered in M. Luque's thesis (see reference indicated above).&quot;
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      The structure of chance and decision variables reflects that the target 
+      and unknown variable is N2N3, which indicates whether there is 
+      metastasis or not. Chance variables representing the results of tests 
+      have a probabilistic relation with the N2N3 variable and result of the 
+      TAC. We must also note that the results of MED, EBUS and EUS depend on 
+      the result of the PET.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      The structure of utility nodes has been built by following the Tatman 
+      and Shachter's influence diagrams extension of super-value nodes. The 
+      structure of utility nodes contains two main parts. The part accumulated 
+      into the node Total_Economic_Cost represents the economic cost of the 
+      medical tests and treatments. The part accumulated into the node 
+      Total_QALE represents the quality adjusted life expectancy of the 
+      patients. Both parts are summed by weighting the Total_Economic_Cost by 
+      the node C2E, which represents the inverse of the lambda parameter 
+      (willingness to pay) used in cost-effectiveness analysis in medicine. 
+      Node Net_Effectiveness represents the global utility function of the DAN.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      The Quality Adjusted Life Expectance (QALE) in utility nodes is measured 
+      in Quality Adjusted Life Years (QALYs). The monetary unit used is the 
+      euro.
     </p>
   </body>
 </html>]]></Comment>
@@ -295,7 +335,7 @@
         </States>
       </Variable>
       <Variable name="Treatment" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="587" y="397" />
+        <Coordinates x="623" y="374" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -346,6 +386,18 @@
         </States>
       </Variable>
       <Variable name="Survivors QALE" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents the quality-adjusted life expectancy of the 
+      survivors to the medical tests (except the mediastinoscopy) and the 
+      treatment.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="553" y="467" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -370,7 +422,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="857" y="414" />
+        <Coordinates x="783" y="426" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -409,6 +461,18 @@
         </States>
       </Variable>
       <Variable name="Net QALE" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents the quality adjusted life expectancy of the 
+      patient disregarding the morbidities of the medical tests (except the 
+      mediastinoscopy).
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="909" y="505" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -519,6 +583,16 @@
         </States>
       </Variable>
       <Variable name="Total QALE" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Total quality adjusted life expectancy of a patiente.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="804" y="557" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -701,6 +775,16 @@
         </States>
       </Variable>
       <Variable name="Total Economic Cost" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Total economic cost of tests and treatments.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="180" y="499" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -715,6 +799,19 @@
         </States>
       </Variable>
       <Variable name="C2E" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents the inverse of lambda, <i>&quot;the willingness to 
+      pay&quot; </i>parameter used in cost-efectiveness analysis). It is used 
+      here to convert the cost into medical effectiveness. The value of lambda 
+      used here has been taken from the Spanish public health system.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="418" y="548" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -729,6 +826,17 @@
         </States>
       </Variable>
       <Variable name="Weighted Economic Cost" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents the transformation of the economic cost into a 
+      medical effectiveness scale.
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="253" y="554" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
@@ -743,6 +851,19 @@
         </States>
       </Variable>
       <Variable name="Net Effectiveness" type="numeric" role="utility" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      This variable represents the net effectiveness, that is the combination 
+      (sum) of two components: the medical effectiveness (represented by the 
+      variable Total_QALE) and the economic cost converted into an 
+      effectiveness scale (represented by the variable Weighted_Economic_Cost).
+    </p>
+  </body>
+</html>]]></Comment>
         <Coordinates x="534" y="612" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
