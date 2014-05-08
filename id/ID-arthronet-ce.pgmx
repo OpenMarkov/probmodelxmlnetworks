@@ -259,6 +259,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="efectividad" />
         <States>
           <State name="" />
         </States>
@@ -334,6 +335,7 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="coste" />
         <States>
           <State name="" />
         </States>
