@@ -1,9 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="InfluenceDiagram">
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Influence diagram for total knee arthroplasty, i.e., for deciding 
+      whether the knee should be replaced with a prosthesis, depending on the 
+      body mass index and the possible presence of diabetes and antibiotic 
+      allergy.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Built by Diego Le&#243;n in collaboration with Rub&#233;n Garc&#237;a-Fraile 
+      (orthopedic surgeon) and F. Javier D&#237;ez and Manuel Luque (supervisors).
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      <b>Reference</b>
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      D. Le&#243;n Guerra. <i><a href="http://www.cisiad.uned.es/tesis/master-thesis-dleon.php">A 
+      Probabilistic Graphical Model for Total Knee Arthroplasty</a></i>. 
+      Master Thesis, Dept. Artificial Intelligence, UNED, Madrid, Spain, 2011.
+    </p>
+  </body>
+</html>
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->]]></Comment>
     <Variables>
       <Variable name="IMC" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="121" y="22" />
+        <Coordinates x="119" y="21" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="IMC" />
@@ -214,9 +254,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Molestias Gammagrafía" type="numeric" role="utility" isInput="false">
         <Coordinates x="342" y="453" />
@@ -229,9 +266,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Molestias Biopsia Sinovial" type="numeric" role="utility" isInput="false">
         <Coordinates x="684" y="547" />
@@ -244,9 +278,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="EVAC Total" type="numeric" role="utility" isInput="false">
         <Coordinates x="326" y="679" />
@@ -259,9 +290,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste Implante" type="numeric" role="utility" isInput="false">
         <Coordinates x="220" y="493" />
@@ -274,9 +302,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste Tratamiento" type="numeric" role="utility" isInput="false">
         <Coordinates x="1064" y="670" />
@@ -289,9 +314,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste Gammagrafia" type="numeric" role="utility" isInput="false">
         <Coordinates x="479" y="500" />
@@ -304,9 +326,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste Biopsia Sinovial" type="numeric" role="utility" isInput="false">
         <Coordinates x="747" y="606" />
@@ -319,9 +338,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste total" type="numeric" role="utility" isInput="false">
         <Coordinates x="658" y="692" />
@@ -334,9 +350,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste ajustado" type="numeric" role="utility" isInput="false">
         <Coordinates x="470" y="745" />
@@ -349,9 +362,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Beneficio neto" type="numeric" role="utility" isInput="false">
         <Coordinates x="328" y="799" />
@@ -364,12 +374,9 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
-      <Variable name="Lambda-inv" type="numeric" role="utility" isInput="false">
-        <Coordinates x="742" y="744" />
+      <Variable name="C2E" type="numeric" role="utility" isInput="false">
+        <Coordinates x="700" y="745" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -379,9 +386,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Mejora Tratamiento" type="numeric" role="utility" isInput="false">
         <Coordinates x="931" y="634" />
@@ -394,9 +398,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
     </Variables>
     <Links>
@@ -581,7 +582,7 @@
         <Variable name="Beneficio neto" />
       </Link>
       <Link directed="true">
-        <Variable name="Lambda-inv" />
+        <Variable name="C2E" />
         <Variable name="Coste ajustado" />
       </Link>
       <Link directed="true">
@@ -743,7 +744,7 @@
         <UtilityVariable name="Coste ajustado" />
         <Variables>
           <Variable name="Coste total" />
-          <Variable name="Lambda-inv" />
+          <Variable name="C2E" />
         </Variables>
       </Potential>
       <Potential type="Sum" role="utility">
@@ -754,7 +755,7 @@
         </Variables>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="Lambda-inv" />
+        <UtilityVariable name="C2E" />
         <Values>-3.33E-5</Values>
       </Potential>
       <Potential type="Table" role="utility">

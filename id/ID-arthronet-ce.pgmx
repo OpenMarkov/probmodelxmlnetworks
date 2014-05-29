@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="InfluenceDiagram">
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Influence diagram for analyzing the cost-effectiveness total knee 
+      arthroplasty (i.e., replacing the knee with a prosthesis), depending on 
+      the body mass index and the possible presence of diabetes and antibiotic 
+      allergy.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Built by Diego Le&#243;n in collaboration with Rub&#233;n Garc&#237;a-Fraile 
+      (orthopedic surgeon) and F. Javier D&#237;ez and Manuel Luque (supervisors).
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      <b>Reference</b>
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      D. Le&#243;n Guerra. <a href="http://www.cisiad.uned.es/tesis/master-thesis-dleon.php"><i>A 
+      Probabilistic Graphical Model for Total Knee Arthroplasty</i></a>. 
+      Master Thesis, Dept. Artificial Intelligence, UNED, Madrid, Spain, 2011.
+    </p>
+  </body>
+</html>
+<!--StartFragment-->
+<!--StartFragment-->]]></Comment>
     <Variables>
       <Variable name="IMC" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="121" y="22" />
@@ -16,7 +52,7 @@
         </States>
       </Variable>
       <Variable name="Diabetes" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="267" y="21" />
+        <Coordinates x="266" y="22" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Diabetes" />
@@ -214,9 +250,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Molestias Gammagrafía" type="numeric" role="utility" isInput="false">
         <Coordinates x="342" y="453" />
@@ -229,9 +262,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Molestias Biopsia Sinovial" type="numeric" role="utility" isInput="false">
         <Coordinates x="684" y="547" />
@@ -244,9 +274,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="EVAC Total" type="numeric" role="utility" isInput="false">
         <Coordinates x="294" y="699" />
@@ -260,9 +287,6 @@
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="efectividad" />
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste Implante" type="numeric" role="utility" isInput="false">
         <Coordinates x="220" y="493" />
@@ -275,9 +299,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste Tratamiento" type="numeric" role="utility" isInput="false">
         <Coordinates x="1064" y="670" />
@@ -290,9 +311,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste Gammagrafia" type="numeric" role="utility" isInput="false">
         <Coordinates x="479" y="500" />
@@ -305,9 +323,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste Biopsia Sinovial" type="numeric" role="utility" isInput="false">
         <Coordinates x="747" y="606" />
@@ -320,9 +335,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Coste total" type="numeric" role="utility" isInput="false">
         <Coordinates x="719" y="701" />
@@ -336,9 +348,6 @@
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="coste" />
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Mejora Tratamiento" type="numeric" role="utility" isInput="false">
         <Coordinates x="931" y="634" />
@@ -351,9 +360,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
     </Variables>
     <Links>

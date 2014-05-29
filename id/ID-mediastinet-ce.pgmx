@@ -1,6 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="InfluenceDiagram">
+    <Comment showWhenOpeningNetwork="false"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Mediastinet was originally a unicriterion influence diagram; a node C2E 
+      (cost to effectiveness), which represented the inverse of the 
+      willingness-to-pay threshold (lambda), was used to convert the economic 
+      costs into the same scale as the effectiveness. In this 
+      cost-effectiveness version, there is a node that represents the total 
+      economic cost and another one that represents the total effectiveness, 
+      but there is no need to convert the one into the other. OpenMarkov is 
+      able to perform a cost-effectiveness analysis that finds out the optimal 
+      intervention for each value of lambda.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      <b>References</b>
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      M. Luque. <i><a href="http://www.cisiad.uned.es/tesis/thesis-mluque.php">Probabilistic 
+      Graphical Models for Decision Making in Medicine</a></i>. PhD thesis, 
+      UNED, Madrid, 2009.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      M. Luque, F. J. D&#237;ez and C. Disdier. <a href="http://ceur-ws.org/Vol-818/paper11.pdf">A 
+      decision support system for the mediastinal staging of non-small cell 
+      lung cancer</a>. In <i>Proceedings of the 8th Bayesian Modelling 
+      Applications Workshop</i>, (Barcelona, Spain).
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      <b>Description of the problem</b>
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      A doctor has to decide how to treat a patient that suffers from 
+      non-small cell lung cancer.
+    </p>
+    <p style="margin-top: 0">
+      The key to select a treatment is whether there is metastasis at the 
+      mediastinum or not. A CT scan is always performed. Then the doctor may 
+      decide to perform TBNA, PET, mediastinoscopy (MED), EBUS, and/or EUS, 
+      and finally chooses a treatment. The problem is to find out the most 
+      cost-effective intervention for each value of willingness-to-pay 
+      threshold (lambda), taking into account the morbidity and economic cost 
+      of each test and each treatment, the quality adjusted life expectancy, 
+      probabilities of survival, and the willingness-to-pay (lambda).
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      <b>Structure of the network</b>
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      The structure of chance and decision variables reflects that the target 
+      and unknown variable is N2N3, which indicates whether there is 
+      metastasis or not. Chance variables representing the results of tests 
+      have a probabilistic relation with the N2N3 variable and result of the 
+      TAC. We must also note that the results of MED, EBUS and EUS depend on 
+      the result of the PET.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      The structure of utility nodes has been built by using super-value nodes 
+      [Tatman and Shachter, 1990]. It consists of two main parts. The node 
+      Total_Economic_Cost and its ancestors represent the economic cost of the 
+      medical tests and treatments. The node Total_QALE and its ancestors 
+      represent the quality adjusted life expectancy of the patients. Both 
+      parts are summed by weighting the Total_Economic_Cost by the node C2E 
+      (cost to effectiveness), which represents the inverse of the lambda 
+      parameter (willingness to pay) used in cost-effectiveness analysis. The 
+      node Net_Effectiveness represents the global utility.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      The Quality Adjusted Life Expectancy (QALE) in utility nodes is measured 
+      in Quality Adjusted Life Years (QALYs). Costs are in euros.
+    </p>
+  </body>
+</html>
+<!--StartFragment-->]]></Comment>
     <Variables>
       <Variable name="N2_N3" type="finiteStates" role="chance" isInput="false">
         <Coordinates x="50" y="27" />
@@ -176,9 +279,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Inmediate_Survival" type="numeric" role="utility" isInput="false">
         <Coordinates x="1024" y="316" />
@@ -190,9 +290,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="MED_Survival" type="numeric" role="utility" isInput="false">
         <Coordinates x="1112" y="374" />
@@ -204,9 +301,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Net_QALE" type="numeric" role="utility" isInput="false">
         <Coordinates x="1045" y="463" />
@@ -218,9 +312,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="TBNA_Morbidity" type="numeric" role="utility" isInput="false">
         <Coordinates x="737" y="472" />
@@ -232,9 +323,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="MED_Morbidity" type="numeric" role="utility" isInput="false">
         <Coordinates x="1073" y="576" />
@@ -246,9 +334,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="EUS_Morbidity" type="numeric" role="utility" isInput="false">
         <Coordinates x="894" y="475" />
@@ -260,9 +345,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="EBUS_Morbidity" type="numeric" role="utility" isInput="false">
         <Coordinates x="763" y="385" />
@@ -274,9 +356,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Total_QALE" type="numeric" role="utility" isInput="false">
         <Coordinates x="868" y="644" />
@@ -289,9 +368,6 @@
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="effectiveness" />
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Economic_Cost_CT_scan" type="numeric" role="utility" isInput="false">
         <Coordinates x="249" y="285" />
@@ -303,9 +379,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Economic_Cost_TBNA" type="numeric" role="utility" isInput="false">
         <Coordinates x="128" y="354" />
@@ -317,9 +390,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Economic_Cost_EBUS" type="numeric" role="utility" isInput="false">
         <Coordinates x="508" y="510" />
@@ -331,9 +401,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Economic_Cost_EUS" type="numeric" role="utility" isInput="false">
         <Coordinates x="329" y="464" />
@@ -345,9 +412,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Economic_Cost_MED" type="numeric" role="utility" isInput="false">
         <Coordinates x="358" y="346" />
@@ -359,9 +423,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Economic_Cost_PET" type="numeric" role="utility" isInput="false">
         <Coordinates x="492" y="431" />
@@ -373,9 +434,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Economic_Cost_Treatment" type="numeric" role="utility" isInput="false">
         <Coordinates x="121" y="464" />
@@ -387,9 +445,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Total_Economic_Cost" type="numeric" role="utility" isInput="false">
         <Coordinates x="228" y="596" />
@@ -402,9 +457,6 @@
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="cost" />
-        <States>
-          <State name="" />
-        </States>
       </Variable>
     </Variables>
     <Links>

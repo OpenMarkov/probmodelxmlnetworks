@@ -7,46 +7,69 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      &quot;MEDIASTINET&quot; is an influence diagram proposed in next references:
+      Mediastinet was originally an influence diagram. It has been converted 
+      into a decision analysis network (DAN) by removing the total ordering of 
+      decisions and some dummy states, and by declaring always-observed 
+      variables, revelation conditions, and restrictions.
     </p>
     <p style="margin-top: 0">
       
     </p>
     <p style="margin-top: 0">
-      M. Luque, &quot;Probabilistic Graphical Models for Decision Making in 
-      Medicine&quot;. PhD thesis, UNED, Madrid, 2009.
+      <b>References</b>
     </p>
     <p style="margin-top: 0">
       
     </p>
     <p style="margin-top: 0">
-      M. Luque and F. J. D&#237;ez and C. Disdier, &quot;A decision support system for 
-      the mediastinal staging of non-small cell lung cancer&quot;. In <i>Proceedings 
-      of the 8th Bayesian Modelling Applications Workshop</i>, (Barcelona, 
-      Spain).
+      M. Luque. <i><a href="http://www.cisiad.uned.es/tesis/thesis-mluque.php">Probabilistic 
+      Graphical Models for Decision Making in Medicine</a></i>. PhD thesis, 
+      UNED, Madrid, 2009.
     </p>
     <p style="margin-top: 0">
       
     </p>
     <p style="margin-top: 0">
-      This is a decision analysis network (DAN) adapted from the influence 
-      diagram of MEDIASTINET. The problem represented by this DAN is described 
-      as follows:
+      M. Luque, F. J. D&#237;ez and C. Disdier. <a href="http://ceur-ws.org/Vol-818/paper11.pdf">A 
+      decision support system for the mediastinal staging of non-small cell 
+      lung cancer</a>. In <i>Proceedings of the 8th Bayesian Modelling 
+      Applications Workshop</i>, (Barcelona, Spain).
     </p>
     <p style="margin-top: 0">
-      &quot;A doctor has to decide how to treat a patient that suffers from 
-      non-small cell lung cancer. The doctor first has to determine whether 
-      there are metastasis or not. A CT scan is always performed to a patient. 
-      Additionally, the doctor can perform other tests to study the 
-      mediastinum: TBNA, PET, mediastinoscopy (MED), EBUS and EUS. The 
-      physician can also decide the order of the tests, but according to the 
-      next constraints. The selected tests cannot be performed before the TAC. 
-      The physician can perform an EBUS, an EUS or a mediastinoscopy if she/he 
-      previously performed a PET. After deciding on the tests, the physican 
-      has to decide the treatment. The physician has to consider all the 
-      morbidities, quality adjusted life expectancy, probabilities of 
-      survival, economic costs and value of lambda parameter that were 
-      considered in M. Luque's thesis (see reference indicated above).&quot;
+      
+    </p>
+    <p style="margin-top: 0">
+      F. J. D&#237;ez, M. Luque, C. L. K&#246;nig and I. Bermejo. <a href="http://www.cisiad.uned.es/techreports/dans.php">Decision 
+      analysis networks</a>. Technical Report CISIAD-14-01, UNED, Madrid, 2014.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      <b>Description of the problem</b>
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      A doctor has to decide how to treat a patient that suffers from 
+      non-small cell lung cancer. The key to select a treatment is whether 
+      there is metastasis at the mediastinum or not. A CT scan is always 
+      performed. Additionally, the doctor can perform other tests to study the 
+      mediastinum: TBNA, PET, mediastinoscopy (MED), EBUS and/or EUS. The 
+      physician can also decide the order of the tests, with the following 
+      constraints: no test be performed before the TAC; an EBUS or an EUS can 
+      be performed only after a PET. Then the physican has to decide the 
+      treatment. The decision must take into account the morbidity and 
+      economic cost of each test and each treatment, the quality adjusted life 
+      expectancy, the probabilities of survival, and the willingness-to-pay 
+      (lambda).
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      <b>Structure of the network</b>
     </p>
     <p style="margin-top: 0">
       
@@ -63,27 +86,26 @@
       
     </p>
     <p style="margin-top: 0">
-      The structure of utility nodes has been built by following the Tatman 
-      and Shachter's influence diagrams extension of super-value nodes. The 
-      structure of utility nodes contains two main parts. The part accumulated 
-      into the node Total_Economic_Cost represents the economic cost of the 
-      medical tests and treatments. The part accumulated into the node 
-      Total_QALE represents the quality adjusted life expectancy of the 
-      patients. Both parts are summed by weighting the Total_Economic_Cost by 
-      the node C2E, which represents the inverse of the lambda parameter 
-      (willingness to pay) used in cost-effectiveness analysis in medicine. 
-      Node Net_Effectiveness represents the global utility function of the DAN.
+      The structure of utility nodes has been built by using super-value nodes 
+      [Tatman and Shachter, 1990]. It consists of two main parts. The node 
+      Total_Economic_Cost and its ancestors represent the economic cost of the 
+      medical tests and treatments. The node Total_QALE and its ancestors 
+      represent the quality adjusted life expectancy of the patients. Both 
+      parts are summed by weighting the Total_Economic_Cost by the node C2E 
+      (cost to effectiveness), which represents the inverse of the lambda 
+      parameter (willingness to pay) used in cost-effectiveness analysis. The 
+      node Net_Effectiveness represents the global utility.
     </p>
     <p style="margin-top: 0">
       
     </p>
     <p style="margin-top: 0">
-      The Quality Adjusted Life Expectance (QALE) in utility nodes is measured 
-      in Quality Adjusted Life Years (QALYs). The monetary unit used is the 
-      euro.
+      The Quality Adjusted Life Expectancy (QALE) in utility nodes is measured 
+      in Quality Adjusted Life Years (QALYs). Costs are in euros.
     </p>
   </body>
-</html>]]></Comment>
+</html>
+<!--StartFragment-->]]></Comment>
     <Variables>
       <Variable name="N2 N3" type="finiteStates" role="chance" isInput="false">
         <Comment><![CDATA[<html>
@@ -407,9 +429,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Inmediate Survival" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -431,9 +450,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="MED Survival" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -456,9 +472,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Net QALE" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -482,9 +495,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="TBNA Morbidity" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -506,9 +516,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="MED Morbidity" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -530,9 +537,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="EUS Morbidity" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -554,9 +558,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="EBUS Morbidity" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -578,9 +579,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Total QALE" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -602,9 +600,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Cost:CT scan" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -626,9 +621,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Cost:TBNA" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -650,9 +642,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Cost:EBUS" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -674,9 +663,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Cost:EUS" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -698,9 +684,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Cost:MED" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -722,9 +705,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Cost:PET" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -746,9 +726,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Cost:Treatment" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -770,9 +747,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Total Economic Cost" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -794,9 +768,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="C2E" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -821,9 +792,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Weighted Economic Cost" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -846,9 +814,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Net Effectiveness" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -873,9 +838,6 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
     </Variables>
     <Links>
