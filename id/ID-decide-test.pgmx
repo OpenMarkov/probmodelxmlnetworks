@@ -3,7 +3,7 @@
   <ProbNet type="InfluenceDiagram">
     <Variables>
       <Variable name="Disease" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="129" y="55" />
+        <Coordinates x="113" y="55" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
@@ -16,7 +16,7 @@
         </States>
       </Variable>
       <Variable name="Result of test" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="339" y="148" />
+        <Coordinates x="323" y="148" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Y" />
@@ -30,7 +30,7 @@
         </States>
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="413" y="259" />
+        <Coordinates x="387" y="245" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
@@ -43,7 +43,7 @@
         </States>
       </Variable>
       <Variable name="Do test?" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="602" y="63" />
+        <Coordinates x="571" y="75" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="T" />
@@ -56,7 +56,7 @@
         </States>
       </Variable>
       <Variable name="Health state" type="numeric" role="utility" isInput="false">
-        <Coordinates x="227" y="362" />
+        <Coordinates x="176" y="354" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -66,12 +66,9 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="Cost of test" type="numeric" role="utility" isInput="false">
-        <Coordinates x="550" y="358" />
+        <Coordinates x="663" y="356" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -81,17 +78,11 @@
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
-      <Variable name="Global utility" type="numeric" role="utility" isInput="false">
-        <Coordinates x="379" y="502" />
+      <Variable name="Cost of therapy" type="numeric" role="utility" isInput="false">
+        <Coordinates x="416" y="354" />
         <Unit />
         <Precision>0.01</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
     </Variables>
     <Links>
@@ -112,6 +103,10 @@
         <Variable name="Health state" />
       </Link>
       <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="Cost of therapy" />
+      </Link>
+      <Link directed="true">
         <Variable name="Do test?" />
         <Variable name="Cost of test" />
       </Link>
@@ -122,14 +117,6 @@
       <Link directed="true">
         <Variable name="Do test?" />
         <Variable name="Result of test" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Health state" />
-        <Variable name="Global utility" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Cost of test" />
-        <Variable name="Global utility" />
       </Link>
     </Links>
     <Potentials>
@@ -142,10 +129,10 @@
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Result of test" />
-          <Variable name="Disease" />
           <Variable name="Do test?" />
+          <Variable name="Disease" />
         </Variables>
-        <Values>1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.97 0.03 0.0 0.09 0.91</Values>
+        <Values>1.0 0.0 0.0 0.0 0.97 0.03 1.0 0.0 0.0 0.0 0.09 0.91</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Health state" />
@@ -162,14 +149,18 @@
         </Variables>
         <Values>0.0 -0.2</Values>
       </Potential>
-      <Potential type="Sum" role="utility">
-        <UtilityVariable name="Global utility" />
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost of therapy" />
         <Variables>
-          <Variable name="Health state" />
-          <Variable name="Cost of test" />
+          <Variable name="Therapy" />
         </Variables>
+        <Values>0.0 -0.25</Values>
       </Potential>
     </Potentials>
-    <AdditionalProperties />
+    <AdditionalProperties>
+      <Property name="VisualPrecision" value="0.0" />
+      <Property name="KindOfGraph" value="directed" />
+      <Property name="Version" value="1.0" />
+    </AdditionalProperties>
   </ProbNet>
 </ProbModelXML>
