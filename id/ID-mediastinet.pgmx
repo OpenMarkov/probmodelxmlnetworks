@@ -100,8 +100,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -112,8 +110,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -124,8 +120,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no_result" />
           <State name="negative" />
@@ -137,8 +131,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no_result" />
           <State name="negative" />
@@ -150,8 +142,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no_result" />
           <State name="negative" />
@@ -163,8 +153,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no_result" />
           <State name="negative" />
@@ -176,8 +164,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no_result" />
           <State name="negative" />
@@ -189,8 +175,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -201,8 +185,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -213,8 +195,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -225,20 +205,16 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Dec:EBUS-EUS" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Dec:EBUSEUS" type="finiteStates" role="decision" isInput="false">
         <Coordinates x="819" y="101" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no_test" />
           <State name="eus" />
@@ -251,8 +227,6 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="palliative" />
           <State name="chemotherapy" />
@@ -539,7 +513,7 @@
       </Link>
       <Link directed="true">
         <Variable name="PET" />
-        <Variable name="Dec:EBUS-EUS" />
+        <Variable name="Dec:EBUSEUS" />
       </Link>
       <Link directed="true">
         <Variable name="PET" />
@@ -606,27 +580,27 @@
         <Variable name="MED_Sv" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec:EBUS-EUS" />
+        <Variable name="Dec:EBUSEUS" />
         <Variable name="EBUS" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec:EBUS-EUS" />
+        <Variable name="Dec:EBUSEUS" />
         <Variable name="EBUS_Morbidity" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec:EBUS-EUS" />
+        <Variable name="Dec:EBUSEUS" />
         <Variable name="EUS" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec:EBUS-EUS" />
+        <Variable name="Dec:EBUSEUS" />
         <Variable name="EUS_Morbidity" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec:EBUS-EUS" />
+        <Variable name="Dec:EBUSEUS" />
         <Variable name="Economic_Cost_EBUS" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec:EBUS-EUS" />
+        <Variable name="Dec:EBUSEUS" />
         <Variable name="Economic_Cost_EUS" />
       </Link>
       <Link directed="true">
@@ -756,7 +730,7 @@
           <Variable name="PET" />
           <Variable name="CT_scan" />
           <Variable name="N2_N3" />
-          <Variable name="Dec:EBUS-EUS" />
+          <Variable name="Dec:EBUSEUS" />
         </Variables>
         <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9777777778 0.0222222222 0.0 0.975 0.025 0.0 0.9666666667 0.0333333333 0.0 0.9736842105 0.0263157895 0.0 0.9756097561 0.0243902439 0.0 0.9655172414 0.0344827586 0.0 0.1081081081 0.8918918919 0.0 0.119047619 0.880952381 0.0 0.1081081081 0.8918918919 0.0 0.0810810811 0.9189189189 0.0 0.1111111111 0.8888888889 0.0 0.1212121212 0.8787878788 0.0 0.9777777778 0.0222222222 0.0 0.975 0.025 0.0 0.9666666667 0.0333333333 0.0 0.9736842105 0.0263157895 0.0 0.9756097561 0.0243902439 0.0 0.9655172414 0.0344827586 0.0 0.1081081081 0.8918918919 0.0 0.119047619 0.880952381 0.0 0.1081081081 0.8918918919 0.0 0.0810810811 0.9189189189 0.0 0.1111111111 0.8888888889 0.0 0.1212121212 0.8787878788</Values>
       </Potential>
@@ -766,7 +740,7 @@
           <Variable name="PET" />
           <Variable name="CT_scan" />
           <Variable name="N2_N3" />
-          <Variable name="Dec:EBUS-EUS" />
+          <Variable name="Dec:EBUSEUS" />
         </Variables>
         <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9230769231 0.0769230769 0.0 0.9375 0.0625 0.0 0.9259259259 0.0740740741 0.0 0.9285714286 0.0714285714 0.0 0.9333333333 0.0666666667 0.0 0.935483871 0.064516129 0.0 0.2380952381 0.7619047619 0.0 0.4333333333 0.5666666667 0.0 0.4193548387 0.5806451613 0.0 0.1428571429 0.8571428571 0.0 0.1315789474 0.8684210526 0.0 0.1388888889 0.8611111111 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9230769231 0.0769230769 0.0 0.9375 0.0625 0.0 0.9259259259 0.0740740741 0.0 0.9285714286 0.0714285714 0.0 0.9333333333 0.0666666667 0.0 0.935483871 0.064516129 0.0 0.2380952381 0.7619047619 0.0 0.4333333333 0.5666666667 0.0 0.4193548387 0.5806451613 0.0 0.1428571429 0.8571428571 0.0 0.1315789474 0.8684210526 0.0 0.1388888889 0.8611111111</Values>
       </Potential>
@@ -834,14 +808,14 @@
       <Potential type="Table" role="utility">
         <UtilityVariable name="EUS_Morbidity" />
         <Variables>
-          <Variable name="Dec:EBUS-EUS" />
+          <Variable name="Dec:EBUSEUS" />
         </Variables>
         <Values>0.0 -0.03 0.0 -0.03</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="EBUS_Morbidity" />
         <Variables>
-          <Variable name="Dec:EBUS-EUS" />
+          <Variable name="Dec:EBUSEUS" />
         </Variables>
         <Values>0.0 0.0 -0.03 -0.03</Values>
       </Potential>
@@ -869,14 +843,14 @@
       <Potential type="Table" role="utility">
         <UtilityVariable name="Economic_Cost_EBUS" />
         <Variables>
-          <Variable name="Dec:EBUS-EUS" />
+          <Variable name="Dec:EBUSEUS" />
         </Variables>
         <Values>0.0 0.0 620.0 620.0</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Economic_Cost_EUS" />
         <Variables>
-          <Variable name="Dec:EBUS-EUS" />
+          <Variable name="Dec:EBUSEUS" />
         </Variables>
         <Values>0.0 620.0 0.0 620.0</Values>
       </Potential>
