@@ -8,21 +8,17 @@
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="absent" />
           <State name="present" />
         </States>
       </Variable>
       <Variable name="Result of test" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="323" y="148" />
+        <Coordinates x="302" y="136" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Y" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="not-performed" />
           <State name="negative" />
@@ -30,13 +26,11 @@
         </States>
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="387" y="245" />
+        <Coordinates x="381" y="244" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -48,8 +42,6 @@
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="T" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -68,7 +60,7 @@
         <Precision>2.0</Precision>
       </Variable>
       <Variable name="Cost of test" type="numeric" role="utility" isInput="false">
-        <Coordinates x="663" y="356" />
+        <Coordinates x="573" y="356" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />
@@ -80,7 +72,7 @@
         <Precision>2.0</Precision>
       </Variable>
       <Variable name="Cost of therapy" type="numeric" role="utility" isInput="false">
-        <Coordinates x="416" y="354" />
+        <Coordinates x="381" y="356" />
         <Unit />
         <Precision>0.01</Precision>
       </Variable>

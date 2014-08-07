@@ -8,8 +8,6 @@
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -21,8 +19,6 @@
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -46,8 +42,6 @@
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Y" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />

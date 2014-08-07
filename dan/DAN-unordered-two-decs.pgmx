@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="DAN">
+    <Variables>
+      <Variable name="Y" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="580" y="248" />
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="X" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="295" y="249" />
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="D" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Whether to do the blood test or not.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="295" y="122" />
+        <States>
+          <State name="absent" />
+          <State name="present" />
+        </States>
+      </Variable>
+      <Variable name="E" type="finiteStates" role="decision" isInput="false">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Whether to do the urine test or not.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="580" y="125" />
+        <States>
+          <State name="absent" />
+          <State name="present" />
+        </States>
+      </Variable>
+      <Variable name="U" type="numeric" role="utility" isInput="false">
+        <Coordinates x="441" y="410" />
+        <Unit />
+        <Precision>0.01</Precision>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="Y" />
+        <Variable name="U" />
+      </Link>
+      <Link directed="true">
+        <Variable name="X" />
+        <Variable name="U" />
+      </Link>
+      <Link directed="true">
+        <Variable name="D" />
+        <Variable name="X" />
+        <RevelationCondition>
+          <State name="present" />
+          <State name="absent" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="D" />
+        <Variable name="U" />
+      </Link>
+      <Link directed="true">
+        <Variable name="E" />
+        <Variable name="Y" />
+        <RevelationCondition>
+          <State name="present" />
+          <State name="absent" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="E" />
+        <Variable name="U" />
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Y" />
+          <Variable name="E" />
+        </Variables>
+        <Values>0.9 0.1 0.1 0.9</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="X" />
+          <Variable name="D" />
+        </Variables>
+        <Values>0.6 0.4 0.4 0.6</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="U" />
+        <Variables>
+          <Variable name="E" />
+          <Variable name="D" />
+          <Variable name="Y" />
+          <Variable name="X" />
+        </Variables>
+        <Values>0.0 10.0 10.0 10.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 10.0 10.0 10.0</Values>
+      </Potential>
+    </Potentials>
+    <AdditionalProperties />
+  </ProbNet>
+</ProbModelXML>

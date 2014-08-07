@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="DAN">
+    <Variables>
+      <Variable name="ToDo" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="150" y="216" />
+        <AlwaysObserved />
+        <States>
+          <State name="restaurant" />
+          <State name="movie" />
+        </States>
+      </Variable>
+      <Variable name="Movie" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="508" y="103" />
+        <States>
+          <State name="romantic" />
+          <State name="action" />
+        </States>
+      </Variable>
+      <Variable name="Rest" type="finiteStates" role="decision" isInput="false">
+        <Coordinates x="465" y="253" />
+        <States>
+          <State name="cheap" />
+          <State name="expensive" />
+        </States>
+      </Variable>
+      <Variable name="mExp" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="726" y="109" />
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="rExp" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="680" y="263" />
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="U mExp" type="numeric" role="utility" isInput="false">
+        <Coordinates x="941" y="116" />
+        <Unit />
+        <Precision>0.0</Precision>
+      </Variable>
+      <Variable name="U rExp" type="numeric" role="utility" isInput="false">
+        <Coordinates x="918" y="264" />
+        <Unit />
+        <Precision>0.0</Precision>
+      </Variable>
+      <Variable name="LikesMe" type="finiteStates" role="chance" isInput="false">
+        <Coordinates x="100" y="100" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="ToDo" />
+        <Variable name="Movie" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="ToDo" />
+            <Variable name="Movie" />
+          </Variables>
+          <Values>0.0 1.0 0.0 1.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="ToDo" />
+        <Variable name="Rest" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="ToDo" />
+            <Variable name="Rest" />
+          </Variables>
+          <Values>1.0 0.0 1.0 0.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="Movie" />
+        <Variable name="mExp" />
+        <RevelationCondition>
+          <State name="romantic" />
+          <State name="action" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Rest" />
+        <Variable name="rExp" />
+        <RevelationCondition>
+          <State name="cheap" />
+          <State name="expensive" />
+        </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="mExp" />
+        <Variable name="U mExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="rExp" />
+        <Variable name="U rExp" />
+      </Link>
+      <Link directed="true">
+        <Variable name="LikesMe" />
+        <Variable name="ToDo" />
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="ToDo" />
+          <Variable name="LikesMe" />
+        </Variables>
+        <Values>0.65 0.35 0.15 0.85</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="mExp" />
+          <Variable name="Movie" />
+        </Variables>
+        <Values>0.01 0.99 0.95 0.05</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="rExp" />
+          <Variable name="Rest" />
+        </Variables>
+        <Values>0.95 0.05 0.0 1.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="U mExp" />
+        <Variables>
+          <Variable name="mExp" />
+        </Variables>
+        <Values>-10.0 10.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="U rExp" />
+        <Variables>
+          <Variable name="rExp" />
+        </Variables>
+        <Values>-10.0 10.0</Values>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="LikesMe" />
+        </Variables>
+      </Potential>
+    </Potentials>
+    <AdditionalProperties />
+  </ProbNet>
+</ProbModelXML>
