@@ -27,7 +27,7 @@
         </States>
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="400" y="250" />
+        <Coordinates x="446" y="189" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
@@ -38,7 +38,7 @@
         </States>
       </Variable>
       <Variable name="Health state" type="numeric" role="utility" isInput="false">
-        <Coordinates x="232" y="312" />
+        <Coordinates x="295" y="305" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Precision" value="2.0" />

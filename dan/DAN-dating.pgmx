@@ -64,8 +64,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="262" y="345" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -84,8 +82,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="385" y="424" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="restaurant" />
           <State name="movie" />
@@ -103,8 +99,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="181" y="463" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -122,9 +116,7 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="415" y="30" />
-        <Unit />
         <AlwaysObserved />
-        <Precision>0.01</Precision>
         <States>
           <State name="good" />
           <State name="bad" />
@@ -142,8 +134,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="581" y="73" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -161,8 +151,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="578" y="154" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -180,8 +168,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="583" y="216" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -199,8 +185,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="751" y="183" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -218,8 +202,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="648" y="308" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="bad" />
           <State name="good" />
@@ -237,8 +219,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="740" y="371" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -256,8 +236,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="648" y="433" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="bad" />
           <State name="good" />
@@ -275,8 +253,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="756" y="491" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -297,8 +273,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="117" y="237" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -317,8 +291,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="370" y="176" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -336,9 +308,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="546" y="371" />
-        <Unit />
-        <Precision>0.01</Precision>
+        <Coordinates x="536" y="364" />
         <States>
           <State name="romantic" />
           <State name="action" />
@@ -357,8 +327,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="541" y="491" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="cheap" />
           <State name="expensive" />
@@ -378,9 +346,6 @@
         <Coordinates x="861" y="73" />
         <Unit />
         <Precision>0.01</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="U NCExp" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -396,9 +361,6 @@
         <Coordinates x="864" y="181" />
         <Unit />
         <Precision>0.01</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="U mExp" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -414,9 +376,6 @@
         <Coordinates x="863" y="371" />
         <Unit />
         <Precision>0.01</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
       <Variable name="U rExp" type="numeric" role="utility" isInput="false">
         <Comment><![CDATA[<html>
@@ -432,9 +391,6 @@
         <Coordinates x="870" y="491" />
         <Unit />
         <Precision>0.01</Precision>
-        <States>
-          <State name="" />
-        </States>
       </Variable>
     </Variables>
     <Links>
@@ -471,7 +427,7 @@
             <Variable name="ToDo" />
             <Variable name="Movie" />
           </Variables>
-          <Values>0.0 1.0 0.0 1.0 0.0 1.0</Values>
+          <Values>0.0 1.0 0.0 1.0</Values>
         </Potential>
       </Link>
       <Link directed="true">
