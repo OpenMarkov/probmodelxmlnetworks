@@ -143,7 +143,7 @@
         <Variables>
           <Variable name="Do test?" />
         </Variables>
-        <Values>0.0 -10.0</Values>
+        <Values>0.0 -0.25</Values>
       </Potential>
     </Potentials>
     <AdditionalProperties>
