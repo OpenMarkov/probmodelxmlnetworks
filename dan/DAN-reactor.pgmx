@@ -63,9 +63,13 @@
     </p>
   </body>
 </html>]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="---" unit="" />
+    </DecisionCriteria>
+    <AdditionalProperties />
     <Variables>
       <Variable name="Result of advanced reactor" type="finiteStates" role="chance">
-        <Coordinates x="472" y="321" />
+        <Coordinates x="473" y="321" />
         <States>
           <State name="success" />
           <State name="limited accident" />
@@ -83,7 +87,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="310" y="146" />
+        <Coordinates x="310" y="147" />
         <States>
           <State name="bad" />
           <State name="good" />
@@ -97,23 +101,23 @@
           <State name="failure" />
         </States>
       </Variable>
-      <Variable name="Advanced reactor reliability" type="finiteStates" role="chance">
+      <Variable name="Quality of components" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents the probability to have a limited or a major accident in an 
-      advanced reactor.
+      Represents the quality of critical components to build an advanced 
+      reactor.
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="438" y="67" />
+        <Coordinates x="473" y="69" />
         <States>
-          <State name="success" />
-          <State name="limited accident" />
-          <State name="major accident" />
+          <State name="bad" />
+          <State name="good" />
+          <State name="excellent" />
         </States>
       </Variable>
       <Variable name="Test decision" type="finiteStates" role="decision">
@@ -164,19 +168,22 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="99" y="141" />
+        <Coordinates x="146" y="141" />
         <Unit />
         <Precision>0.01</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Benefit of advanced reactor" type="numeric" role="utility">
-        <Coordinates x="472" y="397" />
+        <Coordinates x="473" y="397" />
         <Unit />
         <Precision>0.01</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Benefit of conventional reactor" type="numeric" role="utility">
         <Coordinates x="174" y="395" />
         <Unit />
         <Precision>0.01</Precision>
+        <Criterion name="---" />
       </Variable>
     </Variables>
     <Links>
@@ -200,11 +207,11 @@
         <Variable name="Benefit of conventional reactor" />
       </Link>
       <Link directed="true">
-        <Variable name="Advanced reactor reliability" />
+        <Variable name="Quality of components" />
         <Variable name="Result of test" />
       </Link>
       <Link directed="true">
-        <Variable name="Advanced reactor reliability" />
+        <Variable name="Quality of components" />
         <Variable name="Result of advanced reactor" />
       </Link>
       <Link directed="true">
@@ -224,6 +231,10 @@
         <RevelationCondition>
           <State name="test" />
         </RevelationCondition>
+      </Link>
+      <Link directed="true">
+        <Variable name="Test decision" />
+        <Variable name="Build decision" />
       </Link>
       <Link directed="true">
         <Variable name="Build decision" />
@@ -259,17 +270,17 @@
         <Variables>
           <Variable name="Result of advanced reactor" />
           <Variable name="Build decision" />
-          <Variable name="Advanced reactor reliability" />
+          <Variable name="Quality of components" />
         </Variables>
-        <Values>1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0</Values>
+        <Values>0.0 0.7 0.3 0.0 0.0 0.0 0.0 0.0 0.0 0.4 0.46 0.14 0.0 0.0 0.0 0.0 0.0 0.0 0.9 0.06 0.04 0.0 0.0 0.0 0.0 0.0 0.0</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="Result of test" />
           <Variable name="Test decision" />
-          <Variable name="Advanced reactor reliability" />
+          <Variable name="Quality of components" />
         </Variables>
-        <Values>0.3333333334 0.3333333333 0.3333333333 0.0 0.0 0.0 0.3333333337 0.333333333 0.3333333333 0.0 0.0 0.0 0.3333333334 0.3333333333 0.3333333333 0.0 0.0 0.0</Values>
+        <Values>1.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
@@ -280,9 +291,9 @@
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="Advanced reactor reliability" />
+          <Variable name="Quality of components" />
         </Variables>
-        <Values>0.3333333333 0.3333333333 0.3333333333</Values>
+        <Values>0.1 0.3 0.6</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Cost of test" />
@@ -306,6 +317,20 @@
         <Values>8.0 -4.0</Values>
       </Potential>
     </Potentials>
-    <AdditionalProperties />
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Null" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+  </InferenceOptions>
 </ProbModelXML>
