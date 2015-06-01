@@ -106,8 +106,16 @@
   </body>
 </html>
 <!--StartFragment-->]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
+    <AdditionalProperties>
+      <Property name="Version" value="1.0" />
+      <Property name="VisualPrecision" value="0.0" />
+      <Property name="KindOfGraph" value="directed" />
+    </AdditionalProperties>
     <Variables>
-      <Variable name="N2 N3" type="finiteStates" role="chance" isInput="false">
+      <Variable name="N2 N3" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -122,18 +130,16 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="331" y="25" />
+        <Coordinates x="326" y="23" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="CT scan" type="finiteStates" role="chance" isInput="false">
+      <Variable name="CT scan" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -148,15 +154,13 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
         <AlwaysObserved />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="TBNA" type="finiteStates" role="chance" isInput="false">
+      <Variable name="TBNA" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -167,18 +171,16 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="200" y="197" />
+        <Coordinates x="196" y="177" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="PET" type="finiteStates" role="chance" isInput="false">
+      <Variable name="PET" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -193,15 +195,13 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no result" />
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="EBUS" type="finiteStates" role="chance" isInput="false">
+      <Variable name="EBUS" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -216,14 +216,12 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="EUS" type="finiteStates" role="chance" isInput="false">
+      <Variable name="EUS" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -238,14 +236,12 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="MED" type="finiteStates" role="chance" isInput="false">
+      <Variable name="MED" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -260,14 +256,12 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="MED Sv" type="finiteStates" role="chance" isInput="false">
+      <Variable name="MED Sv" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -283,14 +277,12 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Dec:TBNA" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Dec:TBNA" type="finiteStates" role="decision">
         <Comment><![CDATA[<html>
   <head>
     
@@ -305,14 +297,12 @@
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Dec:PET" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Dec:PET" type="finiteStates" role="decision">
         <Comment><![CDATA[<html>
   <head>
     
@@ -323,18 +313,16 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="272" y="92" />
+        <Coordinates x="289" y="113" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Dec:MED" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Dec:MED" type="finiteStates" role="decision">
         <Comment><![CDATA[<html>
   <head>
     
@@ -345,31 +333,27 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="901" y="131" />
+        <Coordinates x="904" y="124" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Treatment" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Treatment" type="finiteStates" role="decision">
         <Coordinates x="623" y="374" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="palliative" />
           <State name="chemotherapy" />
           <State name="thoracotomy" />
         </States>
       </Variable>
-      <Variable name="Dec:EBUS" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Dec:EBUS" type="finiteStates" role="decision">
         <Comment><![CDATA[<html>
   <head>
     
@@ -381,14 +365,12 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="500" y="153" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Dec:EUS" type="finiteStates" role="decision" isInput="false">
+      <Variable name="Dec:EUS" type="finiteStates" role="decision">
         <Comment><![CDATA[<html>
   <head>
     
@@ -400,14 +382,12 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="711" y="142" />
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Survivors QALE" type="numeric" role="utility" isInput="false">
+      <Variable name="Survivors QALE" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -423,14 +403,15 @@
         <Coordinates x="553" y="467" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Inmediate Survival" type="numeric" role="utility" isInput="false">
+      <Variable name="Inmediate Survival" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -444,14 +425,15 @@
         <Coordinates x="783" y="426" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="MED Survival" type="numeric" role="utility" isInput="false">
+      <Variable name="MED Survival" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -466,14 +448,15 @@
         <Coordinates x="1154" y="303" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Net QALE" type="numeric" role="utility" isInput="false">
+      <Variable name="Net QALE" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -489,14 +472,15 @@
         <Coordinates x="909" y="505" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="TBNA Morbidity" type="numeric" role="utility" isInput="false">
+      <Variable name="TBNA Morbidity" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -510,14 +494,15 @@
         <Coordinates x="164" y="244" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="MED Morbidity" type="numeric" role="utility" isInput="false">
+      <Variable name="MED Morbidity" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -531,14 +516,15 @@
         <Coordinates x="961" y="322" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="EUS Morbidity" type="numeric" role="utility" isInput="false">
+      <Variable name="EUS Morbidity" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -552,14 +538,15 @@
         <Coordinates x="776" y="314" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="EBUS Morbidity" type="numeric" role="utility" isInput="false">
+      <Variable name="EBUS Morbidity" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -573,14 +560,15 @@
         <Coordinates x="564" y="310" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Total QALE" type="numeric" role="utility" isInput="false">
+      <Variable name="Total QALE" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -594,14 +582,15 @@
         <Coordinates x="804" y="557" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Cost:CT scan" type="numeric" role="utility" isInput="false">
+      <Variable name="Cost:CT scan" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -615,14 +604,15 @@
         <Coordinates x="80" y="448" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Cost:TBNA" type="numeric" role="utility" isInput="false">
+      <Variable name="Cost:TBNA" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -636,14 +626,15 @@
         <Coordinates x="89" y="184" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Cost:EBUS" type="numeric" role="utility" isInput="false">
+      <Variable name="Cost:EBUS" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -657,14 +648,15 @@
         <Coordinates x="528" y="271" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Cost:EUS" type="numeric" role="utility" isInput="false">
+      <Variable name="Cost:EUS" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -678,14 +670,15 @@
         <Coordinates x="708" y="278" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Cost:MED" type="numeric" role="utility" isInput="false">
+      <Variable name="Cost:MED" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -699,14 +692,15 @@
         <Coordinates x="915" y="257" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Cost:PET" type="numeric" role="utility" isInput="false">
+      <Variable name="Cost:PET" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -720,14 +714,15 @@
         <Coordinates x="331" y="240" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Cost:Treatment" type="numeric" role="utility" isInput="false">
+      <Variable name="Cost:Treatment" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -741,14 +736,15 @@
         <Coordinates x="385" y="470" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Total Economic Cost" type="numeric" role="utility" isInput="false">
+      <Variable name="Total Economic Cost" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -762,14 +758,15 @@
         <Coordinates x="180" y="499" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="C2E" type="numeric" role="utility" isInput="false">
+      <Variable name="C2E" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -786,14 +783,15 @@
         <Coordinates x="418" y="548" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Weighted Economic Cost" type="numeric" role="utility" isInput="false">
+      <Variable name="Weighted Economic Cost" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -808,14 +806,15 @@
         <Coordinates x="253" y="554" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Net Effectiveness" type="numeric" role="utility" isInput="false">
+      <Variable name="Net Effectiveness" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -832,12 +831,13 @@
         <Coordinates x="534" y="612" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
     </Variables>
     <Links>
@@ -1331,10 +1331,23 @@
         </Variables>
       </Potential>
     </Potentials>
-    <AdditionalProperties>
-      <Property name="VisualPrecision" value="0.0" />
-      <Property name="KindOfGraph" value="directed" />
-      <Property name="Version" value="1.0" />
-    </AdditionalProperties>
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+  </InferenceOptions>
 </ProbModelXML>
