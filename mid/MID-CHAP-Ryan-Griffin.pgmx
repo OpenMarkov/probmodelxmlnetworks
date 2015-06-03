@@ -7,7 +7,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      MPAD for analyzing the cost-effectiveness of HIV prophylaxis in children.
+      MID for analyzing the cost-effectiveness of HIV prophylaxis in children.
     </p>
     <p style="margin-top: 0">
       
@@ -29,7 +29,7 @@
       
     </p>
     <p style="margin-top: 0">
-      MPAD built by I&#241;igo Bermejo and F. Javier D&#237;ez in July 2013, based on 
+      MID built by I&#241;igo Bermejo and F. Javier D&#237;ez in July 2013, based on 
       the Excel+R model built by Ryan et al.
     </p>
     <p style="margin-top: 0">
@@ -37,7 +37,7 @@
     </p>
     <p style="margin-top: 0">
       Open the properties dialog of each node to obtain additional 
-      information. See also the chapter on MPADs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      information. See also the chapter on MIDs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
       tutorial</a>.
     </p>
   </body>

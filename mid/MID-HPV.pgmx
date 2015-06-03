@@ -7,7 +7,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      MPAD for analyzing the cost-effectiveness of a the HPV vaccine in Spain.
+      MID for analyzing the cost-effectiveness of a the HPV vaccine in Spain.
     </p>
     <p style="margin-top: 0">
       
@@ -28,15 +28,15 @@
       
     </p>
     <p style="margin-top: 0">
-      MPAD built by Miguel A. Palacios-Alonso and F. Javier D&#237;ez in July 2011 
-      in collaborations with D. Callejo and J. A. Blasco.
+      MID built by Miguel A. Palacios-Alonso and F. Javier D&#237;ez in July 2011 
+      in collaboration with D. Callejo and J. A. Blasco.
     </p>
     <p style="margin-top: 0">
       
     </p>
     <p style="margin-top: 0">
       Open the properties dialog of each node to obtain additional 
-      information. See also the chapter on MPADs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      information. See also the chapter on MIDs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
       tutorial</a>.
     </p>
   </body>

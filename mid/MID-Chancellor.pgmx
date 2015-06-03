@@ -7,7 +7,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      MPAD for analyzing the cost-effectiveness of two therapies for HIV:
+      MID for analyzing the cost-effectiveness of two therapies for HIV:
     </p>
     <p style="margin-top: 0">
       <i>- monotherapy</i>, which means &quot;only zidovudine&quot;.
@@ -58,7 +58,7 @@
       
     </p>
     <p style="margin-top: 0">
-      MPAD built by I&#241;igo Bermejo and F. Javier D&#237;ez in July 2013.
+      MID built by I&#241;igo Bermejo and F. Javier D&#237;ez in July 2013.
     </p>
     <p style="margin-top: 0">
       Revised: 20 January 2015.
@@ -68,7 +68,7 @@
     </p>
     <p style="margin-top: 0">
       Open the properties dialog of each node to obtain additional 
-      information. See also the chapter on MPADs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      information. See also the chapter on MIDs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
       tutorial</a>.
     </p>
   </body>
