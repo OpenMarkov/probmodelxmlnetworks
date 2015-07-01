@@ -62,8 +62,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      This variable represents whether Emily accepts to go out on a date with 
-      Joe.
+      Whether Emily accepts to go out on a date with Joe.
     </p>
   </body>
 </html>]]></Comment>
@@ -80,8 +79,10 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      This variable represents Emily's choice about what to do on the date: 
-      either watch a movie or go to a restaurant.
+      Emily's choice about what to do on the date: either watch a movie or go 
+      to a restaurant. (It is a chance node instead of a decision because in 
+      this problem Joe is the decision maker and Emily's decisions are not 
+      under his control.)
     </p>
   </body>
 </html>]]></Comment>
@@ -98,7 +99,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      This variable represents whether Emily likes Joe.
+      Whether Emily likes Joe.
     </p>
   </body>
 </html>]]></Comment>
@@ -115,7 +116,8 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      This variable represents whether Joe likes what they are putting on TV.
+      Whether Joe likes the TV programme. (Liking it does not imply watching 
+      it.)
     </p>
   </body>
 </html>]]></Comment>
@@ -133,7 +135,8 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents whether Joe enjoys or not watching TV.
+      Whether Joe enjoys watching the TV programme. (He might not enjoy it 
+      either because he doesn't like it or because he doesn't watch it.)
     </p>
   </body>
 </html>]]></Comment>
@@ -150,7 +153,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      This variable represents whether Joe likes the night club he visits.
+      Whether Joe likes the night club he visits.
     </p>
   </body>
 </html>]]></Comment>
@@ -167,7 +170,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      This variable represents whether Joe meets his friends in the night club.
+      Whether Joe meets his friends at the night club.
     </p>
   </body>
 </html>]]></Comment>
@@ -184,7 +187,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents whether Joe enjoys or not going to a night club.
+      Whether Joe enjoys or not going to a night club.
     </p>
   </body>
 </html>]]></Comment>
@@ -201,7 +204,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents Emily's node and it is influenced by Joe&#180;s choice of movie.
+      Emily's mood at the movie.
     </p>
   </body>
 </html>]]></Comment>
@@ -218,7 +221,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents whether Joe has a go time on the date with Emily
+      Joe's experience at the movie.
     </p>
   </body>
 </html>]]></Comment>
@@ -235,7 +238,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents Emily's node and it is influenced by Joe&#180;s choice of menu.
+      Emily's mood at the restaurant.
     </p>
   </body>
 </html>]]></Comment>
@@ -252,7 +255,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents whether Joe has a go time on the date with Emily
+      Joe's experience at the restaurant.
     </p>
   </body>
 </html>]]></Comment>
@@ -269,10 +272,9 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      This variable represents whether Joe decides to ask Emily on a date or 
-      not. If he decides to ask, the Accept variable is revealed and otherwise 
-      it is restricted, i.e., the Accept variable makes no sense if he decides 
-      not to ask.
+      Decision of asking Emily on a date or not. If he decides to ask, the 
+      variable <i>Accept </i>is revealed; otherwise it is totally restricted. 
+      Therefore the variable <i>Accept</i> makes sense only he decides to ask.
     </p>
   </body>
 </html>]]></Comment>
@@ -289,8 +291,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      This variable represents the decision whether to visit a night club or 
-      not (and therefore stay at home).
+      Decision of visiting a night club or not (and therefore staying at home).
     </p>
   </body>
 </html>]]></Comment>
@@ -307,8 +308,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      The decision about what kind of movie to watch: an action movie or a 
-      romantic comedy.
+      Joe's choice of movie: an action movie or a romantic comedy.
     </p>
   </body>
 </html>]]></Comment>
@@ -325,8 +325,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      The decision on what kind of menu to choose: an expensive one or a cheap 
-      one.
+      Joe's choice of menu: expensive or cheap.
     </p>
   </body>
 </html>]]></Comment>
@@ -343,7 +342,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents the pleasure of watching TV.
+      Pleasure of watching TV.
     </p>
   </body>
 </html>]]></Comment>
@@ -359,7 +358,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents the fun Joe has in the night club.
+      Fun at the night club.
     </p>
   </body>
 </html>]]></Comment>
@@ -375,7 +374,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents how much Joe enjoys going to the movies with Emily.
+      How much Joe enjoys going to a movie with Emily.
     </p>
   </body>
 </html>]]></Comment>
@@ -391,7 +390,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      Represents how much Joe enjoys going to a restaurant with Emily.
+      How much Joe enjoys going to a restaurant with Emily.
     </p>
   </body>
 </html>]]></Comment>
@@ -495,6 +494,17 @@
       </Link>
       <Link directed="true">
         <Variable name="Ask?" />
+        <Variable name="NClub?" />
+        <Potential type="Table" role="linkRestriction">
+          <Variables>
+            <Variable name="Ask?" />
+            <Variable name="NClub?" />
+          </Variables>
+          <Values>1.0 0.0 1.0 0.0</Values>
+        </Potential>
+      </Link>
+      <Link directed="true">
+        <Variable name="Ask?" />
         <Variable name="Accept" />
         <Potential type="Table" role="linkRestriction">
           <Variables>
@@ -507,17 +517,6 @@
           <State name="yes" />
           <State name="no" />
         </RevelationCondition>
-      </Link>
-      <Link directed="true">
-        <Variable name="Ask?" />
-        <Variable name="NClub?" />
-        <Potential type="Table" role="linkRestriction">
-          <Variables>
-            <Variable name="Ask?" />
-            <Variable name="NClub?" />
-          </Variables>
-          <Values>1.0 0.0 1.0 0.0</Values>
-        </Potential>
       </Link>
       <Link directed="true">
         <Variable name="NClub?" />

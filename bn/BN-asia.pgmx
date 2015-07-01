@@ -1,99 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="BayesianNetwork">
+    <AdditionalProperties>
+      <Property name="Version" value="1.0" />
+      <Property name="VisualPrecision" value="0.0" />
+      <Property name="KindOfGraph" value="directed" />
+      <Property name="WhenChanged" value="19/08/99" />
+      <Property name="WhoChanged" value="Jose A. Gamez" />
+    </AdditionalProperties>
     <Variables>
-      <Variable name="X-ray" type="finiteStates" role="chance" isInput="false">
+      <Variable name="X-ray" type="finiteStates" role="chance">
         <Comment><![CDATA[Indica si el test de rayos X ha sido positivo]]></Comment>
         <Coordinates x="252" y="322" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Bronchitis" type="finiteStates" role="chance" isInput="false">
+      <Variable name="Bronchitis" type="finiteStates" role="chance">
         <Coordinates x="698" y="181" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="B" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Dyspnea" type="finiteStates" role="chance" isInput="false">
+      <Variable name="Dyspnea" type="finiteStates" role="chance">
         <Coordinates x="533" y="321" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="VisitToAsia" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="290" y="58" />
+      <Variable name="VisitToAsia" type="finiteStates" role="chance">
+        <Coordinates x="201" y="56" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="A" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Smoker" type="finiteStates" role="chance" isInput="false">
+      <Variable name="Smoker" type="finiteStates" role="chance">
         <Coordinates x="568" y="52" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="S" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="LungCancer" type="finiteStates" role="chance" isInput="false">
+      <Variable name="LungCancer" type="finiteStates" role="chance">
         <Coordinates x="421" y="152" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="L" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Tuberculosis" type="finiteStates" role="chance" isInput="false">
+      <Variable name="Tuberculosis" type="finiteStates" role="chance">
         <Coordinates x="201" y="150" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="T" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="TuberculosisOrCancer" type="finiteStates" role="chance" isInput="false">
+      <Variable name="TuberculosisOrCancer" type="finiteStates" role="chance">
         <Coordinates x="336" y="238" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="E" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -192,13 +191,10 @@
         <Values>1.0 0.0 0.0 1.0 0.0 1.0 0.0 1.0</Values>
       </Potential>
     </Potentials>
-    <AdditionalProperties>
-      <Property name="VisualPrecision" value="0.0" />
-      <Property name="KindOfGraph" value="directed" />
-      <Property name="WhenChanged" value="19/08/99" />
-      <Property name="Version" value="1.0" />
-      <Property name="WhoChanged" value="Jose A. Gamez" />
-    </AdditionalProperties>
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+    </MulticriteriaOptions>
+  </InferenceOptions>
 </ProbModelXML>
-

@@ -1134,11 +1134,11 @@
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="TBNA" />
+          <Variable name="Dec:TBNA" />
           <Variable name="CT scan" />
           <Variable name="N2 N3" />
-          <Variable name="Dec:TBNA" />
         </Variables>
-        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.9214285714 0.0785714286 0.9043478261 0.0956521739 0.98 0.02 0.5403225806 0.4596774194</Values>
+        <Values>0.0 0.0 0.9214285714 0.0785714286 0.0 0.0 0.9043478261 0.0956521739 0.0 0.0 0.98 0.02 0.0 0.0 0.5403225806 0.4596774194</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
@@ -1172,12 +1172,12 @@
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="MED" />
+          <Variable name="Dec:MED" />
           <Variable name="PET" />
           <Variable name="CT scan" />
           <Variable name="N2 N3" />
-          <Variable name="Dec:MED" />
         </Variables>
-        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.9444444444 0.0555555556 0.9375 0.0625 0.9473684211 0.0526315789 0.9285714286 0.0714285714 0.9411764706 0.0588235294 0.95 0.05 0.2727272727 0.7272727273 0.2 0.8 0.2142857143 0.7857142857 0.1875 0.8125 0.1875 0.8125 0.2 0.8</Values>
+        <Values>0.0 0.0 0.9444444444 0.0555555556 0.0 0.0 0.9375 0.0625 0.0 0.0 0.9473684211 0.0526315789 0.0 0.0 0.9285714286 0.0714285714 0.0 0.0 0.9411764706 0.0588235294 0.0 0.0 0.95 0.05 0.0 0.0 0.2727272727 0.7272727273 0.0 0.0 0.2 0.8 0.0 0.0 0.2142857143 0.7857142857 0.0 0.0 0.1875 0.8125 0.0 0.0 0.1875 0.8125 0.0 0.0 0.2 0.8</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
