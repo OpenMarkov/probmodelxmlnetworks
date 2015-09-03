@@ -2,13 +2,13 @@
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="InfluenceDiagram">
     <DecisionCriteria>
-      <Criterion name="cost" />
-      <Criterion name="effectiveness" />
+      <Criterion name="cost" unit="€" />
+      <Criterion name="effectiveness" unit="QALY" />
     </DecisionCriteria>
     <AdditionalProperties>
+      <Property name="Version" value="1.0" />
       <Property name="VisualPrecision" value="0.0" />
       <Property name="KindOfGraph" value="directed" />
-      <Property name="Version" value="1.0" />
     </AdditionalProperties>
     <Variables>
       <Variable name="Disease" type="finiteStates" role="chance">
@@ -153,6 +153,7 @@
     <MulticriteriaOptions>
       <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
       <Unicriterion>
+        <Unit>€</Unit>
         <Scales>
           <Scale Criterion="cost" Value="-1.0" />
           <Scale Criterion="effectiveness" Value="30000.0" />
