@@ -2,17 +2,17 @@
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="InfluenceDiagram">
     <DecisionCriteria>
-      <Criterion name="Cost" unit="€" />
-      <Criterion name="Effectiveness" unit="QALY" />
+      <Criterion name="cost" />
+      <Criterion name="effectiveness" />
     </DecisionCriteria>
     <AdditionalProperties>
-      <Property name="Version" value="1.0" />
       <Property name="VisualPrecision" value="0.0" />
       <Property name="KindOfGraph" value="directed" />
+      <Property name="Version" value="1.0" />
     </AdditionalProperties>
     <Variables>
       <Variable name="Disease" type="finiteStates" role="chance">
-        <Coordinates x="148" y="83" />
+        <Coordinates x="139" y="92" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
@@ -23,7 +23,7 @@
         </States>
       </Variable>
       <Variable name="Test" type="finiteStates" role="chance">
-        <Coordinates x="302" y="183" />
+        <Coordinates x="273" y="154" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Y" />
@@ -35,7 +35,7 @@
         </States>
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision">
-        <Coordinates x="414" y="290" />
+        <Coordinates x="398" y="245" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
@@ -47,7 +47,7 @@
         </States>
       </Variable>
       <Variable name="Dec:Test" type="finiteStates" role="decision">
-        <Coordinates x="552" y="73" />
+        <Coordinates x="527" y="92" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="T" />
@@ -58,19 +58,19 @@
         </States>
       </Variable>
       <Variable name="Cost of therapy" type="numeric" role="utility">
-        <Coordinates x="524" y="415" />
+        <Coordinates x="406" y="347" />
         <Unit />
         <Precision>1.0</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="Cost of test" type="numeric" role="utility">
-        <Coordinates x="644" y="203" />
+        <Coordinates x="565" y="173" />
         <Unit />
         <Precision>1.0</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="Effectiveness" type="numeric" role="utility">
-        <Coordinates x="201" y="411" />
+        <Coordinates x="212" y="346" />
         <Unit />
         <Precision>0.1</Precision>
         <Criterion name="effectiveness" />
@@ -153,20 +153,19 @@
     <MulticriteriaOptions>
       <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
       <Unicriterion>
-        <Unit>€</Unit>
         <Scales>
-          <Scale Criterion="Cost" Value="1.0" />
-          <Scale Criterion="Effectiveness" Value="30000.0" />
+          <Scale Criterion="cost" Value="-1.0" />
+          <Scale Criterion="effectiveness" Value="30000.0" />
         </Scales>
       </Unicriterion>
       <CostEffectiveness>
         <Scales>
-          <Scale Criterion="Cost" Value="1.0" />
-          <Scale Criterion="Effectiveness" Value="1.0" />
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
         </Scales>
         <CE_Criteria>
-          <CE_Criterion Criterion="Cost" Value="Cost" />
-          <CE_Criterion Criterion="Effectiveness" Value="Effectiveness" />
+          <CE_Criterion Criterion="cost" Value="Cost" />
+          <CE_Criterion Criterion="effectiveness" Value="Effectiveness" />
         </CE_Criteria>
       </CostEffectiveness>
     </MulticriteriaOptions>
