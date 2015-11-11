@@ -24,103 +24,90 @@
     </p>
   </body>
 </html>]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
+    <AdditionalProperties>
+      <Property name="Version" value="1.0" />
+      <Property name="VisualPrecision" value="0.0" />
+      <Property name="KindOfGraph" value="directed" />
+    </AdditionalProperties>
     <Variables>
-      <Variable name="Disease" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="113" y="55" />
+      <Variable name="Disease" type="finiteStates" role="chance">
+        <Coordinates x="137" y="65" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="absent" />
           <State name="present" />
         </States>
       </Variable>
-      <Variable name="Result of test" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="323" y="148" />
+      <Variable name="Result of test" type="finiteStates" role="chance">
+        <Coordinates x="354" y="159" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Y" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="Therapy" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="387" y="245" />
+      <Variable name="Therapy" type="finiteStates" role="decision">
+        <Coordinates x="432" y="282" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Do test?" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="571" y="74" />
+      <Variable name="Do test?" type="finiteStates" role="decision">
+        <Coordinates x="590" y="67" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="T" />
         </AdditionalProperties>
-        <Unit />
-        <Precision>0.01</Precision>
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Health state" type="numeric" role="utility" isInput="false">
-        <Coordinates x="211" y="352" />
+      <Variable name="Health state" type="numeric" role="utility">
+        <Coordinates x="228" y="412" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
           <Property name="Title" value="U" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Cost of test" type="numeric" role="utility" isInput="false">
-        <Coordinates x="510" y="350" />
+      <Variable name="Cost of test" type="numeric" role="utility">
+        <Coordinates x="684" y="194" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
           <Property name="Title" value="C" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
+        <Criterion name="---" />
       </Variable>
-      <Variable name="Global utility" type="numeric" role="utility" isInput="false">
-        <Coordinates x="367" y="452" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-          <Property name="Title" value="Ug" />
-          <Property name="Min" value="0.0" />
-        </AdditionalProperties>
+      <Variable name="Cost of therapy" type="numeric" role="utility">
+        <Coordinates x="526" y="413" />
         <Unit />
-        <Precision>2.0</Precision>
-        <States>
-          <State name="" />
-        </States>
+        <Precision>0.01</Precision>
+        <Criterion name="---" />
       </Variable>
     </Variables>
     <Links>
@@ -141,6 +128,10 @@
         <Variable name="Health state" />
       </Link>
       <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="Cost of therapy" />
+      </Link>
+      <Link directed="true">
         <Variable name="Do test?" />
         <Variable name="Cost of test" />
       </Link>
@@ -151,14 +142,6 @@
       <Link directed="true">
         <Variable name="Do test?" />
         <Variable name="Result of test" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Health state" />
-        <Variable name="Global utility" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Cost of test" />
-        <Variable name="Global utility" />
       </Link>
     </Links>
     <Potentials>
@@ -191,18 +174,31 @@
         </Variables>
         <Values>0.0 -0.2</Values>
       </Potential>
-      <Potential type="Sum" role="utility">
-        <UtilityVariable name="Global utility" />
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="Cost of therapy" />
         <Variables>
-          <Variable name="Cost of test" />
-          <Variable name="Health state" />
+          <Variable name="Therapy" />
         </Variables>
+        <Values>0.0 -0.75</Values>
       </Potential>
     </Potentials>
-    <AdditionalProperties>
-      <Property name="VisualPrecision" value="0.0" />
-      <Property name="KindOfGraph" value="directed" />
-      <Property name="Version" value="1.0" />
-    </AdditionalProperties>
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+  </InferenceOptions>
 </ProbModelXML>
