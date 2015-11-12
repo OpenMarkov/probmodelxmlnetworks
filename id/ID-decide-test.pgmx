@@ -78,7 +78,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Cost of therapy" type="numeric" role="utility">
-        <Coordinates x="497" y="390" />
+        <Coordinates x="465" y="396" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="---" />
