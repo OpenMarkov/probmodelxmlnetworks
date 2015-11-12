@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="InfluenceDiagram">
-  <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
   <head>
     
   </head>
   <body>
+    <p style="margin-top: 0">
+      Revised: November 2015, by Manuel Luque.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
     <p style="margin-top: 0">
       <b>References</b>
     </p>
@@ -93,12 +99,20 @@
 <!--StartFragment-->
 <!--StartFragment-->
 <!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
 <!--StartFragment-->]]></Comment>
-
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
     <AdditionalProperties>
+      <Property name="Version" value="1.0" />
       <Property name="VisualPrecision" value="0.0" />
       <Property name="KindOfGraph" value="directed" />
-      <Property name="Version" value="1.0" />
     </AdditionalProperties>
     <Variables>
       <Variable name="N2_N3" type="finiteStates" role="chance">
@@ -243,221 +257,241 @@
         <Coordinates x="929" y="375" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Inmediate_Survival" type="numeric" role="utility">
         <Coordinates x="1024" y="316" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="MED_Survival" type="numeric" role="utility">
         <Coordinates x="1112" y="374" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Net_QALE" type="numeric" role="utility">
         <Coordinates x="1045" y="463" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="TBNA_Morbidity" type="numeric" role="utility">
         <Coordinates x="737" y="472" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="MED_Morbidity" type="numeric" role="utility">
         <Coordinates x="1073" y="576" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="EUS_Morbidity" type="numeric" role="utility">
         <Coordinates x="894" y="475" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="EBUS_Morbidity" type="numeric" role="utility">
         <Coordinates x="763" y="385" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Total_QALE" type="numeric" role="utility">
         <Coordinates x="868" y="644" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Economic_Cost_CT_scan" type="numeric" role="utility">
         <Coordinates x="249" y="285" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Economic_Cost_TBNA" type="numeric" role="utility">
         <Coordinates x="128" y="354" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Economic_Cost_EBUS" type="numeric" role="utility">
         <Coordinates x="517" y="524" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Economic_Cost_EUS" type="numeric" role="utility">
         <Coordinates x="329" y="464" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Economic_Cost_MED" type="numeric" role="utility">
         <Coordinates x="358" y="346" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Economic_Cost_PET" type="numeric" role="utility">
         <Coordinates x="492" y="431" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Economic_Cost_Treatment" type="numeric" role="utility">
         <Coordinates x="121" y="464" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Total_Economic_Cost" type="numeric" role="utility">
         <Coordinates x="228" y="596" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Weight_Economic_Cost" type="numeric" role="utility">
         <Coordinates x="613" y="582" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Weighted_Economic_Cost" type="numeric" role="utility">
         <Coordinates x="407" y="672" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Net_Effectiveness" type="numeric" role="utility">
         <Coordinates x="623" y="771" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
     </Variables>
     <Links>
@@ -911,6 +945,19 @@
   <InferenceOptions>
     <MulticriteriaOptions>
       <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
     </MulticriteriaOptions>
   </InferenceOptions>
 </ProbModelXML>

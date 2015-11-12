@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="InfluenceDiagram">
+    <Comment showWhenOpeningNetwork="false"><![CDATA[<<Double click to add/modify comment>>]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="Cost" unit="£" />
+      <Criterion name="Effectiveness" unit="QALY" />
+    </DecisionCriteria>
+    <AdditionalProperties />
+    <Variables>
+      <Variable name="Disease" type="finiteStates" role="chance">
+        <Coordinates x="246" y="53" />
+        <States>
+          <State name="absent" />
+          <State name="present" />
+        </States>
+      </Variable>
+      <Variable name="Test" type="finiteStates" role="chance">
+        <Coordinates x="459" y="402" />
+        <States>
+          <State name="not done" />
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Dec: Test" type="finiteStates" role="decision">
+        <Coordinates x="659" y="283" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="C: Test" type="numeric" role="utility">
+        <Coordinates x="804" y="392" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+      <Variable name="Therapy" type="finiteStates" role="decision">
+        <Coordinates x="660" y="519" />
+        <States>
+          <State name="no" />
+          <State name="therapy 1" />
+          <State name="therapy 2" />
+        </States>
+      </Variable>
+      <Variable name="QALE" type="numeric" role="utility">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Quality-adjusted life expectancy.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="360" y="684" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Effectiveness" />
+      </Variable>
+      <Variable name="C: Therapy" type="numeric" role="utility">
+        <Coordinates x="819" y="676" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+      <Variable name="New test" type="finiteStates" role="chance">
+        <Coordinates x="473" y="199" />
+        <States>
+          <State name="not done" />
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Dec: New test" type="finiteStates" role="decision">
+        <Coordinates x="664" y="65" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="C: New test" type="numeric" role="utility">
+        <Coordinates x="852" y="162" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="Disease" />
+        <Variable name="Test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Disease" />
+        <Variable name="QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Disease" />
+        <Variable name="New test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Test" />
+        <Variable name="Therapy" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Test" />
+        <Variable name="Test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: Test" />
+        <Variable name="C: Test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="QALE" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="C: Therapy" />
+      </Link>
+      <Link directed="true">
+        <Variable name="New test" />
+        <Variable name="Dec: Test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: New test" />
+        <Variable name="New test" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: New test" />
+        <Variable name="C: New test" />
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Disease" />
+        </Variables>
+        <Values>0.86 0.14</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Test" />
+          <Variable name="Dec: Test" />
+          <Variable name="Disease" />
+        </Variables>
+        <Values>1.0 0.0 0.0 0.0 0.93 0.07 1.0 0.0 0.0 0.0 0.1 0.9</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="C: Test" />
+        <Variables>
+          <Variable name="Dec: Test" />
+        </Variables>
+        <Values>0.0 150.0</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="QALE" />
+        <Variables>
+          <Variable name="Disease" />
+          <Variable name="Therapy" />
+        </Variables>
+        <Values>10.0 1.2 9.9 4.0 9.3 6.5</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="C: Therapy" />
+        <Variables>
+          <Variable name="Therapy" />
+        </Variables>
+        <Values>0.0 20000.0 70000.0</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="New test" />
+          <Variable name="Dec: New test" />
+          <Variable name="Disease" />
+        </Variables>
+        <Values>1.0 0.0 0.0 0.0 0.91 0.09 1.0 0.0 0.0 0.0 0.3 0.7</Values>
+      </Potential>
+      <Potential type="Table" role="utility">
+        <UtilityVariable name="C: New test" />
+        <Variables>
+          <Variable name="Dec: New test" />
+        </Variables>
+        <Values>0.0 18.0</Values>
+      </Potential>
+    </Potentials>
+  </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
+      <Unicriterion>
+        <Unit>£</Unit>
+        <Scales>
+          <Scale Criterion="Cost" Value="-1.0" />
+          <Scale Criterion="Effectiveness" Value="13000.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="Cost" Value="1.0" />
+          <Scale Criterion="Effectiveness" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="Cost" Value="Cost" />
+          <CE_Criterion Criterion="Effectiveness" Value="Effectiveness" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+  </InferenceOptions>
+</ProbModelXML>

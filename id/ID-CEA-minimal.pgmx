@@ -39,7 +39,7 @@
         <Coordinates x="353" y="236" />
         <Unit />
         <Precision>0.01</Precision>
-        <Criterion name="---" />
+        <Criterion name="Cost" />
       </Variable>
     </Variables>
     <Links>
@@ -71,8 +71,9 @@
   </ProbNet>
   <InferenceOptions>
     <MulticriteriaOptions>
-      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
       <Unicriterion>
+        <Unit>QALY</Unit>
         <Scales>
           <Scale Criterion="Cost" Value="1.0" />
           <Scale Criterion="Effectiveness" Value="1.0" />
