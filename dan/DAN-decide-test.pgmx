@@ -13,6 +13,14 @@
     </p>
   </body>
 </html>]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
+    <AdditionalProperties>
+      <Property name="Version" value="1.0" />
+      <Property name="VisualPrecision" value="0.0" />
+      <Property name="KindOfGraph" value="directed" />
+    </AdditionalProperties>
     <Variables>
       <Variable name="Disease" type="finiteStates" role="chance">
         <Coordinates x="125" y="58" />
@@ -62,25 +70,27 @@
         <Coordinates x="232" y="312" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
           <Property name="Title" value="U" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
       <Variable name="Cost of test" type="numeric" role="utility">
         <Coordinates x="517" y="140" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
+          <Property name="Min" value="0.0" />
           <Property name="Precision" value="2.0" />
           <Property name="Max" value="1.0" />
           <Property name="Title" value="C" />
-          <Property name="Min" value="0.0" />
         </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
+        <Criterion name="---" />
       </Variable>
     </Variables>
     <Links>
@@ -146,10 +156,23 @@
         <Values>0.0 -0.25</Values>
       </Potential>
     </Potentials>
-    <AdditionalProperties>
-      <Property name="VisualPrecision" value="0.0" />
-      <Property name="KindOfGraph" value="directed" />
-      <Property name="Version" value="1.0" />
-    </AdditionalProperties>
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+  </InferenceOptions>
 </ProbModelXML>

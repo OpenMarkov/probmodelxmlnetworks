@@ -1,22 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
+    <AdditionalProperties />
     <Variables>
-      <Variable name="Y" type="finiteStates" role="chance" isInput="false">
+      <Variable name="Y" type="finiteStates" role="chance">
         <Coordinates x="580" y="248" />
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="X" type="finiteStates" role="chance" isInput="false">
+      <Variable name="X" type="finiteStates" role="chance">
         <Coordinates x="295" y="249" />
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="D" type="finiteStates" role="decision" isInput="false">
+      <Variable name="D" type="finiteStates" role="decision">
         <Comment><![CDATA[<html>
   <head>
     
@@ -29,11 +33,11 @@
 </html>]]></Comment>
         <Coordinates x="295" y="122" />
         <States>
-          <State name="absent" />
-          <State name="present" />
+          <State name="no" />
+          <State name="yes" />
         </States>
       </Variable>
-      <Variable name="E" type="finiteStates" role="decision" isInput="false">
+      <Variable name="E" type="finiteStates" role="decision">
         <Comment><![CDATA[<html>
   <head>
     
@@ -46,14 +50,15 @@
 </html>]]></Comment>
         <Coordinates x="580" y="125" />
         <States>
-          <State name="absent" />
-          <State name="present" />
+          <State name="no" />
+          <State name="yes" />
         </States>
       </Variable>
-      <Variable name="U" type="numeric" role="utility" isInput="false">
+      <Variable name="U" type="numeric" role="utility">
         <Coordinates x="441" y="410" />
         <Unit />
         <Precision>0.01</Precision>
+        <Criterion name="---" />
       </Variable>
     </Variables>
     <Links>
@@ -116,6 +121,23 @@
         <Values>0.0 10.0 10.0 10.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 10.0 10.0 10.0</Values>
       </Potential>
     </Potentials>
-    <AdditionalProperties />
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+  </InferenceOptions>
 </ProbModelXML>

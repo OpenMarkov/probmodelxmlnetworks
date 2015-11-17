@@ -58,7 +58,7 @@
     </AdditionalProperties>
     <Variables>
       <Variable name="IMC" type="finiteStates" role="chance">
-        <Coordinates x="119" y="21" />
+        <Coordinates x="121" y="42" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="IMC" />
@@ -70,7 +70,7 @@
         </States>
       </Variable>
       <Variable name="Diabetes" type="finiteStates" role="chance">
-        <Coordinates x="267" y="21" />
+        <Coordinates x="269" y="42" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Diabetes" />
@@ -82,7 +82,7 @@
         </States>
       </Variable>
       <Variable name="Alergia ATB" type="finiteStates" role="chance">
-        <Coordinates x="406" y="22" />
+        <Coordinates x="408" y="43" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Alergia_a_Antibióticos" />
@@ -94,7 +94,7 @@
         </States>
       </Variable>
       <Variable name="Infeccion PTR" type="finiteStates" role="chance">
-        <Coordinates x="328" y="178" />
+        <Coordinates x="330" y="199" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Infeccion_Protesis_Total_de_Rodilla" />
@@ -105,7 +105,7 @@
         </States>
       </Variable>
       <Variable name="VSG" type="finiteStates" role="chance">
-        <Coordinates x="342" y="249" />
+        <Coordinates x="344" y="270" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Analítica_VSG" />
@@ -116,7 +116,7 @@
         </States>
       </Variable>
       <Variable name="PCR" type="finiteStates" role="chance">
-        <Coordinates x="213" y="249" />
+        <Coordinates x="215" y="270" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Analítica_PCR" />
@@ -127,7 +127,7 @@
         </States>
       </Variable>
       <Variable name="Ga67 Tc99" type="finiteStates" role="chance">
-        <Coordinates x="635" y="366" />
+        <Coordinates x="637" y="387" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Gammagrafía_Galio_67_y_Tecnecio_99" />
@@ -139,7 +139,7 @@
         </States>
       </Variable>
       <Variable name="Movilidad" type="finiteStates" role="chance">
-        <Coordinates x="526" y="246" />
+        <Coordinates x="528" y="267" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Exploración_Movilidad" />
@@ -150,7 +150,7 @@
         </States>
       </Variable>
       <Variable name="Cortes Congelados" type="finiteStates" role="chance">
-        <Coordinates x="609" y="471" />
+        <Coordinates x="611" y="492" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Biopsia_Sinovial_Cortes_Congelados" />
@@ -162,7 +162,7 @@
         </States>
       </Variable>
       <Variable name="Isquemia" type="finiteStates" role="chance">
-        <Coordinates x="427" y="112" />
+        <Coordinates x="429" y="133" />
         <AdditionalProperties>
           <Property name="Purpose" value="Riskfactor" />
           <Property name="Relevance" value="7.0" />
@@ -174,7 +174,7 @@
         </States>
       </Variable>
       <Variable name="CC_Drenaje" type="finiteStates" role="chance">
-        <Coordinates x="572" y="87" />
+        <Coordinates x="574" y="108" />
         <AdditionalProperties>
           <Property name="Purpose" value="Riskfactor" />
           <Property name="Relevance" value="7.0" />
@@ -186,7 +186,7 @@
         </States>
       </Variable>
       <Variable name="Realizar Implante" type="finiteStates" role="decision">
-        <Coordinates x="103" y="87" />
+        <Coordinates x="105" y="108" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Realizar_Implante" />
@@ -197,7 +197,7 @@
         </States>
       </Variable>
       <Variable name="Realizar Gammagrafias" type="finiteStates" role="decision">
-        <Coordinates x="359" y="341" />
+        <Coordinates x="361" y="362" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Realizar_Gammagrafias" />
@@ -208,7 +208,7 @@
         </States>
       </Variable>
       <Variable name="Realizar Biopsia Sinovial" type="finiteStates" role="decision">
-        <Coordinates x="720" y="414" />
+        <Coordinates x="722" y="435" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Realizar_Biopsia_Sinovial" />
@@ -219,7 +219,7 @@
         </States>
       </Variable>
       <Variable name="Tratar Infeccion PTR" type="finiteStates" role="decision">
-        <Coordinates x="1063" y="488" />
+        <Coordinates x="1065" y="509" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Tratar_Infeccion_PTR" />
@@ -230,7 +230,7 @@
         </States>
       </Variable>
       <Variable name="EVAC Implante" type="numeric" role="utility">
-        <Coordinates x="96" y="450" />
+        <Coordinates x="98" y="471" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -243,7 +243,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Molestias Gammagrafía" type="numeric" role="utility">
-        <Coordinates x="341" y="476" />
+        <Coordinates x="343" y="497" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -256,7 +256,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Molestias Biopsia Sinovial" type="numeric" role="utility">
-        <Coordinates x="683" y="570" />
+        <Coordinates x="685" y="591" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -269,7 +269,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="EVAC Total" type="numeric" role="utility">
-        <Coordinates x="325" y="702" />
+        <Coordinates x="269" y="725" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -282,7 +282,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Coste Implante" type="numeric" role="utility">
-        <Coordinates x="219" y="516" />
+        <Coordinates x="221" y="537" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -295,7 +295,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Coste Tratamiento" type="numeric" role="utility">
-        <Coordinates x="1063" y="693" />
+        <Coordinates x="1065" y="714" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -308,7 +308,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Coste Gammagrafia" type="numeric" role="utility">
-        <Coordinates x="478" y="523" />
+        <Coordinates x="480" y="544" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -321,7 +321,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Coste Biopsia Sinovial" type="numeric" role="utility">
-        <Coordinates x="746" y="629" />
+        <Coordinates x="748" y="650" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -334,7 +334,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Coste total" type="numeric" role="utility">
-        <Coordinates x="657" y="715" />
+        <Coordinates x="659" y="736" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -347,7 +347,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Coste ajustado" type="numeric" role="utility">
-        <Coordinates x="469" y="768" />
+        <Coordinates x="471" y="789" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -360,7 +360,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Beneficio neto" type="numeric" role="utility">
-        <Coordinates x="327" y="822" />
+        <Coordinates x="329" y="843" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -373,7 +373,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="C2E" type="numeric" role="utility">
-        <Coordinates x="699" y="768" />
+        <Coordinates x="701" y="789" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
@@ -386,7 +386,7 @@
         <Criterion name="---" />
       </Variable>
       <Variable name="Mejora Tratamiento" type="numeric" role="utility">
-        <Coordinates x="930" y="657" />
+        <Coordinates x="932" y="678" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Min" value="0.0" />
