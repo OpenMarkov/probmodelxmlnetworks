@@ -207,10 +207,4 @@
       </CostEffectiveness>
     </MulticriteriaOptions>
   </InferenceOptions>
-  <Evidence>
-    <EvidenceCase />
-    <EvidenceCase>
-      <Finding variable="Result of test" state="negative" />
-    </EvidenceCase>
-  </Evidence>
 </ProbModelXML>
