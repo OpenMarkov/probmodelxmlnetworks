@@ -16,7 +16,7 @@
         </States>
       </Variable>
       <Variable name="Test" type="finiteStates" role="chance">
-        <Coordinates x="459" y="402" />
+        <Coordinates x="418" y="392" />
         <States>
           <State name="not done" />
           <State name="negative" />
@@ -24,20 +24,20 @@
         </States>
       </Variable>
       <Variable name="Dec: Test" type="finiteStates" role="decision">
-        <Coordinates x="659" y="283" />
+        <Coordinates x="657" y="315" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="C: Test" type="numeric" role="utility">
-        <Coordinates x="804" y="392" />
+        <Coordinates x="888" y="409" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision">
-        <Coordinates x="660" y="519" />
+        <Coordinates x="431" y="561" />
         <States>
           <State name="no" />
           <State name="therapy 1" />
@@ -55,34 +55,34 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="360" y="684" />
+        <Coordinates x="179" y="689" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Effectiveness" />
       </Variable>
       <Variable name="C: Therapy" type="numeric" role="utility">
-        <Coordinates x="819" y="676" />
+        <Coordinates x="742" y="696" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="New test" type="finiteStates" role="chance">
-        <Coordinates x="473" y="199" />
+      <Variable name="Cheap test" type="finiteStates" role="chance">
+        <Coordinates x="457" y="191" />
         <States>
           <State name="not done" />
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="Dec: New test" type="finiteStates" role="decision">
+      <Variable name="Dec: Cheap test" type="finiteStates" role="decision">
         <Coordinates x="664" y="65" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="C: New test" type="numeric" role="utility">
-        <Coordinates x="852" y="162" />
+      <Variable name="C: Cheap test" type="numeric" role="utility">
+        <Coordinates x="881" y="164" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
@@ -99,7 +99,7 @@
       </Link>
       <Link directed="true">
         <Variable name="Disease" />
-        <Variable name="New test" />
+        <Variable name="Cheap test" />
       </Link>
       <Link directed="true">
         <Variable name="Test" />
@@ -122,16 +122,16 @@
         <Variable name="C: Therapy" />
       </Link>
       <Link directed="true">
-        <Variable name="New test" />
+        <Variable name="Cheap test" />
         <Variable name="Dec: Test" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec: New test" />
-        <Variable name="New test" />
+        <Variable name="Dec: Cheap test" />
+        <Variable name="Cheap test" />
       </Link>
       <Link directed="true">
-        <Variable name="Dec: New test" />
-        <Variable name="C: New test" />
+        <Variable name="Dec: Cheap test" />
+        <Variable name="C: Cheap test" />
       </Link>
     </Links>
     <Potentials>
@@ -140,14 +140,32 @@
           <Variable name="Disease" />
         </Variables>
         <Values>0.86 0.14</Values>
+        <UncertainValues>
+          <Value distribution="Complement">1.0</Value>
+          <Value distribution="Beta" name="prevalence">14.0 86.0</Value>
+        </UncertainValues>
       </Potential>
-      <Potential type="Table" role="conditionalProbability">
+      <Potential type="Table" role="joinProbability">
         <Variables>
           <Variable name="Test" />
           <Variable name="Dec: Test" />
           <Variable name="Disease" />
         </Variables>
-        <Values>1.0 0.0 0.0 0.0 0.93 0.07 1.0 0.0 0.0 0.0 0.1 0.9</Values>
+        <Values>1.0 0.0 0.0 0.0 0.93 0.07 1.0 0.0 0.0 0.0 0.09999999999999998 0.9</Values>
+        <UncertainValues>
+          <Value />
+          <Value />
+          <Value />
+          <Value distribution="Exact">0.0</Value>
+          <Value distribution="Beta" name="specificity">93.0 7.0</Value>
+          <Value distribution="Complement">1.0</Value>
+          <Value />
+          <Value />
+          <Value />
+          <Value distribution="Exact">0.0</Value>
+          <Value distribution="Complement">1.0</Value>
+          <Value distribution="Beta" name="sensitivity">90.0 10.0</Value>
+        </UncertainValues>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="C: Test" />
@@ -155,6 +173,10 @@
           <Variable name="Dec: Test" />
         </Variables>
         <Values>0.0 150.0</Values>
+        <UncertainValues>
+          <Value />
+          <Value distribution="Gamma-mv" name="cost of test">150.0 30.0</Value>
+        </UncertainValues>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="QALE" />
@@ -170,19 +192,38 @@
           <Variable name="Therapy" />
         </Variables>
         <Values>0.0 20000.0 70000.0</Values>
+        <UncertainValues>
+          <Value />
+          <Value distribution="Gamma-mv">20000.0 4000.0</Value>
+          <Value distribution="Gamma-mv">70000.0 14000.0</Value>
+        </UncertainValues>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="New test" />
-          <Variable name="Dec: New test" />
+          <Variable name="Cheap test" />
+          <Variable name="Dec: Cheap test" />
           <Variable name="Disease" />
         </Variables>
-        <Values>1.0 0.0 0.0 0.0 0.91 0.09 1.0 0.0 0.0 0.0 0.3 0.7</Values>
+        <Values>1.0 0.0 0.0 0.0 0.91 0.08999999999999997 1.0 0.0 0.0 0.0 0.3 0.7</Values>
+        <UncertainValues>
+          <Value />
+          <Value />
+          <Value />
+          <Value distribution="Exact">0.0</Value>
+          <Value distribution="Beta" name="specificity (cheap)">91.0 9.0</Value>
+          <Value distribution="Complement">1.0</Value>
+          <Value />
+          <Value />
+          <Value />
+          <Value distribution="Exact">0.0</Value>
+          <Value distribution="Complement">1.0</Value>
+          <Value distribution="Beta" name="sensitivity (cheap)">70.0 30.0</Value>
+        </UncertainValues>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="C: New test" />
+        <UtilityVariable name="C: Cheap test" />
         <Variables>
-          <Variable name="Dec: New test" />
+          <Variable name="Dec: Cheap test" />
         </Variables>
         <Values>0.0 18.0</Values>
       </Potential>
@@ -190,12 +231,12 @@
   </ProbNet>
   <InferenceOptions>
     <MulticriteriaOptions>
-      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
       <Unicriterion>
         <Unit>£</Unit>
         <Scales>
           <Scale Criterion="Cost" Value="-1.0" />
-          <Scale Criterion="Effectiveness" Value="13000.0" />
+          <Scale Criterion="Effectiveness" Value="30000.0" />
         </Scales>
       </Unicriterion>
       <CostEffectiveness>
