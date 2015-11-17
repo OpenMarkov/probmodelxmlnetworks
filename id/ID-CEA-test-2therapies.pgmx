@@ -12,7 +12,7 @@
     </AdditionalProperties>
     <Variables>
       <Variable name="Disease" type="finiteStates" role="chance">
-        <Coordinates x="139" y="92" />
+        <Coordinates x="131" y="57" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
@@ -23,7 +23,7 @@
         </States>
       </Variable>
       <Variable name="Test" type="finiteStates" role="chance">
-        <Coordinates x="273" y="154" />
+        <Coordinates x="329" y="147" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="Y" />
@@ -35,7 +35,7 @@
         </States>
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision">
-        <Coordinates x="398" y="245" />
+        <Coordinates x="372" y="265" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
@@ -47,7 +47,7 @@
         </States>
       </Variable>
       <Variable name="Dec:Test" type="finiteStates" role="decision">
-        <Coordinates x="527" y="92" />
+        <Coordinates x="562" y="68" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="T" />
@@ -58,19 +58,19 @@
         </States>
       </Variable>
       <Variable name="Cost of therapy" type="numeric" role="utility">
-        <Coordinates x="406" y="347" />
+        <Coordinates x="486" y="373" />
         <Unit />
         <Precision>1.0</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="Cost of test" type="numeric" role="utility">
-        <Coordinates x="565" y="173" />
+        <Coordinates x="653" y="163" />
         <Unit />
         <Precision>1.0</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="Effectiveness" type="numeric" role="utility">
-        <Coordinates x="212" y="346" />
+        <Coordinates x="205" y="377" />
         <Unit />
         <Precision>0.1</Precision>
         <Criterion name="effectiveness" />
@@ -116,6 +116,10 @@
           <Variable name="Disease" />
         </Variables>
         <Values>0.86 0.14</Values>
+        <UncertainValues>
+          <Value distribution="Complement">1.0</Value>
+          <Value distribution="Beta" name="prevalence">14.0 86.0</Value>
+        </UncertainValues>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
@@ -123,7 +127,21 @@
           <Variable name="Dec:Test" />
           <Variable name="Disease" />
         </Variables>
-        <Values>1.0 0.0 0.0 0.0 0.93 0.07 1.0 0.0 0.0 0.0 0.1 0.9</Values>
+        <Values>1.0 0.0 0.0 0.0 0.93 0.06999999999999995 1.0 0.0 0.0 0.0 0.09999999999999998 0.9</Values>
+        <UncertainValues>
+          <Value />
+          <Value />
+          <Value />
+          <Value distribution="Exact">0.0</Value>
+          <Value distribution="Beta" name="specificity">93.0 7.0</Value>
+          <Value distribution="Complement">1.0</Value>
+          <Value />
+          <Value />
+          <Value />
+          <Value distribution="Exact">0.0</Value>
+          <Value distribution="Complement">1.0</Value>
+          <Value distribution="Beta" name="sensitivity">90.0 10.0</Value>
+        </UncertainValues>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Cost of therapy" />
@@ -131,6 +149,11 @@
           <Variable name="Therapy" />
         </Variables>
         <Values>0.0 20000.0 70000.0</Values>
+        <UncertainValues>
+          <Value />
+          <Value distribution="Gamma-mv" name="cost of therapy 1">20000.0 4000.0</Value>
+          <Value distribution="Gamma-mv" name="cost of therapy 2">70000.0 14000.0</Value>
+        </UncertainValues>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Cost of test" />
@@ -138,6 +161,10 @@
           <Variable name="Dec:Test" />
         </Variables>
         <Values>0.0 150.0</Values>
+        <UncertainValues>
+          <Value />
+          <Value distribution="Gamma-mv">150.0 30.0</Value>
+        </UncertainValues>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Effectiveness" />
