@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
-  <ProbNet type="MPAD">
+  <ProbNet type="MID">
     <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
   <head>
     
@@ -89,6 +89,12 @@
 <!--StartFragment-->
 <!--StartFragment-->
 <!--StartFragment-->]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="cost" />
+      <Criterion name="effectiveness" />
+    </DecisionCriteria>
+    <TimeUnit unit="YEAR" Value="1.0" />
+    <AdditionalProperties />
     <Variables>
       <Variable name="State" timeSlice="0" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
@@ -248,14 +254,14 @@
                 <Variable name="State" timeSlice="1" />
                 <Variable name="State" timeSlice="0" />
               </Variables>
-              <Values>1.0 0.0 0.0 0.0 0.2498570612 0.7501429388 0.0 0.0 0.01192368839427663 0.4069952305246423 0.581081081081081 0.0 0.00980392156862745 0.06689734717416378 0.20184544405997693 0.7214532871972318</Values>
+              <Values>1.0 0.0 0.0 0.0 0.2498570611778159 0.7501429388221842 0.0 0.0 0.0119236884 0.4069952305 0.5810810811 0.0 0.0098039216 0.0668973472 0.2018454441 0.7214532872</Values>
               <UncertainValues>
                 <Value />
                 <Value />
                 <Value />
                 <Value />
-                <Value distribution="Dirichlet">437.0</Value>
-                <Value distribution="Dirichlet">1312.0</Value>
+                <Value distribution="Beta">437.0 1312.0</Value>
+                <Value distribution="Complement">1.0</Value>
                 <Value distribution="Exact">0.0</Value>
                 <Value distribution="Exact">0.0</Value>
                 <Value distribution="Dirichlet">15.0</Value>
@@ -454,10 +460,34 @@
         </UncertainValues>
       </Potential>
     </Potentials>
-    <DecisionCriteria>
-      <Criterion name="cost" />
-      <Criterion name="effectiveness" />
-    </DecisionCriteria>
-    <AdditionalProperties />
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="cost" Value="Cost" />
+          <CE_Criterion Criterion="effectiveness" Value="Effectiveness" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+    <TemporalOptions>
+      <Slices>20</Slices>
+      <Transition>END</Transition>
+      <DiscountRates>
+        <DiscountRate Criterion="cost" value="0.035" unit="YEAR" />
+        <DiscountRate Criterion="effectiveness" value="0.035" unit="YEAR" />
+      </DiscountRates>
+    </TemporalOptions>
+  </InferenceOptions>
 </ProbModelXML>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
-  <ProbNet type="MPAD">
+  <ProbNet type="MID">
     <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
   <head>
     
@@ -67,8 +67,14 @@
     </p>
   </body>
 </html>]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="cost" />
+      <Criterion name="effectiveness" />
+    </DecisionCriteria>
+    <TimeUnit unit="YEAR" Value="1.0" />
+    <AdditionalProperties />
     <Variables>
-      <Variable name="State" timeSlice="0" type="finiteStates" role="chance" isInput="false">
+      <Variable name="State" timeSlice="0" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -86,9 +92,7 @@
 </html>
 <!--StartFragment-->
 <!--StartFragment-->]]></Comment>
-        <Coordinates x="258" y="228" />
-        <Unit />
-        <Precision>0.01</Precision>
+        <Coordinates x="268" y="236" />
         <States>
           <State name="dead" />
           <State name="successful revised" />
@@ -97,7 +101,7 @@
           <State name="primary THR" />
         </States>
       </Variable>
-      <Variable name="Age" timeSlice="0" type="numeric" role="chance" isInput="false">
+      <Variable name="Age" timeSlice="0" type="numeric" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -108,30 +112,24 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="314" y="114" />
+        <Coordinates x="324" y="122" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
           <Threshold value="35.0" belongsTo="right" />
           <Threshold value="Infinity" belongsTo="right" />
         </Thresholds>
-        <States>
-          <State name="Only one state" />
-        </States>
       </Variable>
-      <Variable name="Age" timeSlice="1" type="numeric" role="chance" isInput="false">
-        <Coordinates x="607" y="114" />
+      <Variable name="Age" timeSlice="1" type="numeric" role="chance">
+        <Coordinates x="617" y="122" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
           <Threshold value="0.0" belongsTo="right" />
           <Threshold value="Infinity" belongsTo="right" />
         </Thresholds>
-        <States>
-          <State name="Only one state" />
-        </States>
       </Variable>
-      <Variable name="State" timeSlice="1" type="finiteStates" role="chance" isInput="false">
+      <Variable name="State" timeSlice="1" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
 
@@ -142,9 +140,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="749" y="228" />
-        <Unit />
-        <Precision>0.01</Precision>
+        <Coordinates x="759" y="236" />
         <States>
           <State name="dead" />
           <State name="successful revised" />
@@ -153,16 +149,14 @@
           <State name="primary THR" />
         </States>
       </Variable>
-      <Variable name="Sex" type="finiteStates" role="chance" isInput="false">
-        <Coordinates x="365" y="42" />
-        <Unit />
-        <Precision>0.01</Precision>
+      <Variable name="Sex" type="finiteStates" role="chance">
+        <Coordinates x="375" y="50" />
         <States>
           <State name="female" />
           <State name="male" />
         </States>
       </Variable>
-      <Variable name="Death OC" timeSlice="1" type="finiteStates" role="chance" isInput="false">
+      <Variable name="Death OC" timeSlice="1" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -174,15 +168,13 @@
   </body>
 </html>
 <!--StartFragment-->]]></Comment>
-        <Coordinates x="643" y="179" />
-        <Unit />
-        <Precision>0.01</Precision>
+        <Coordinates x="653" y="187" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Failure" timeSlice="1" type="finiteStates" role="chance" isInput="false">
+      <Variable name="Failure" timeSlice="1" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -193,15 +185,13 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="473" y="271" />
-        <Unit />
-        <Precision>0.01</Precision>
+        <Coordinates x="483" y="279" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Death THR" timeSlice="1" type="finiteStates" role="chance" isInput="false">
+      <Variable name="Death THR" timeSlice="1" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -212,15 +202,13 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="464" y="321" />
-        <Unit />
-        <Precision>0.01</Precision>
+        <Coordinates x="474" y="329" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Age at entry" type="numeric" role="chance" isInput="false">
+      <Variable name="Age at entry" type="numeric" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -239,52 +227,38 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="129" y="65" />
+        <Coordinates x="139" y="73" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
           <Threshold value="40.0" belongsTo="right" />
           <Threshold value="90.0" belongsTo="left" />
         </Thresholds>
-        <States>
-          <State name="Only one state" />
-        </States>
       </Variable>
-      <Variable name="Prosthesis type" type="finiteStates" role="decision" isInput="false">
-        <Coordinates x="152" y="156" />
-        <Unit />
-        <Precision>0.01</Precision>
+      <Variable name="Prosthesis type" type="finiteStates" role="decision">
+        <Coordinates x="162" y="164" />
         <States>
           <State name="Standard" />
           <State name="NP1" />
         </States>
       </Variable>
-      <Variable name="Cost" timeSlice="0" type="numeric" role="utility" isInput="false">
-        <Coordinates x="315" y="372" />
+      <Variable name="Cost" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="325" y="380" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="cost" />
-        <States>
-          <State name="" />
-        </States>
       </Variable>
-      <Variable name="QoL" timeSlice="0" type="numeric" role="utility" isInput="false">
-        <Coordinates x="203" y="371" />
+      <Variable name="QoL" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="213" y="379" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="effectiveness" />
-        <States>
-          <State name="" />
-        </States>
       </Variable>
-      <Variable name="Prosthesis cost" type="numeric" role="utility" isInput="false">
-        <Coordinates x="104" y="295" />
+      <Variable name="Prosthesis cost" type="numeric" role="utility">
+        <Coordinates x="113" y="271" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="cost" />
-        <States>
-          <State name="" />
-        </States>
       </Variable>
     </Variables>
     <Links>
@@ -356,7 +330,7 @@
         </Variables>
         <Values>0.0 0.0 0.0 0.0 1.0</Values>
       </Potential>
-      <Potential type="Linear regression" role="conditionalProbability">
+      <Potential type="Linear combination" role="conditionalProbability">
         <Variables>
           <Variable name="Age" timeSlice="0" />
           <Variable name="Age at entry" />
@@ -848,15 +822,39 @@
         <Values>394.0 579.0</Values>
       </Potential>
     </Potentials>
-    <DecisionCriteria>
-      <Criterion name="cost" />
-      <Criterion name="effectiveness" />
-    </DecisionCriteria>
-    <AdditionalProperties />
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="cost" Value="Cost" />
+          <CE_Criterion Criterion="effectiveness" Value="Effectiveness" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+    <TemporalOptions>
+      <Slices>20</Slices>
+      <Transition>END</Transition>
+      <DiscountRates>
+        <DiscountRate Criterion="cost" value="0.035" unit="YEAR" />
+        <DiscountRate Criterion="effectiveness" value="0.035" unit="YEAR" />
+      </DiscountRates>
+    </TemporalOptions>
+  </InferenceOptions>
   <Evidence>
     <EvidenceCase>
-      <EvidenceCase variable="Sex" state="female" />
+      <Finding variable="Sex" state="female" />
     </EvidenceCase>
   </Evidence>
 </ProbModelXML>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
-  <ProbNet type="MPAD">
+  <ProbNet type="MID">
     <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
   <head>
     
@@ -43,9 +43,15 @@
   </body>
 </html>
 <!--StartFragment-->]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="cost" />
+      <Criterion name="effectiveness" />
+    </DecisionCriteria>
+    <TimeUnit unit="YEAR" Value="1.0" />
+    <AdditionalProperties />
     <Variables>
       <Variable name="Age" timeSlice="0" type="numeric" role="chance">
-        <Coordinates x="516" y="22" />
+        <Coordinates x="527" y="34" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
@@ -67,7 +73,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="316" y="193" />
+        <Coordinates x="327" y="205" />
         <States>
           <State name="dead" />
           <State name="CD4% &lt; 8" />
@@ -76,7 +82,7 @@
         </States>
       </Variable>
       <Variable name="State" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="853" y="193" />
+        <Coordinates x="864" y="205" />
         <States>
           <State name="dead" />
           <State name="CD4% &lt; 8" />
@@ -95,7 +101,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="501" y="302" />
+        <Coordinates x="512" y="314" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -113,7 +119,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="639" y="303" />
+        <Coordinates x="650" y="315" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -132,7 +138,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="548" y="133" />
+        <Coordinates x="559" y="145" />
         <Unit />
         <Precision>0.1</Precision>
         <Thresholds>
@@ -141,7 +147,7 @@
         </Thresholds>
       </Variable>
       <Variable name="Time in state" timeSlice="0" type="numeric" role="chance">
-        <Coordinates x="639" y="75" />
+        <Coordinates x="650" y="87" />
         <Unit />
         <Precision>0.1</Precision>
         <Thresholds>
@@ -150,7 +156,7 @@
         </Thresholds>
       </Variable>
       <Variable name="Time in state" timeSlice="1" type="numeric" role="chance">
-        <Coordinates x="826" y="73" />
+        <Coordinates x="837" y="85" />
         <Unit />
         <Precision>0.1</Precision>
         <Thresholds>
@@ -159,7 +165,7 @@
         </Thresholds>
       </Variable>
       <Variable name="Age" timeSlice="1" type="numeric" role="chance">
-        <Coordinates x="821" y="22" />
+        <Coordinates x="832" y="34" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
@@ -168,65 +174,65 @@
         </Thresholds>
       </Variable>
       <Variable name="CD4% &gt; 15" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="117" y="248" />
+        <Coordinates x="128" y="260" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="CD4% 8–15" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="226" y="307" />
+        <Coordinates x="237" y="319" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="AIDS" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="419" y="340" />
+        <Coordinates x="430" y="352" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision">
-        <Coordinates x="91" y="34" />
+        <Coordinates x="102" y="46" />
         <States>
           <State name="placebo" />
           <State name="cotrimoxazole" />
         </States>
       </Variable>
       <Variable name="Inpatient costs" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="86" y="362" />
+        <Coordinates x="97" y="374" />
         <Unit>months</Unit>
         <Precision>0.01</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="Outpatient costs" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="180" y="399" />
+        <Coordinates x="191" y="411" />
         <Unit>months</Unit>
         <Precision>0.01</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="QALYs" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="413" y="406" />
+        <Coordinates x="424" y="418" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="effectiveness" />
       </Variable>
       <Variable name="Drug costs" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="273" y="437" />
+        <Coordinates x="284" y="449" />
         <Unit>months</Unit>
         <Precision>0.01</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="HIV test cost" type="numeric" role="utility">
-        <Coordinates x="405" y="484" />
+        <Coordinates x="416" y="496" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="Total cost" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="206" y="488" />
+        <Coordinates x="217" y="500" />
         <Unit>pound</Unit>
         <Precision>0.01</Precision>
         <Criterion name="cost" />
@@ -544,8 +550,8 @@
               <Coefficients>-0.3585501 2.637442 4.720511 -3.519218</Coefficients>
               <Covariates>
                 <Covariate>Therapy</Covariate>
-                <Covariate>pow(Age at state entry [0], -2)</Covariate>
-                <Covariate>log(Age at state entry [0])*pow(Age at state entry [0], -2)</Covariate>
+                <Covariate>pow({Age at state entry [0]}, -2)</Covariate>
+                <Covariate>log({Age at state entry [0]})*pow({Age at state entry [0]}, -2)</Covariate>
                 <Covariate>Constant</Covariate>
               </Covariates>
               <CholeskyDecomposition>0.59352031 -0.17617614 0.88169172 0.35993202 1.2301276 4.6632451 -0.26766007 -0.46401478 -0.48976182 0.28867513</CholeskyDecomposition>
@@ -564,8 +570,8 @@
               <Coefficients>-0.8930643 2.316634 0.909742 -1.749674</Coefficients>
               <Covariates>
                 <Covariate>Therapy</Covariate>
-                <Covariate>pow(Age at state entry [0], -2)</Covariate>
-                <Covariate>log(Age at state entry [0])*pow(Age at state entry [0], -2)</Covariate>
+                <Covariate>pow({Age at state entry [0]}, -2)</Covariate>
+                <Covariate>log({Age at state entry [0]})*pow({Age at state entry [0]}, -2)</Covariate>
                 <Covariate>Constant</Covariate>
               </Covariates>
               <CholeskyDecomposition>0.29177767 -0.08810586 0.47725385 0.27391333 -0.126138 2.1393011 -0.1168873 -0.11684537 -0.22394475 0.13867504</CholeskyDecomposition>
@@ -584,8 +590,8 @@
               <Coefficients>-0.3880509 -2.190085 0.570776 1.993137</Coefficients>
               <Covariates>
                 <Covariate>Therapy</Covariate>
-                <Covariate>pow(Age at state entry [0], 0.5)</Covariate>
-                <Covariate>log(Age at state entry [0])*pow(Age at state entry [0], 0.5)</Covariate>
+                <Covariate>pow({Age at state entry [0]}, 0.5)</Covariate>
+                <Covariate>log({Age at state entry [0]})*pow({Age at state entry [0]}, 0.5)</Covariate>
                 <Covariate>Constant</Covariate>
               </Covariates>
               <CholeskyDecomposition>0.221093248 -0.07116627 1.3169049 0.2144879 -0.35787986 0.03579147 -0.1632051 -1.5492362 -0.15282252 0.10846523</CholeskyDecomposition>
@@ -629,8 +635,8 @@
               <Coefficients>-0.0423109 -0.0048306 0.002097 -1.166541 0.3757164</Coefficients>
               <Covariates>
                 <Covariate>Therapy</Covariate>
-                <Covariate>pow(Age at state entry [0],3)</Covariate>
-                <Covariate>log(Age at state entry [0])*pow(Age at state entry [0],3)</Covariate>
+                <Covariate>pow({Age at state entry [0]},3)</Covariate>
+                <Covariate>log({Age at state entry [0]})*pow({Age at state entry [0]},3)</Covariate>
                 <Covariate>Constant</Covariate>
                 <Covariate>Gamma</Covariate>
               </Covariates>
@@ -652,8 +658,8 @@
               <Coefficients>-0.2095943 1.850767 -1.835127 -3.247295 0.3985953</Coefficients>
               <Covariates>
                 <Covariate>Therapy</Covariate>
-                <Covariate>pow(Age at state entry [0], 0.5)</Covariate>
-                <Covariate>log(Age at state entry [0])</Covariate>
+                <Covariate>pow({Age at state entry [0]}, 0.5)</Covariate>
+                <Covariate>log({Age at state entry [0]})</Covariate>
                 <Covariate>Constant</Covariate>
                 <Covariate>Gamma</Covariate>
               </Covariates>
@@ -851,7 +857,7 @@
               </Variables>
               <Coefficients>-0.0016163 -0.9416483 -1.226022 -0.8080182 4.016486</Coefficients>
               <Covariates>
-                <Covariate>Age [0]*12</Covariate>
+                <Covariate>{Age [0]}*12</Covariate>
                 <Covariate>CD4% 8–15 [0]</Covariate>
                 <Covariate>CD4% &gt; 15 [0]</Covariate>
                 <Covariate>Therapy</Covariate>
@@ -898,7 +904,7 @@
               </Variables>
               <Coefficients>-5.999E-4 0.0095913 -0.0572336 -0.0215848 3.025844</Coefficients>
               <Covariates>
-                <Covariate>Age [0]*12</Covariate>
+                <Covariate>{Age [0]}*12</Covariate>
                 <Covariate>CD4% 8–15 [0]</Covariate>
                 <Covariate>CD4% &gt; 15 [0]</Covariate>
                 <Covariate>Therapy</Covariate>
@@ -1028,10 +1034,34 @@
         </Variables>
       </Potential>
     </Potentials>
-    <DecisionCriteria>
-      <Criterion name="cost" />
-      <Criterion name="effectiveness" />
-    </DecisionCriteria>
-    <AdditionalProperties />
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="cost" Value="Cost" />
+          <CE_Criterion Criterion="effectiveness" Value="Effectiveness" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+    <TemporalOptions>
+      <Slices>20</Slices>
+      <Transition>BEGINNING</Transition>
+      <DiscountRates>
+        <DiscountRate Criterion="cost" value="0.0" unit="YEAR" />
+        <DiscountRate Criterion="effectiveness" value="0.0" unit="YEAR" />
+      </DiscountRates>
+    </TemporalOptions>
+  </InferenceOptions>
 </ProbModelXML>
