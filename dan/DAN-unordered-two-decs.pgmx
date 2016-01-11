@@ -74,8 +74,8 @@
         <Variable name="D" />
         <Variable name="X" />
         <RevelationCondition>
-          <State name="present" />
-          <State name="absent" />
+          <State name="yes" />
+          <State name="no" />
         </RevelationCondition>
       </Link>
       <Link directed="true">
@@ -86,8 +86,8 @@
         <Variable name="E" />
         <Variable name="Y" />
         <RevelationCondition>
-          <State name="present" />
-          <State name="absent" />
+          <State name="yes" />
+          <State name="no" />
         </RevelationCondition>
       </Link>
       <Link directed="true">
