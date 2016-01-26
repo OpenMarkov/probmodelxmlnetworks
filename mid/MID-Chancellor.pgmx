@@ -67,12 +67,29 @@
       
     </p>
     <p style="margin-top: 0">
-      Open the properties dialog of each node to obtain additional 
-      information. See also the chapter on MIDs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      The discounts, taken from the Excel file, are 6% por costs and 0% for 
+      effectiveness. Open the properties dialog of each node to obtain 
+      additional information. See also the chapter on MIDs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
       tutorial</a>.
     </p>
   </body>
 </html>
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
+<!--StartFragment-->
 <!--StartFragment-->
 <!--StartFragment-->
 <!--StartFragment-->
@@ -117,7 +134,7 @@
         </States>
       </Variable>
       <Variable name="State" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="624" y="256" />
+        <Coordinates x="600" y="256" />
         <States>
           <State name="Dead" />
           <State name="State C" />
@@ -146,12 +163,12 @@
       <Variable name="Therapy type" type="finiteStates" role="decision">
         <Coordinates x="354" y="57" />
         <States>
-          <State name="combination therapy" />
           <State name="monotherapy" />
+          <State name="combination therapy" />
         </States>
       </Variable>
       <Variable name="Drug cost" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="367" y="335" />
+        <Coordinates x="371" y="326" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="cost" />
@@ -485,8 +502,8 @@
       <Slices>20</Slices>
       <Transition>END</Transition>
       <DiscountRates>
-        <DiscountRate Criterion="cost" value="0.035" unit="YEAR" />
-        <DiscountRate Criterion="effectiveness" value="0.035" unit="YEAR" />
+        <DiscountRate Criterion="cost" value="0.06" unit="YEAR" />
+        <DiscountRate Criterion="effectiveness" value="0.0" unit="YEAR" />
       </DiscountRates>
     </TemporalOptions>
   </InferenceOptions>
