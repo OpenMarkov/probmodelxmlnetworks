@@ -190,7 +190,7 @@
         <Variables>
           <Variable name="Therapy" />
         </Variables>
-        <Values>NaN NaN NaN</Values>
+        <Values>0.0 350.0 100.0</Values>
         <UncertainValues>
           <Value />
           <Value distribution="Gamma-mv" name="cost of therapy 1 (system)">350.0 70.0</Value>
