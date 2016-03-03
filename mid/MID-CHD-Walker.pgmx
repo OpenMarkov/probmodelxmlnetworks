@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProbModelXML formatVersion="0.2.0">
+  <ProbNet type="MID">
+    <Comment showWhenOpeningNetwork="false"><![CDATA[<<Double click to add/modify comment>>]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="Cost" unit="£" />
+      <Criterion name="Effectiveness" unit="QALY" />
+    </DecisionCriteria>
+    <TimeUnit unit="YEAR" Value="1.0" />
+    <AdditionalProperties />
+    <Variables>
+      <Variable name="Significant stenosis" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Cardiac Heart Disease
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="586" y="58" />
+        <States>
+          <State name="absent" />
+          <State name="present" />
+        </States>
+      </Variable>
+      <Variable name="Eligible ETT" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Whether the patient is eligible for ETT (exercise tolerance test)
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="402" y="142" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Eligible PCI" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      PCI (percutaneous coronary intervention) is a therapy for CHD. Those who 
+      are diagnosed of CHD and are not eligible for PCI will recibe CABG 
+      (coronary artery bypass grafting).
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="795" y="58" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Result CA" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      CA = coronary angiography (X-ray)
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="969" y="305" />
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Result ETT" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="382" y="323" />
+        <States>
+          <State name="negative" />
+          <State name="inconclusive" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Result CMR" type="finiteStates" role="chance">
+        <Coordinates x="586" y="338" />
+        <States>
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Death CA" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Death due to coronary angiography.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="1132" y="351" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Result SPECT" type="finiteStates" role="chance">
+        <Coordinates x="826" y="303" />
+        <States>
+          <State name="inconclusive" />
+          <State name="negative" />
+          <State name="positive" />
+        </States>
+      </Variable>
+      <Variable name="Death RV" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Death due to revascularisation (either PCI or CABG)
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="776" y="493" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Health condition" type="finiteStates" role="chance">
+        <Coordinates x="132" y="58" />
+        <States>
+          <State name="absent" />
+          <State name="not angina" />
+          <State name="angina" />
+          <State name="significant stenosis" />
+        </States>
+      </Variable>
+      <Variable name="Grade" type="finiteStates" role="chance">
+        <Coordinates x="50" y="270" />
+        <States>
+          <State name="grade 0" />
+          <State name="grade 1" />
+          <State name="grade 2" />
+          <State name="grade 3" />
+          <State name="grade 4" />
+        </States>
+      </Variable>
+      <Variable name="Sex" type="finiteStates" role="chance">
+        <Coordinates x="73" y="215" />
+        <States>
+          <State name="female" />
+          <State name="male" />
+        </States>
+      </Variable>
+      <Variable name="Age" timeSlice="0" type="numeric" role="chance">
+        <Coordinates x="99" y="170" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Thresholds>
+          <Threshold value="-Infinity" belongsTo="right" />
+          <Threshold value="Infinity" belongsTo="right" />
+        </Thresholds>
+      </Variable>
+      <Variable name="Dec: ETT" type="finiteStates" role="decision">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      ETT = exercise treadmill testing
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="337" y="230" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Dec: CMR" type="finiteStates" role="decision">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      CMR = cardiovascular magnetic resonance
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="520" y="231" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Dec: CA" type="finiteStates" role="decision">
+        <Coordinates x="913" y="235" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Dec: SPECT" type="finiteStates" role="decision">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      SPECT = single-photon emission computed tomography
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="692" y="232" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Therapy" type="finiteStates" role="decision">
+        <Coordinates x="729" y="434" />
+        <States>
+          <State name="other" />
+          <State name="CABG" />
+          <State name="PCI" />
+        </States>
+      </Variable>
+      <Variable name="C: ETT" type="numeric" role="utility">
+        <Coordinates x="313" y="359" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+      <Variable name="C: CMR" type="numeric" role="utility">
+        <Coordinates x="490" y="369" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+      <Variable name="C: SPECT" type="numeric" role="utility">
+        <Coordinates x="697" y="301" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+      <Variable name="C: CA" type="numeric" role="utility">
+        <Coordinates x="1034" y="254" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+      <Variable name="C: Therapy" type="numeric" role="utility">
+        <Coordinates x="857" y="454" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+      <Variable name="QALE" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="406" y="726" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Effectiveness" />
+      </Variable>
+      <Variable name="C: Follow-up" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="248" y="723" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost" />
+      </Variable>
+      <Variable name="State" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="663" y="596" />
+        <States>
+          <State name="absent" />
+          <State name="present" />
+        </States>
+      </Variable>
+      <Variable name="Age" timeSlice="1" type="numeric" role="chance">
+        <Coordinates x="228" y="170" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Thresholds>
+          <Threshold value="-Infinity" belongsTo="right" />
+          <Threshold value="Infinity" belongsTo="right" />
+        </Thresholds>
+      </Variable>
+      <Variable name="State" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="846" y="596" />
+        <States>
+          <State name="absent" />
+          <State name="present" />
+        </States>
+      </Variable>
+    </Variables>
+    <Links>
+      <Link directed="true">
+        <Variable name="Significant stenosis" />
+        <Variable name="Eligible ETT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Significant stenosis" />
+        <Variable name="Eligible PCI" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Significant stenosis" />
+        <Variable name="Result CA" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Significant stenosis" />
+        <Variable name="Result ETT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Significant stenosis" />
+        <Variable name="Result CMR" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Significant stenosis" />
+        <Variable name="Result SPECT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Eligible ETT" />
+        <Variable name="Dec: ETT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Eligible PCI" />
+        <Variable name="Therapy" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Result CA" />
+        <Variable name="Therapy" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Result ETT" />
+        <Variable name="Dec: CMR" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Result CMR" />
+        <Variable name="Dec: SPECT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Death CA" />
+        <Variable name="State" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Death CA" />
+        <Variable name="Therapy" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Result SPECT" />
+        <Variable name="Dec: CA" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Death RV" />
+        <Variable name="State" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Health condition" />
+        <Variable name="QALE" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Health condition" />
+        <Variable name="Significant stenosis" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Health condition" />
+        <Variable name="C: Follow-up" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Grade" />
+        <Variable name="QALE" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Grade" />
+        <Variable name="C: Follow-up" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Grade" />
+        <Variable name="Dec: ETT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Sex" />
+        <Variable name="QALE" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Sex" />
+        <Variable name="C: Follow-up" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Sex" />
+        <Variable name="Dec: ETT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Age" timeSlice="0" />
+        <Variable name="QALE" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Age" timeSlice="0" />
+        <Variable name="C: Follow-up" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Age" timeSlice="0" />
+        <Variable name="Dec: ETT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Age" timeSlice="0" />
+        <Variable name="Age" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: ETT" />
+        <Variable name="Result ETT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: ETT" />
+        <Variable name="Result CMR" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: ETT" />
+        <Variable name="C: ETT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: CMR" />
+        <Variable name="Result CMR" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: CMR" />
+        <Variable name="C: CMR" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: CA" />
+        <Variable name="Result CA" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: CA" />
+        <Variable name="Death CA" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: CA" />
+        <Variable name="C: CA" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: SPECT" />
+        <Variable name="Result SPECT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec: SPECT" />
+        <Variable name="C: SPECT" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="Death RV" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="C: Therapy" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="QALE" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="C: Follow-up" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Therapy" />
+        <Variable name="State" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="State" timeSlice="0" />
+        <Variable name="C: Follow-up" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="State" timeSlice="0" />
+        <Variable name="QALE" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="State" timeSlice="0" />
+        <Variable name="State" timeSlice="1" />
+      </Link>
+    </Links>
+    <Potentials>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Significant stenosis" />
+          <Variable name="Health condition" />
+        </Variables>
+        <Values>0.586046512 0.413953488 0.586046512 0.413953488 0.586046512 0.413953488 0.586046512 0.413953488</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Eligible ETT" />
+          <Variable name="Significant stenosis" />
+        </Variables>
+        <Values>0.208994709 0.791005291 0.209737828 0.790262172</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    ToDo: add a constraint.
+  </body>
+</html>]]></Comment>
+        <Variables>
+          <Variable name="Eligible PCI" />
+          <Variable name="Significant stenosis" />
+        </Variables>
+        <Values>0.5 0.5 0.37130147 0.62869853</Values>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Result CA" />
+          <Variable name="Significant stenosis" />
+          <Variable name="Dec: CA" />
+        </Variables>
+        <Values>1.0 0.0 0.0 1.0 1.0 0.0 0.0 1.0</Values>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Result ETT" />
+          <Variable name="Significant stenosis" />
+          <Variable name="Dec: ETT" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Result CMR" />
+          <Variable name="Dec: CMR" />
+          <Variable name="Significant stenosis" />
+          <Variable name="Dec: ETT" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Death CA" />
+          <Variable name="Dec: CA" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Result SPECT" />
+          <Variable name="Significant stenosis" />
+          <Variable name="Dec: SPECT" />
+        </Variables>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Death RV" />
+          <Variable name="Therapy" />
+        </Variables>
+        <Values>1.0 0.0 0.991859526 0.008140474 0.998945234 0.001054766</Values>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Health condition" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Grade" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Sex" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Age" timeSlice="0" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="utility">
+        <UtilityVariable name="C: ETT" />
+        <Variables>
+          <Variable name="Dec: ETT" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="utility">
+        <UtilityVariable name="C: CMR" />
+        <Variables>
+          <Variable name="Dec: CMR" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="utility">
+        <UtilityVariable name="C: SPECT" />
+        <Variables>
+          <Variable name="Dec: SPECT" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="utility">
+        <UtilityVariable name="C: CA" />
+        <Variables>
+          <Variable name="Dec: CA" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="utility">
+        <UtilityVariable name="C: Therapy" />
+        <Variables>
+          <Variable name="Therapy" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="utility">
+        <UtilityVariable name="QALE" timeSlice="0" />
+        <Variables>
+          <Variable name="Health condition" />
+          <Variable name="Therapy" />
+          <Variable name="Grade" />
+          <Variable name="Sex" />
+          <Variable name="Age" timeSlice="0" />
+          <Variable name="State" timeSlice="0" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="utility">
+        <UtilityVariable name="C: Follow-up" timeSlice="0" />
+        <Variables>
+          <Variable name="Health condition" />
+          <Variable name="Therapy" />
+          <Variable name="Grade" />
+          <Variable name="Sex" />
+          <Variable name="Age" timeSlice="0" />
+          <Variable name="State" timeSlice="0" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="State" timeSlice="0" />
+          <Variable name="Therapy" />
+          <Variable name="Death RV" />
+          <Variable name="Death CA" />
+        </Variables>
+      </Potential>
+      <Potential type="CycleLengthShift" role="conditionalProbability">
+        <Variables>
+          <Variable name="Age" timeSlice="1" />
+          <Variable name="Age" timeSlice="0" />
+        </Variables>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="State" timeSlice="1" />
+          <Variable name="State" timeSlice="0" />
+        </Variables>
+      </Potential>
+    </Potentials>
+  </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
+      <Unicriterion>
+        <Unit>£</Unit>
+        <Scales>
+          <Scale Criterion="Cost" Value="1.0" />
+          <Scale Criterion="Effectiveness" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="Cost" Value="1.0" />
+          <Scale Criterion="Effectiveness" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="Cost" Value="Cost" />
+          <CE_Criterion Criterion="Effectiveness" Value="Effectiveness" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+    <TemporalOptions>
+      <Slices>20</Slices>
+      <Transition>BEGINNING</Transition>
+      <DiscountRates>
+        <DiscountRate Criterion="Cost" value="0.0" unit="YEAR" />
+        <DiscountRate Criterion="Effectiveness" value="0.0" unit="YEAR" />
+      </DiscountRates>
+    </TemporalOptions>
+  </InferenceOptions>
+  <Evidence>
+    <EvidenceCase>
+      <Finding variable="Grade" state="grade 2" />
+      <Finding variable="Age [0]" numericValue="60.0" />
+      <Finding variable="Sex" state="male" />
+    </EvidenceCase>
+  </Evidence>
+</ProbModelXML>
