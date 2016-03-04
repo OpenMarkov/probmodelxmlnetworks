@@ -825,7 +825,7 @@
   </ProbNet>
   <InferenceOptions>
     <MulticriteriaOptions>
-      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
       <Unicriterion>
         <Scales>
           <Scale Criterion="cost" Value="1.0" />
@@ -844,11 +844,11 @@
       </CostEffectiveness>
     </MulticriteriaOptions>
     <TemporalOptions>
-      <Slices>20</Slices>
-      <Transition>END</Transition>
+      <Slices>60</Slices>
+      <Transition>BEGINNING</Transition>
       <DiscountRates>
-        <DiscountRate Criterion="cost" value="0.035" unit="YEAR" />
-        <DiscountRate Criterion="effectiveness" value="0.035" unit="YEAR" />
+        <DiscountRate Criterion="cost" value="0.06" unit="YEAR" />
+        <DiscountRate Criterion="effectiveness" value="0.015" unit="YEAR" />
       </DiscountRates>
     </TemporalOptions>
   </InferenceOptions>
