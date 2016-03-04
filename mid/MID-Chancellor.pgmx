@@ -167,8 +167,8 @@
           <State name="combination therapy" />
         </States>
       </Variable>
-      <Variable name="Drug cost" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="371" y="326" />
+      <Variable name="Cost lamivudine" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="417" y="333" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="cost" />
@@ -180,13 +180,19 @@
         <Criterion name="effectiveness" />
       </Variable>
       <Variable name="Direct medical cost" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="299" y="369" />
+        <Coordinates x="276" y="416" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="cost" />
       </Variable>
       <Variable name="Community care cost" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="199" y="404" />
+        <Coordinates x="118" y="470" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="cost" />
+      </Variable>
+      <Variable name="Cost AZT" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="348" y="366" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="cost" />
@@ -211,7 +217,11 @@
       </Link>
       <Link directed="true">
         <Variable name="State" timeSlice="0" />
-        <Variable name="Drug cost" timeSlice="0" />
+        <Variable name="Cost lamivudine" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="State" timeSlice="0" />
+        <Variable name="Cost AZT" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Time in treatment" timeSlice="0" />
@@ -223,7 +233,7 @@
       </Link>
       <Link directed="true">
         <Variable name="Time in treatment" timeSlice="0" />
-        <Variable name="Drug cost" timeSlice="0" />
+        <Variable name="Cost lamivudine" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Therapy type" />
@@ -231,7 +241,7 @@
       </Link>
       <Link directed="true">
         <Variable name="Therapy type" />
-        <Variable name="Drug cost" timeSlice="0" />
+        <Variable name="Cost lamivudine" timeSlice="0" />
       </Link>
     </Links>
     <Potentials>
@@ -271,25 +281,7 @@
                 <Variable name="State" timeSlice="1" />
                 <Variable name="State" timeSlice="0" />
               </Variables>
-              <Values>1.0 0.0 0.0 0.0 0.2498570611778159 0.7501429388221842 0.0 0.0 0.0119236884 0.4069952305 0.5810810811 0.0 0.0098039216 0.0668973472 0.2018454441 0.7214532872</Values>
-              <UncertainValues>
-                <Value />
-                <Value />
-                <Value />
-                <Value />
-                <Value distribution="Beta">437.0 1312.0</Value>
-                <Value distribution="Complement">1.0</Value>
-                <Value distribution="Exact">0.0</Value>
-                <Value distribution="Exact">0.0</Value>
-                <Value distribution="Dirichlet">15.0</Value>
-                <Value distribution="Dirichlet">512.0</Value>
-                <Value distribution="Dirichlet">731.0</Value>
-                <Value distribution="Exact">0.0</Value>
-                <Value distribution="Dirichlet">17.0</Value>
-                <Value distribution="Dirichlet">116.0</Value>
-                <Value distribution="Dirichlet">350.0</Value>
-                <Value distribution="Dirichlet">1251.0</Value>
-              </UncertainValues>
+              <Values>1.0 0.0 0.0 0.0 0.2498570612 0.7501429388 0.0 0.0 0.0119236884 0.4069952305 0.5810810811 0.0 0.0098039216 0.0668973472 0.2018454441 0.7214532872</Values>
             </Potential>
           </Branch>
           <Branch>
@@ -342,7 +334,7 @@
         </Variables>
       </Potential>
       <Potential type="Tree/ADD" role="utility">
-        <UtilityVariable name="Drug cost" timeSlice="0" />
+        <UtilityVariable name="Cost lamivudine" timeSlice="0" />
         <Variables>
           <Variable name="Time in treatment" timeSlice="0" />
           <Variable name="Therapy type" />
@@ -357,7 +349,7 @@
               <State name="State A" />
             </States>
             <Potential type="Tree/ADD">
-              <UtilityVariable name="Drug cost" timeSlice="0" />
+              <UtilityVariable name="Cost lamivudine" timeSlice="0" />
               <Variables>
                 <Variable name="Time in treatment" timeSlice="0" />
                 <Variable name="Therapy type" />
@@ -369,7 +361,7 @@
                     <State name="combination therapy" />
                   </States>
                   <Potential type="Tree/ADD">
-                    <UtilityVariable name="Drug cost" timeSlice="0" />
+                    <UtilityVariable name="Cost lamivudine" timeSlice="0" />
                     <Variables>
                       <Variable name="Time in treatment" timeSlice="0" />
                     </Variables>
@@ -381,8 +373,8 @@
                           <Threshold value="2.0" belongsTo="left" />
                         </Thresholds>
                         <Potential type="Table">
-                          <UtilityVariable name="Drug cost" timeSlice="0" />
-                          <Values>4364.5</Values>
+                          <UtilityVariable name="Cost lamivudine" timeSlice="0" />
+                          <Values>2085.50445</Values>
                         </Potential>
                       </Branch>
                       <Branch>
@@ -391,8 +383,8 @@
                           <Threshold value="Infinity" belongsTo="right" />
                         </Thresholds>
                         <Potential type="Table">
-                          <UtilityVariable name="Drug cost" timeSlice="0" />
-                          <Values>2278.0</Values>
+                          <UtilityVariable name="Cost lamivudine" timeSlice="0" />
+                          <Values>0.0</Values>
                         </Potential>
                       </Branch>
                     </Branches>
@@ -403,8 +395,8 @@
                     <State name="monotherapy" />
                   </States>
                   <Potential type="Table">
-                    <UtilityVariable name="Drug cost" timeSlice="0" />
-                    <Values>2278.0</Values>
+                    <UtilityVariable name="Cost lamivudine" timeSlice="0" />
+                    <Values>0.0</Values>
                   </Potential>
                 </Branch>
               </Branches>
@@ -415,7 +407,7 @@
               <State name="Dead" />
             </States>
             <Potential type="Table">
-              <UtilityVariable name="Drug cost" timeSlice="0" />
+              <UtilityVariable name="Cost lamivudine" timeSlice="0" />
               <Values>0.0</Values>
             </Potential>
           </Branch>
@@ -456,12 +448,6 @@
           <Variable name="State" timeSlice="0" />
         </Variables>
         <Values>0.0 6948.0 1774.0 1701.0</Values>
-        <UncertainValues>
-          <Value />
-          <Value distribution="Gamma-mv">6948.0 6948.0</Value>
-          <Value distribution="Gamma-mv">1774.0 1774.0</Value>
-          <Value distribution="Gamma-mv">1701.0 1701.0</Value>
-        </UncertainValues>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="Community care cost" timeSlice="0" />
@@ -469,12 +455,35 @@
           <Variable name="State" timeSlice="0" />
         </Variables>
         <Values>0.0 2059.0 1278.0 1055.0</Values>
-        <UncertainValues>
-          <Value />
-          <Value distribution="Gamma-mv">2059.0 2059.0</Value>
-          <Value distribution="Gamma-mv">1278.0 1278.0</Value>
-          <Value distribution="Gamma-mv">1055.0 1055.0</Value>
-        </UncertainValues>
+      </Potential>
+      <Potential type="Tree/ADD" role="utility">
+        <UtilityVariable name="Cost AZT" timeSlice="0" />
+        <Variables>
+          <Variable name="State" timeSlice="0" />
+        </Variables>
+        <TopVariable name="State" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="State C" />
+              <State name="State B" />
+              <State name="State A" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="Cost AZT" timeSlice="0" />
+              <Values>2278.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="Dead" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="Cost AZT" timeSlice="0" />
+              <Values>0.0</Values>
+            </Potential>
+          </Branch>
+        </Branches>
       </Potential>
     </Potentials>
   </ProbNet>
