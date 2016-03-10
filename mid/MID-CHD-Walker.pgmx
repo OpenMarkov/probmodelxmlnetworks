@@ -20,7 +20,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="586" y="58" />
+        <Coordinates x="596" y="46" />
         <States>
           <State name="absent" />
           <State name="present" />
@@ -37,7 +37,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="402" y="142" />
+        <Coordinates x="412" y="130" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -56,7 +56,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="795" y="58" />
+        <Coordinates x="805" y="46" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -73,7 +73,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="969" y="305" />
+        <Coordinates x="979" y="293" />
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -90,7 +90,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="382" y="323" />
+        <Coordinates x="392" y="311" />
         <States>
           <State name="negative" />
           <State name="inconclusive" />
@@ -98,7 +98,7 @@
         </States>
       </Variable>
       <Variable name="Result CMR" type="finiteStates" role="chance">
-        <Coordinates x="586" y="338" />
+        <Coordinates x="596" y="326" />
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -115,14 +115,14 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="1132" y="351" />
+        <Coordinates x="1142" y="339" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="Result SPECT" type="finiteStates" role="chance">
-        <Coordinates x="826" y="303" />
+        <Coordinates x="836" y="291" />
         <States>
           <State name="inconclusive" />
           <State name="negative" />
@@ -140,14 +140,14 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="776" y="493" />
+        <Coordinates x="793" y="457" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="Health condition" type="finiteStates" role="chance">
-        <Coordinates x="132" y="58" />
+        <Coordinates x="142" y="46" />
         <States>
           <State name="absent" />
           <State name="not angina" />
@@ -156,7 +156,7 @@
         </States>
       </Variable>
       <Variable name="Grade" type="finiteStates" role="chance">
-        <Coordinates x="50" y="270" />
+        <Coordinates x="60" y="258" />
         <States>
           <State name="grade 0" />
           <State name="grade 1" />
@@ -166,14 +166,14 @@
         </States>
       </Variable>
       <Variable name="Sex" type="finiteStates" role="chance">
-        <Coordinates x="73" y="215" />
+        <Coordinates x="83" y="203" />
         <States>
           <State name="female" />
           <State name="male" />
         </States>
       </Variable>
       <Variable name="Age" timeSlice="0" type="numeric" role="chance">
-        <Coordinates x="99" y="170" />
+        <Coordinates x="109" y="158" />
         <Unit />
         <Precision>0.01</Precision>
         <Thresholds>
@@ -192,7 +192,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="337" y="230" />
+        <Coordinates x="347" y="218" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -209,14 +209,14 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="520" y="231" />
+        <Coordinates x="530" y="219" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="Dec: CA" type="finiteStates" role="decision">
-        <Coordinates x="913" y="235" />
+        <Coordinates x="923" y="223" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -233,14 +233,14 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="692" y="232" />
+        <Coordinates x="702" y="220" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision">
-        <Coordinates x="729" y="434" />
+        <Coordinates x="746" y="398" />
         <States>
           <State name="other" />
           <State name="CABG" />
@@ -248,56 +248,56 @@
         </States>
       </Variable>
       <Variable name="C: ETT" type="numeric" role="utility">
-        <Coordinates x="313" y="359" />
+        <Coordinates x="323" y="347" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="C: CMR" type="numeric" role="utility">
-        <Coordinates x="490" y="369" />
+        <Coordinates x="500" y="357" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="C: SPECT" type="numeric" role="utility">
-        <Coordinates x="697" y="301" />
+        <Coordinates x="707" y="289" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="C: CA" type="numeric" role="utility">
-        <Coordinates x="1034" y="254" />
+        <Coordinates x="1044" y="242" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="C: Therapy" type="numeric" role="utility">
-        <Coordinates x="857" y="454" />
+        <Coordinates x="874" y="418" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="QALE" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="406" y="726" />
+        <Coordinates x="377" y="610" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Effectiveness" />
       </Variable>
       <Variable name="C: Follow-up" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="248" y="723" />
+        <Coordinates x="219" y="607" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="State" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="663" y="596" />
+        <Coordinates x="678" y="551" />
         <States>
           <State name="absent" />
           <State name="present" />
         </States>
       </Variable>
       <Variable name="Age" timeSlice="1" type="numeric" role="chance">
-        <Coordinates x="228" y="170" />
+        <Coordinates x="238" y="158" />
         <Unit />
         <Precision>0.01</Precision>
         <Thresholds>
@@ -306,7 +306,7 @@
         </Thresholds>
       </Variable>
       <Variable name="State" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="846" y="596" />
+        <Coordinates x="861" y="551" />
         <States>
           <State name="absent" />
           <State name="present" />
@@ -698,8 +698,8 @@
   </InferenceOptions>
   <Evidence>
     <EvidenceCase>
-      <Finding variable="Grade" state="grade 2" />
       <Finding variable="Age [0]" numericValue="60.0" />
+      <Finding variable="Grade" state="grade 2" />
       <Finding variable="Sex" state="male" />
     </EvidenceCase>
   </Evidence>

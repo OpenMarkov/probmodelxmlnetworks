@@ -11,7 +11,7 @@
     <Variables>
       <Variable name="X-ray" type="finiteStates" role="chance">
         <Comment><![CDATA[Indica si el test de rayos X ha sido positivo]]></Comment>
-        <Coordinates x="252" y="322" />
+        <Coordinates x="214" y="397" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
@@ -22,7 +22,7 @@
         </States>
       </Variable>
       <Variable name="Bronchitis" type="finiteStates" role="chance">
-        <Coordinates x="698" y="181" />
+        <Coordinates x="701" y="216" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="B" />
@@ -33,7 +33,7 @@
         </States>
       </Variable>
       <Variable name="Dyspnea" type="finiteStates" role="chance">
-        <Coordinates x="533" y="321" />
+        <Coordinates x="509" y="400" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
@@ -44,7 +44,7 @@
         </States>
       </Variable>
       <Variable name="VisitToAsia" type="finiteStates" role="chance">
-        <Coordinates x="201" y="56" />
+        <Coordinates x="204" y="55" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="A" />
@@ -55,7 +55,7 @@
         </States>
       </Variable>
       <Variable name="Smoker" type="finiteStates" role="chance">
-        <Coordinates x="568" y="52" />
+        <Coordinates x="625" y="61" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="S" />
@@ -66,7 +66,7 @@
         </States>
       </Variable>
       <Variable name="LungCancer" type="finiteStates" role="chance">
-        <Coordinates x="421" y="152" />
+        <Coordinates x="444" y="163" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="L" />
@@ -77,7 +77,7 @@
         </States>
       </Variable>
       <Variable name="Tuberculosis" type="finiteStates" role="chance">
-        <Coordinates x="201" y="150" />
+        <Coordinates x="202" y="163" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="T" />
@@ -88,7 +88,7 @@
         </States>
       </Variable>
       <Variable name="TuberculosisOrCancer" type="finiteStates" role="chance">
-        <Coordinates x="336" y="238" />
+        <Coordinates x="325" y="284" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="E" />
