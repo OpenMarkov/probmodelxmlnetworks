@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
-  <ProbNet type="MPAD">
+  <ProbNet type="MID">
     <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
   <head>
     
@@ -49,6 +49,12 @@
 <!--StartFragment-->
 <!--StartFragment-->
 <!--StartFragment-->]]></Comment>
+    <DecisionCriteria>
+      <Criterion name="cost" />
+      <Criterion name="effectiveness" />
+    </DecisionCriteria>
+    <TimeUnit unit="YEAR" Value="1.0" />
+    <AdditionalProperties />
     <Variables>
       <Variable name="Age" timeSlice="0" type="numeric" role="chance">
         <Coordinates x="156" y="215" />
@@ -1474,6 +1480,14 @@
                     <State name="no" />
                   </States>
                   <Potential type="Tree/ADD">
+                    <Variables>
+                      <Variable name="Health state" timeSlice="1" />
+                      <Variable name="Health state" timeSlice="0" />
+                      <Variable name="Death CC" timeSlice="0" />
+                      <Variable name="Infection 16-18" timeSlice="0" />
+                      <Variable name="Healing" timeSlice="0" />
+                      <Variable name="Effective vaccine" />
+                    </Variables>
                     <TopVariable name="Health state" timeSlice="0" />
                     <Branches>
                       <Branch>
@@ -2645,10 +2659,34 @@
         </UncertainValues>
       </Potential>
     </Potentials>
-    <DecisionCriteria>
-      <Criterion name="cost" />
-      <Criterion name="effectiveness" />
-    </DecisionCriteria>
-    <AdditionalProperties />
   </ProbNet>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="cost" Value="1.0" />
+          <Scale Criterion="effectiveness" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="cost" Value="Cost" />
+          <CE_Criterion Criterion="effectiveness" Value="Effectiveness" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+    <TemporalOptions>
+      <Slices>88</Slices>
+      <Transition>BEGINNING</Transition>
+      <DiscountRates>
+        <DiscountRate Criterion="cost" value="0.0" unit="YEAR" />
+        <DiscountRate Criterion="effectiveness" value="0.0" unit="YEAR" />
+      </DiscountRates>
+    </TemporalOptions>
+  </InferenceOptions>
 </ProbModelXML>

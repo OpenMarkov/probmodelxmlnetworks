@@ -467,18 +467,6 @@
                       <Branch>
                         <Thresholds>
                           <Threshold value="0.0" belongsTo="right" />
-                          <Threshold value="0.0" belongsTo="left" />
-                        </Thresholds>
-                        <Potential type="Delta">
-                          <Variables>
-                            <Variable name="Therapy applied" timeSlice="1" />
-                          </Variables>
-                          <State>combination therapy</State>
-                        </Potential>
-                      </Branch>
-                      <Branch>
-                        <Thresholds>
-                          <Threshold value="0.0" belongsTo="left" />
                           <Threshold value="2.0" belongsTo="left" />
                         </Thresholds>
                         <Potential type="Delta">
