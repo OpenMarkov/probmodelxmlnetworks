@@ -137,7 +137,7 @@
         </States>
       </Variable>
       <Variable name="Screening" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="510" y="241" />
+        <Coordinates x="489" y="241" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -247,7 +247,7 @@
         </States>
       </Variable>
       <Variable name="Ever screened" type="finiteStates" role="chance">
-        <Coordinates x="445" y="169" />
+        <Coordinates x="373" y="174" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -271,7 +271,7 @@
         </States>
       </Variable>
       <Variable name="Dec:Test type" type="finiteStates" role="decision">
-        <Coordinates x="887" y="49" />
+        <Coordinates x="897" y="65" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
@@ -282,7 +282,7 @@
         </States>
       </Variable>
       <Variable name="Cost of cytology" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="669" y="236" />
+        <Coordinates x="649" y="236" />
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
@@ -301,7 +301,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="663" y="268" />
+        <Coordinates x="641" y="272" />
         <AdditionalProperties>
           <Property name="Purpose" value="cost" />
         </AdditionalProperties>
@@ -610,6 +610,10 @@
       <Link directed="true">
         <Variable name="Dec:Vaccine" />
         <Variable name="Vaccinated" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Dec:Vaccine" />
+        <Variable name="Dec:Test type" />
       </Link>
       <Link directed="true">
         <Variable name="Dec:Test type" />
@@ -1506,6 +1510,14 @@
                           <State name="negative" />
                         </States>
                         <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="Health state" timeSlice="1" />
+                            <Variable name="Health state" timeSlice="0" />
+                            <Variable name="Death CC" timeSlice="0" />
+                            <Variable name="Infection 16-18" timeSlice="0" />
+                            <Variable name="Healing" timeSlice="0" />
+                            <Variable name="Effective vaccine" />
+                          </Variables>
                           <TopVariable name="Infection 16-18" timeSlice="0" />
                           <Branches>
                             <Branch>
@@ -1583,6 +1595,14 @@
                           <State name="CIN1" />
                         </States>
                         <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="Health state" timeSlice="1" />
+                            <Variable name="Health state" timeSlice="0" />
+                            <Variable name="Death CC" timeSlice="0" />
+                            <Variable name="Infection 16-18" timeSlice="0" />
+                            <Variable name="Healing" timeSlice="0" />
+                            <Variable name="Effective vaccine" />
+                          </Variables>
                           <TopVariable name="Infection 16-18" timeSlice="0" />
                           <Branches>
                             <Branch>
@@ -1660,6 +1680,14 @@
                           <State name="CIN2" />
                         </States>
                         <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="Health state" timeSlice="1" />
+                            <Variable name="Health state" timeSlice="0" />
+                            <Variable name="Death CC" timeSlice="0" />
+                            <Variable name="Infection 16-18" timeSlice="0" />
+                            <Variable name="Healing" timeSlice="0" />
+                            <Variable name="Effective vaccine" />
+                          </Variables>
                           <TopVariable name="Healing" timeSlice="0" />
                           <Branches>
                             <Branch>
@@ -1704,6 +1732,14 @@
                           <State name="CIN3" />
                         </States>
                         <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="Health state" timeSlice="1" />
+                            <Variable name="Health state" timeSlice="0" />
+                            <Variable name="Death CC" timeSlice="0" />
+                            <Variable name="Infection 16-18" timeSlice="0" />
+                            <Variable name="Healing" timeSlice="0" />
+                            <Variable name="Effective vaccine" />
+                          </Variables>
                           <TopVariable name="Healing" timeSlice="0" />
                           <Branches>
                             <Branch>
@@ -1796,6 +1832,14 @@
                           <State name="LCC" />
                         </States>
                         <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="Health state" timeSlice="1" />
+                            <Variable name="Health state" timeSlice="0" />
+                            <Variable name="Death CC" timeSlice="0" />
+                            <Variable name="Infection 16-18" timeSlice="0" />
+                            <Variable name="Healing" timeSlice="0" />
+                            <Variable name="Effective vaccine" />
+                          </Variables>
                           <TopVariable name="Healing" timeSlice="0" />
                           <Branches>
                             <Branch>
