@@ -30,7 +30,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="946" y="86" />
+        <Coordinates x="937" y="35" />
         <States>
           <State name="female" />
           <State name="male" />
@@ -48,7 +48,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="998" y="156" />
+        <Coordinates x="989" y="105" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -65,7 +65,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="1044" y="87" />
+        <Coordinates x="1035" y="36" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
@@ -74,7 +74,7 @@
         </Thresholds>
       </Variable>
       <Variable name="Age" timeSlice="1" type="numeric" role="chance">
-        <Coordinates x="1149" y="87" />
+        <Coordinates x="1140" y="36" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
@@ -82,7 +82,7 @@
           <Threshold value="Infinity" belongsTo="right" />
         </Thresholds>
       </Variable>
-      <Variable name="Intervention" type="finiteStates" role="decision">
+      <Variable name="Intervention decided" type="finiteStates" role="decision">
         <Comment><![CDATA[<html>
   <head>
     
@@ -108,7 +108,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="281" y="113" />
+        <Coordinates x="256" y="51" />
         <States>
           <State name="Unilateral" />
           <State name="BCI simultaneous" />
@@ -116,14 +116,14 @@
         </States>
       </Variable>
       <Variable name="Alive" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="1214" y="158" />
+        <Coordinates x="1205" y="107" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="Alive" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="1161" y="253" />
+        <Coordinates x="1152" y="202" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -141,7 +141,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="1133" y="533" />
+        <Coordinates x="1124" y="482" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -159,7 +159,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="890" y="533" />
+        <Coordinates x="881" y="482" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -176,20 +176,20 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="838" y="480" />
+        <Coordinates x="829" y="429" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="CS: Revision surgery" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="999" y="583" />
+        <Coordinates x="990" y="532" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost HCS" />
       </Variable>
       <Variable name="Implants used" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="437" y="382" />
+        <Coordinates x="428" y="331" />
         <States>
           <State name="none" />
           <State name="only second implant" />
@@ -198,7 +198,7 @@
         </States>
       </Variable>
       <Variable name="Implants used" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="1266" y="382" />
+        <Coordinates x="1257" y="331" />
         <States>
           <State name="none" />
           <State name="only second implant" />
@@ -217,7 +217,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="1039" y="483" />
+        <Coordinates x="1030" y="432" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -234,13 +234,13 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="1402" y="288" />
+        <Coordinates x="1393" y="237" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="External device failure 2" timeSlice="0" type="finiteStates" role="chance">
+      <Variable name="External device 2 failure" timeSlice="0" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -253,7 +253,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="275" y="619" />
+        <Coordinates x="266" y="568" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -270,7 +270,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="118" y="678" />
+        <Coordinates x="109" y="627" />
         <States>
           <State name="0" />
           <State name="1" />
@@ -293,7 +293,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="442" y="676" />
+        <Coordinates x="433" y="625" />
         <States>
           <State name="0" />
           <State name="1" />
@@ -317,12 +317,12 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="188" y="747" />
+        <Coordinates x="179" y="696" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost HCS" />
       </Variable>
-      <Variable name="Internal device failure 2" timeSlice="0" type="finiteStates" role="chance">
+      <Variable name="Internal device 2 failure" timeSlice="0" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -334,13 +334,13 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="890" y="698" />
+        <Coordinates x="881" y="647" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Internal device age 2" timeSlice="0" type="finiteStates" role="chance">
+      <Variable name="Internal device 2 age" timeSlice="0" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -351,7 +351,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="665" y="638" />
+        <Coordinates x="656" y="587" />
         <States>
           <State name="0" />
           <State name="1" />
@@ -366,8 +366,8 @@
           <State name="10+" />
         </States>
       </Variable>
-      <Variable name="Internal device age 2" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="1213" y="638" />
+      <Variable name="Internal device 2 age" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="1204" y="587" />
         <States>
           <State name="0" />
           <State name="1" />
@@ -395,12 +395,12 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="787" y="763" />
+        <Coordinates x="778" y="712" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost HCS" />
       </Variable>
-      <Variable name="QoL" timeSlice="0" type="numeric" role="utility">
+      <Variable name="ΔQoL 1-&gt;2" timeSlice="0" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
     
@@ -411,7 +411,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="437" y="506" />
+        <Coordinates x="464" y="452" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Effectiveness" />
@@ -429,7 +429,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="234" y="406" />
+        <Coordinates x="596" y="389" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost Family" />
@@ -445,7 +445,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="495" y="90" />
+        <Coordinates x="625" y="63" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost HCS" />
@@ -464,7 +464,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="838" y="426" />
+        <Coordinates x="829" y="375" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -482,21 +482,21 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="1041" y="428" />
+        <Coordinates x="1032" y="377" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
-      <Variable name="Internal device age 1" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="663" y="317" />
+      <Variable name="Internal device 1 age" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="654" y="266" />
         <States>
           <State name="0" />
           <State name="1+" />
         </States>
       </Variable>
-      <Variable name="Internal device age 1" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="924" y="317" />
+      <Variable name="Internal device 1 age" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="915" y="266" />
         <States>
           <State name="0" />
           <State name="1+" />
@@ -531,7 +531,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="494" y="129" />
+        <Coordinates x="624" y="102" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost HCS" />
@@ -547,7 +547,21 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="491" y="176" />
+        <Coordinates x="621" y="149" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost HCS" />
+      </Variable>
+      <Variable name="Intervention applied" type="finiteStates" role="chance">
+        <Coordinates x="444" y="109" />
+        <States>
+          <State name="Unilateral" />
+          <State name="BCI simultaneous" />
+          <State name="BCI sequential" />
+        </States>
+      </Variable>
+      <Variable name="ΔQoL 0-&gt;1" timeSlice="0" type="numeric" role="utility">
+        <Coordinates x="395" y="500" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost HCS" />
@@ -575,20 +589,16 @@
         <Variable name="Surgery death" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Intervention" />
+        <Variable name="Age" timeSlice="0" />
+        <Variable name="CF: Mainteinance" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Intervention decided" />
         <Variable name="Implants used" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Intervention" />
-        <Variable name="CS: Device" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Intervention" />
-        <Variable name="CS: Surgery" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Intervention" />
-        <Variable name="CS: Habilitation" />
+        <Variable name="Intervention decided" />
+        <Variable name="Intervention applied" />
       </Link>
       <Link directed="true">
         <Variable name="Alive" timeSlice="0" />
@@ -628,15 +638,15 @@
       </Link>
       <Link directed="true">
         <Variable name="Implants used" timeSlice="0" />
-        <Variable name="External device failure 2" timeSlice="0" />
+        <Variable name="External device 2 failure" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Implants used" timeSlice="0" />
-        <Variable name="Internal device failure 2" timeSlice="0" />
+        <Variable name="Internal device 2 failure" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Implants used" timeSlice="0" />
-        <Variable name="QoL" timeSlice="0" />
+        <Variable name="ΔQoL 1-&gt;2" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Implants used" timeSlice="0" />
@@ -647,6 +657,10 @@
         <Variable name="Major complic 1" timeSlice="0" />
       </Link>
       <Link directed="true">
+        <Variable name="Implants used" timeSlice="0" />
+        <Variable name="ΔQoL 0-&gt;1" timeSlice="0" />
+      </Link>
+      <Link directed="true">
         <Variable name="Explant 2" timeSlice="0" />
         <Variable name="Implants used" timeSlice="1" />
       </Link>
@@ -655,11 +669,11 @@
         <Variable name="Implants used" timeSlice="1" />
       </Link>
       <Link directed="true">
-        <Variable name="External device failure 2" timeSlice="0" />
+        <Variable name="External device 2 failure" timeSlice="0" />
         <Variable name="CS: Processor 2 replace" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="External device failure 2" timeSlice="0" />
+        <Variable name="External device 2 failure" timeSlice="0" />
         <Variable name="Processor 2 age" timeSlice="1" />
       </Link>
       <Link directed="true">
@@ -672,34 +686,34 @@
       </Link>
       <Link directed="true">
         <Variable name="Processor 2 age" timeSlice="0" />
-        <Variable name="External device failure 2" timeSlice="0" />
+        <Variable name="External device 2 failure" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device failure 2" timeSlice="0" />
-        <Variable name="Internal device age 2" timeSlice="1" />
+        <Variable name="Internal device 2 failure" timeSlice="0" />
+        <Variable name="Internal device 2 age" timeSlice="1" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device failure 2" timeSlice="0" />
+        <Variable name="Internal device 2 failure" timeSlice="0" />
         <Variable name="CS: Internal device 2 replace" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device failure 2" timeSlice="0" />
+        <Variable name="Internal device 2 failure" timeSlice="0" />
         <Variable name="Revision surgery" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device age 2" timeSlice="0" />
-        <Variable name="Internal device age 2" timeSlice="1" />
+        <Variable name="Internal device 2 age" timeSlice="0" />
+        <Variable name="Internal device 2 age" timeSlice="1" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device age 2" timeSlice="0" />
+        <Variable name="Internal device 2 age" timeSlice="0" />
         <Variable name="CS: Internal device 2 replace" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device age 2" timeSlice="0" />
-        <Variable name="Internal device failure 2" timeSlice="0" />
+        <Variable name="Internal device 2 age" timeSlice="0" />
+        <Variable name="Internal device 2 failure" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device age 2" timeSlice="0" />
+        <Variable name="Internal device 2 age" timeSlice="0" />
         <Variable name="Major complic 2" timeSlice="0" />
       </Link>
       <Link directed="true">
@@ -711,12 +725,24 @@
         <Variable name="Implants used" timeSlice="1" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device age 1" timeSlice="0" />
+        <Variable name="Internal device 1 age" timeSlice="0" />
         <Variable name="Major complic 1" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Internal device age 1" timeSlice="0" />
-        <Variable name="Internal device age 1" timeSlice="1" />
+        <Variable name="Internal device 1 age" timeSlice="0" />
+        <Variable name="Internal device 1 age" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Intervention applied" />
+        <Variable name="CS: Device" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Intervention applied" />
+        <Variable name="CS: Surgery" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Intervention applied" />
+        <Variable name="CS: Habilitation" />
       </Link>
     </Links>
     <Potentials>
@@ -3329,6 +3355,10 @@
                       <Variable name="Surgery death" timeSlice="0" />
                     </Variables>
                     <Values>0.9999 1.0E-4</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">0.01 99.99</Value>
+                    </UncertainValues>
                   </Potential>
                 </Branch>
                 <Branch>
@@ -3341,6 +3371,10 @@
                       <Variable name="Surgery death" timeSlice="0" />
                     </Variables>
                     <Values>0.998 0.002</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">0.2 99.8</Value>
+                    </UncertainValues>
                   </Potential>
                 </Branch>
               </Branches>
@@ -3363,7 +3397,7 @@
         <Variables>
           <Variable name="Revision surgery" timeSlice="0" />
           <Variable name="Major complic 2" timeSlice="0" />
-          <Variable name="Internal device failure 2" timeSlice="0" />
+          <Variable name="Internal device 2 failure" timeSlice="0" />
         </Variables>
         <TopVariable name="Major complic 2" timeSlice="0" />
         <Branches>
@@ -3386,9 +3420,9 @@
               <Variables>
                 <Variable name="Revision surgery" timeSlice="0" />
                 <Variable name="Major complic 2" timeSlice="0" />
-                <Variable name="Internal device failure 2" timeSlice="0" />
+                <Variable name="Internal device 2 failure" timeSlice="0" />
               </Variables>
-              <TopVariable name="Internal device failure 2" timeSlice="0" />
+              <TopVariable name="Internal device 2 failure" timeSlice="0" />
               <Branches>
                 <Branch>
                   <States>
@@ -3429,7 +3463,7 @@
         <Variables>
           <Variable name="Major complic 2" timeSlice="0" />
           <Variable name="Implants used" timeSlice="0" />
-          <Variable name="Internal device age 2" timeSlice="0" />
+          <Variable name="Internal device 2 age" timeSlice="0" />
         </Variables>
         <TopVariable name="Implants used" timeSlice="0" />
         <Branches>
@@ -3441,9 +3475,9 @@
             <Potential type="Tree/ADD">
               <Variables>
                 <Variable name="Major complic 2" timeSlice="0" />
-                <Variable name="Internal device age 2" timeSlice="0" />
+                <Variable name="Internal device 2 age" timeSlice="0" />
               </Variables>
-              <TopVariable name="Internal device age 2" timeSlice="0" />
+              <TopVariable name="Internal device 2 age" timeSlice="0" />
               <Branches>
                 <Branch>
                   <States>
@@ -3527,9 +3561,9 @@
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
           <Variable name="Implants used" timeSlice="0" />
-          <Variable name="Intervention" />
+          <Variable name="Intervention decided" />
         </Variables>
-        <TopVariable name="Intervention" />
+        <TopVariable name="Intervention decided" />
         <Branches>
           <Branch>
             <States>
@@ -3900,7 +3934,7 @@
   </body>
 </html>]]></Comment>
         <Variables>
-          <Variable name="External device failure 2" timeSlice="0" />
+          <Variable name="External device 2 failure" timeSlice="0" />
           <Variable name="Implants used" timeSlice="0" />
           <Variable name="Processor 2 age" timeSlice="0" />
         </Variables>
@@ -3913,7 +3947,7 @@
             </States>
             <Potential type="Tree/ADD">
               <Variables>
-                <Variable name="External device failure 2" timeSlice="0" />
+                <Variable name="External device 2 failure" timeSlice="0" />
                 <Variable name="Processor 2 age" timeSlice="0" />
               </Variables>
               <TopVariable name="Processor 2 age" timeSlice="0" />
@@ -3925,7 +3959,7 @@
                   </States>
                   <Potential type="Table">
                     <Variables>
-                      <Variable name="External device failure 2" timeSlice="0" />
+                      <Variable name="External device 2 failure" timeSlice="0" />
                     </Variables>
                     <Values>0.89604 0.10396</Values>
                     <UncertainValues>
@@ -3940,7 +3974,7 @@
                   </States>
                   <Potential type="Table">
                     <Variables>
-                      <Variable name="External device failure 2" timeSlice="0" />
+                      <Variable name="External device 2 failure" timeSlice="0" />
                     </Variables>
                     <Values>0.84 0.16</Values>
                     <UncertainValues>
@@ -3955,7 +3989,7 @@
                   </States>
                   <Potential type="Table">
                     <Variables>
-                      <Variable name="External device failure 2" timeSlice="0" />
+                      <Variable name="External device 2 failure" timeSlice="0" />
                     </Variables>
                     <Values>0.885 0.115</Values>
                     <UncertainValues>
@@ -3970,7 +4004,7 @@
                   </States>
                   <Potential type="Table">
                     <Variables>
-                      <Variable name="External device failure 2" timeSlice="0" />
+                      <Variable name="External device 2 failure" timeSlice="0" />
                     </Variables>
                     <Values>0.84 0.16</Values>
                     <UncertainValues>
@@ -3987,7 +4021,7 @@
                   </States>
                   <Potential type="Table">
                     <Variables>
-                      <Variable name="External device failure 2" timeSlice="0" />
+                      <Variable name="External device 2 failure" timeSlice="0" />
                     </Variables>
                     <Values>0.905 0.095</Values>
                     <UncertainValues>
@@ -4006,7 +4040,7 @@
             </States>
             <Potential type="Delta">
               <Variables>
-                <Variable name="External device failure 2" timeSlice="0" />
+                <Variable name="External device 2 failure" timeSlice="0" />
               </Variables>
               <State>no</State>
             </Potential>
@@ -4022,10 +4056,10 @@
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
           <Variable name="Processor 2 age" timeSlice="1" />
-          <Variable name="External device failure 2" timeSlice="0" />
+          <Variable name="External device 2 failure" timeSlice="0" />
           <Variable name="Processor 2 age" timeSlice="0" />
         </Variables>
-        <TopVariable name="External device failure 2" timeSlice="0" />
+        <TopVariable name="External device 2 failure" timeSlice="0" />
         <Branches>
           <Branch>
             <States>
@@ -4055,10 +4089,10 @@
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
           <Variable name="Processor 2 age" timeSlice="1" />
-          <Variable name="External device failure 2" timeSlice="0" />
+          <Variable name="External device 2 failure" timeSlice="0" />
           <Variable name="Processor 2 age" timeSlice="0" />
         </Variables>
-        <TopVariable name="External device failure 2" timeSlice="0" />
+        <TopVariable name="External device 2 failure" timeSlice="0" />
         <Branches>
           <Branch>
             <States>
@@ -4096,10 +4130,10 @@
 </html>]]></Comment>
         <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
         <Variables>
-          <Variable name="External device failure 2" timeSlice="0" />
+          <Variable name="External device 2 failure" timeSlice="0" />
           <Variable name="Processor 2 age" timeSlice="0" />
         </Variables>
-        <TopVariable name="External device failure 2" timeSlice="0" />
+        <TopVariable name="External device 2 failure" timeSlice="0" />
         <Branches>
           <Branch>
             <States>
@@ -4164,9 +4198,9 @@
   </body>
 </html>]]></Comment>
         <Variables>
-          <Variable name="Internal device failure 2" timeSlice="0" />
+          <Variable name="Internal device 2 failure" timeSlice="0" />
           <Variable name="Implants used" timeSlice="0" />
-          <Variable name="Internal device age 2" timeSlice="0" />
+          <Variable name="Internal device 2 age" timeSlice="0" />
         </Variables>
         <TopVariable name="Implants used" timeSlice="0" />
         <Branches>
@@ -4177,10 +4211,10 @@
             </States>
             <Potential type="Tree/ADD">
               <Variables>
-                <Variable name="Internal device failure 2" timeSlice="0" />
-                <Variable name="Internal device age 2" timeSlice="0" />
+                <Variable name="Internal device 2 failure" timeSlice="0" />
+                <Variable name="Internal device 2 age" timeSlice="0" />
               </Variables>
-              <TopVariable name="Internal device age 2" timeSlice="0" />
+              <TopVariable name="Internal device 2 age" timeSlice="0" />
               <Branches>
                 <Branch>
                   <States>
@@ -4189,7 +4223,7 @@
                   </States>
                   <Potential type="Table">
                     <Variables>
-                      <Variable name="Internal device failure 2" timeSlice="0" />
+                      <Variable name="Internal device 2 failure" timeSlice="0" />
                     </Variables>
                     <Values>0.9965 0.0034999999999999996</Values>
                     <UncertainValues>
@@ -4212,7 +4246,7 @@
                   </States>
                   <Potential type="Table">
                     <Variables>
-                      <Variable name="Internal device failure 2" timeSlice="0" />
+                      <Variable name="Internal device 2 failure" timeSlice="0" />
                     </Variables>
                     <Values>0.9989999999999999 0.001</Values>
                     <UncertainValues>
@@ -4231,7 +4265,7 @@
             </States>
             <Potential type="Delta">
               <Variables>
-                <Variable name="Internal device failure 2" timeSlice="0" />
+                <Variable name="Internal device 2 failure" timeSlice="0" />
               </Variables>
               <State>no</State>
             </Potential>
@@ -4240,17 +4274,17 @@
       </Potential>
       <Potential type="Delta" role="conditionalProbability">
         <Variables>
-          <Variable name="Internal device age 2" timeSlice="0" />
+          <Variable name="Internal device 2 age" timeSlice="0" />
         </Variables>
         <State>0</State>
       </Potential>
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
-          <Variable name="Internal device age 2" timeSlice="1" />
-          <Variable name="Internal device failure 2" timeSlice="0" />
-          <Variable name="Internal device age 2" timeSlice="0" />
+          <Variable name="Internal device 2 age" timeSlice="1" />
+          <Variable name="Internal device 2 failure" timeSlice="0" />
+          <Variable name="Internal device 2 age" timeSlice="0" />
         </Variables>
-        <TopVariable name="Internal device failure 2" timeSlice="0" />
+        <TopVariable name="Internal device 2 failure" timeSlice="0" />
         <Branches>
           <Branch>
             <States>
@@ -4258,7 +4292,7 @@
             </States>
             <Potential type="Delta">
               <Variables>
-                <Variable name="Internal device age 2" timeSlice="1" />
+                <Variable name="Internal device 2 age" timeSlice="1" />
               </Variables>
               <State>0</State>
             </Potential>
@@ -4269,8 +4303,8 @@
             </States>
             <Potential type="Table">
               <Variables>
-                <Variable name="Internal device age 2" timeSlice="1" />
-                <Variable name="Internal device age 2" timeSlice="0" />
+                <Variable name="Internal device 2 age" timeSlice="1" />
+                <Variable name="Internal device 2 age" timeSlice="0" />
               </Variables>
               <Values>0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
             </Potential>
@@ -4279,11 +4313,11 @@
       </Potential>
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
-          <Variable name="Internal device age 2" timeSlice="1" />
-          <Variable name="Internal device failure 2" timeSlice="0" />
-          <Variable name="Internal device age 2" timeSlice="0" />
+          <Variable name="Internal device 2 age" timeSlice="1" />
+          <Variable name="Internal device 2 failure" timeSlice="0" />
+          <Variable name="Internal device 2 age" timeSlice="0" />
         </Variables>
-        <TopVariable name="Internal device failure 2" timeSlice="0" />
+        <TopVariable name="Internal device 2 failure" timeSlice="0" />
         <Branches>
           <Branch>
             <States>
@@ -4291,7 +4325,7 @@
             </States>
             <Potential type="Delta">
               <Variables>
-                <Variable name="Internal device age 2" timeSlice="1" />
+                <Variable name="Internal device 2 age" timeSlice="1" />
               </Variables>
               <State>0</State>
             </Potential>
@@ -4302,8 +4336,8 @@
             </States>
             <Potential type="Table">
               <Variables>
-                <Variable name="Internal device age 2" timeSlice="1" />
-                <Variable name="Internal device age 2" timeSlice="0" />
+                <Variable name="Internal device 2 age" timeSlice="1" />
+                <Variable name="Internal device 2 age" timeSlice="0" />
               </Variables>
               <Values>0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
             </Potential>
@@ -4321,10 +4355,10 @@
 </html>]]></Comment>
         <UtilityVariable name="CS: Internal device 2 replace" timeSlice="0" />
         <Variables>
-          <Variable name="Internal device failure 2" timeSlice="0" />
-          <Variable name="Internal device age 2" timeSlice="0" />
+          <Variable name="Internal device 2 failure" timeSlice="0" />
+          <Variable name="Internal device 2 age" timeSlice="0" />
         </Variables>
-        <TopVariable name="Internal device failure 2" timeSlice="0" />
+        <TopVariable name="Internal device 2 failure" timeSlice="0" />
         <Branches>
           <Branch>
             <States>
@@ -4342,10 +4376,10 @@
             <Potential type="Tree/ADD">
               <UtilityVariable name="CS: Internal device 2 replace" timeSlice="0" />
               <Variables>
-                <Variable name="Internal device age 2" timeSlice="0" />
+                <Variable name="Internal device 2 age" timeSlice="0" />
                 <Variable name="CS: Internal device 2 replace" timeSlice="0" />
               </Variables>
-              <TopVariable name="Internal device age 2" timeSlice="0" />
+              <TopVariable name="Internal device 2 age" timeSlice="0" />
               <Branches>
                 <Branch>
                   <States>
@@ -4373,7 +4407,7 @@
                     <UtilityVariable name="CS: Internal device 2 replace" timeSlice="0" />
                     <Values>13000.0</Values>
                     <UncertainValues>
-                      <Value />
+                      <Value distribution="Gamma-mv">13000.0 2600.0</Value>
                     </UncertainValues>
                   </Potential>
                 </Branch>
@@ -4391,7 +4425,7 @@
     Source: Artaso &amp; D&#237;ez (2015)
   </body>
 </html>]]></Comment>
-        <UtilityVariable name="QoL" timeSlice="0" />
+        <UtilityVariable name="ΔQoL 1-&gt;2" timeSlice="0" />
         <Variables>
           <Variable name="Implants used" timeSlice="0" />
         </Variables>
@@ -4400,20 +4434,12 @@
           <Branch>
             <States>
               <State name="none" />
-            </States>
-            <Potential type="Table">
-              <UtilityVariable name="QoL" timeSlice="0" />
-              <Values>0.6</Values>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
               <State name="only second implant" />
               <State name="only first implant" />
             </States>
             <Potential type="Table">
-              <UtilityVariable name="QoL" timeSlice="0" />
-              <Values>0.75</Values>
+              <UtilityVariable name="ΔQoL 1-&gt;2" timeSlice="0" />
+              <Values>0.0</Values>
             </Potential>
           </Branch>
           <Branch>
@@ -4421,8 +4447,8 @@
               <State name="both implants" />
             </States>
             <Potential type="Table">
-              <UtilityVariable name="QoL" timeSlice="0" />
-              <Values>0.85</Values>
+              <UtilityVariable name="ΔQoL 1-&gt;2" timeSlice="0" />
+              <Values>0.106</Values>
             </Potential>
           </Branch>
         </Branches>
@@ -4433,56 +4459,134 @@
     
   </head>
   <body>
-    Sources: CIU survey conducted by CISIAD 845&#8364;/year; De la Torre et al. 
-    (2005) 899.6 &#8364;/year
+    Source: CIU survey conducted by CISIAD
   </body>
 </html>]]></Comment>
         <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
         <Variables>
           <Variable name="Implants used" timeSlice="0" />
+          <Variable name="Age" timeSlice="0" />
         </Variables>
-        <TopVariable name="Implants used" timeSlice="0" />
+        <TopVariable name="Age" timeSlice="0" />
         <Branches>
           <Branch>
-            <States>
-              <State name="none" />
-            </States>
-            <Potential type="Table">
+            <Thresholds>
+              <Threshold value="0.0" belongsTo="right" />
+              <Threshold value="18.0" belongsTo="right" />
+            </Thresholds>
+            <Potential type="Tree/ADD">
               <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
-              <Values>0.0</Values>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
-              <State name="only second implant" />
-              <State name="only first implant" />
-            </States>
-            <Potential type="Table">
-              <Comment><![CDATA[<html>
+              <Variables>
+                <Variable name="Implants used" timeSlice="0" />
+                <Variable name="Age" timeSlice="0" />
+              </Variables>
+              <TopVariable name="Implants used" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="none" />
+                  </States>
+                  <Potential type="Table">
+                    <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
+                    <Values>0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="only second implant" />
+                    <State name="only first implant" />
+                  </States>
+                  <Potential type="Table">
+                    <Comment><![CDATA[<html>
   <head>
     
   </head>
   <body>
-    It was 845 in our survey and 899.60 in (de la Torre et al., 2005).
+    Source: CIU survey conducted by CISIAD
   </body>
 </html>]]></Comment>
-              <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
-              <Values>850.0</Values>
-              <UncertainValues>
-                <Value distribution="Gamma-mv" name="mainteinance-one-implant">850.0 170.0</Value>
-              </UncertainValues>
+                    <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
+                    <Values>674.9</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="both implants" />
+                  </States>
+                  <Potential type="Table">
+                    <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Source: CIU survey conducted by CISIAD
+  </body>
+</html>]]></Comment>
+                    <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
+                    <Values>1349.8</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
             </Potential>
           </Branch>
           <Branch>
-            <States>
-              <State name="both implants" />
-            </States>
-            <Potential type="Table">
+            <Thresholds>
+              <Threshold value="18.0" belongsTo="right" />
+              <Threshold value="Infinity" belongsTo="right" />
+            </Thresholds>
+            <Potential type="Tree/ADD">
               <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
-              <Values>1700.0</Values>
-              <UncertainValues>
-                <Value distribution="Gamma-mv" name="mainteinance-two-implants">1700.0 340.0</Value>
-              </UncertainValues>
+              <Variables>
+                <Variable name="Implants used" timeSlice="0" />
+                <Variable name="Age" timeSlice="0" />
+              </Variables>
+              <TopVariable name="Implants used" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="none" />
+                  </States>
+                  <Potential type="Table">
+                    <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
+                    <Values>0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="only second implant" />
+                    <State name="only first implant" />
+                  </States>
+                  <Potential type="Table">
+                    <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Source: CIU survey conducted by CISIAD
+  </body>
+</html>]]></Comment>
+                    <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
+                    <Values>372.9</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="both implants" />
+                  </States>
+                  <Potential type="Table">
+                    <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Source: CIU survey conducted by CISIAD
+  </body>
+</html>]]></Comment>
+                    <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
+                    <Values>745.8</Values>
+                  </Potential>
+                </Branch>
+              </Branches>
             </Potential>
           </Branch>
         </Branches>
@@ -4500,9 +4604,9 @@
 </html>]]></Comment>
         <UtilityVariable name="CS: Device" />
         <Variables>
-          <Variable name="Intervention" />
+          <Variable name="Intervention applied" />
         </Variables>
-        <TopVariable name="Intervention" />
+        <TopVariable name="Intervention applied" />
         <Branches>
           <Branch>
             <States>
@@ -4548,7 +4652,7 @@
         <Variables>
           <Variable name="Major complic 1" timeSlice="0" />
           <Variable name="Implants used" timeSlice="0" />
-          <Variable name="Internal device age 1" timeSlice="0" />
+          <Variable name="Internal device 1 age" timeSlice="0" />
         </Variables>
         <TopVariable name="Implants used" timeSlice="0" />
         <Branches>
@@ -4561,9 +4665,9 @@
               <Variables>
                 <Variable name="Major complic 1" timeSlice="0" />
                 <Variable name="Implants used" timeSlice="0" />
-                <Variable name="Internal device age 1" timeSlice="0" />
+                <Variable name="Internal device 1 age" timeSlice="0" />
               </Variables>
-              <TopVariable name="Internal device age 1" timeSlice="0" />
+              <TopVariable name="Internal device 1 age" timeSlice="0" />
               <Branches>
                 <Branch>
                   <States>
@@ -4574,6 +4678,10 @@
                       <Variable name="Major complic 1" timeSlice="0" />
                     </Variables>
                     <Values>0.959 0.041</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">4.1 95.9</Value>
+                    </UncertainValues>
                   </Potential>
                 </Branch>
                 <Branch>
@@ -4585,6 +4693,10 @@
                       <Variable name="Major complic 1" timeSlice="0" />
                     </Variables>
                     <Values>0.996 0.004</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">0.4 99.6</Value>
+                    </UncertainValues>
                   </Potential>
                 </Branch>
               </Branches>
@@ -4659,13 +4771,13 @@
       </Potential>
       <Potential type="Uniform" role="conditionalProbability">
         <Variables>
-          <Variable name="Internal device age 1" timeSlice="0" />
+          <Variable name="Internal device 1 age" timeSlice="0" />
         </Variables>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="Internal device age 1" timeSlice="1" />
-          <Variable name="Internal device age 1" timeSlice="0" />
+          <Variable name="Internal device 1 age" timeSlice="1" />
+          <Variable name="Internal device 1 age" timeSlice="0" />
         </Variables>
         <Values>0.0 1.0 0.0 1.0</Values>
       </Potential>
@@ -4686,7 +4798,7 @@
 </html>]]></Comment>
         <UtilityVariable name="CS: Surgery" />
         <Variables>
-          <Variable name="Intervention" />
+          <Variable name="Intervention applied" />
         </Variables>
         <Values>0.0 382.0 4500.0</Values>
         <UncertainValues>
@@ -4707,9 +4819,83 @@
 </html>]]></Comment>
         <UtilityVariable name="CS: Habilitation" />
         <Variables>
-          <Variable name="Intervention" />
+          <Variable name="Intervention applied" />
         </Variables>
         <Values>0.0 0.0 600.0</Values>
+        <UncertainValues>
+          <Value />
+          <Value />
+          <Value distribution="Gamma-mv" name="habilitation-sequential">600.0 120.0</Value>
+        </UncertainValues>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    We assigned these probabilities because in the 50 cases reported by 
+    Ramsden et al. (2009) it was always possible to put both implants in one 
+    surgery, as planned, but out of the 50 cases reported by Holland et al. 
+    (2012) it was possible only in 39 patients; in 10 cases the second ear has 
+    to be implanted later, usually because of otitis media in that ear at the 
+    moment of the first surgery, and one patient received only one implant for 
+    unknown reasons.
+  </body>
+</html>]]></Comment>
+        <Variables>
+          <Variable name="Intervention applied" />
+          <Variable name="Intervention decided" />
+        </Variables>
+        <Values>1.0 0.0 0.0 0.01 0.89 0.1 0.0 0.0 1.0</Values>
+      </Potential>
+      <Potential type="Tree/ADD" role="utility">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    From (Summerfield et al., 2010)
+  </body>
+</html>]]></Comment>
+        <UtilityVariable name="ΔQoL 0-&gt;1" timeSlice="0" />
+        <Variables>
+          <Variable name="Implants used" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Implants used" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="none" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="ΔQoL 0-&gt;1" timeSlice="0" />
+              <Values>0.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="only second implant" />
+              <State name="only first implant" />
+              <State name="both implants" />
+            </States>
+            <Potential type="Table">
+              <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    From (Summerfield et al., 2010)
+  </body>
+</html>]]></Comment>
+              <UtilityVariable name="ΔQoL 0-&gt;1" timeSlice="0" />
+              <Values>0.1056</Values>
+              <UncertainValues>
+                <Value distribution="Normal">0.1056 0.1217</Value>
+              </UncertainValues>
+            </Potential>
+          </Branch>
+        </Branches>
       </Potential>
     </Potentials>
   </ProbNet>
@@ -4749,11 +4935,11 @@
   </InferenceOptions>
   <Evidence>
     <EvidenceCase>
-      <Finding variable="Alive [0]" state="yes" />
       <Finding variable="Processor 2 age [0]" state="0" />
+      <Finding variable="Internal device 1 age [0]" state="0" />
+      <Finding variable="Internal device 2 age [0]" state="0" />
       <Finding variable="Age [0]" numericValue="1.0" />
-      <Finding variable="Internal device age 1 [0]" state="0" />
-      <Finding variable="Internal device age 2 [0]" state="0" />
+      <Finding variable="Alive [0]" state="yes" />
     </EvidenceCase>
   </Evidence>
 </ProbModelXML>
