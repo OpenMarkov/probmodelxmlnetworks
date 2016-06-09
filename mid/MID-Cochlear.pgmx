@@ -4456,7 +4456,7 @@
   </body>
 </html>]]></Comment>
               <UtilityVariable name="ΔQoL 1-&gt;2" timeSlice="0" />
-              <Values>0.1048722353197</Values>
+              <Values>0.106</Values>
               <UncertainValues>
                 <Value distribution="Gamma">22.83271 0.00459307</Value>
               </UncertainValues>
