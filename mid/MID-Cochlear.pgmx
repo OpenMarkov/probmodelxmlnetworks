@@ -317,7 +317,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="179" y="696" />
+        <Coordinates x="180" y="696" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost HCS" />
@@ -564,7 +564,7 @@
         <Coordinates x="395" y="500" />
         <Unit />
         <Precision>0.01</Precision>
-        <Criterion name="Cost HCS" />
+        <Criterion name="Effectiveness" />
       </Variable>
     </Variables>
     <Links>
@@ -4958,11 +4958,11 @@
   </InferenceOptions>
   <Evidence>
     <EvidenceCase>
-      <Finding variable="Internal device 1 age [0]" state="0" />
+      <Finding variable="Internal device 2 age [0]" state="0" />
       <Finding variable="Alive [0]" state="yes" />
+      <Finding variable="Internal device 1 age [0]" state="0" />
       <Finding variable="Processor 2 age [0]" state="0" />
       <Finding variable="Age [0]" numericValue="1.0" />
-      <Finding variable="Internal device 2 age [0]" state="0" />
     </EvidenceCase>
   </Evidence>
 </ProbModelXML>
