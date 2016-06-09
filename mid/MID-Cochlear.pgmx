@@ -4422,8 +4422,7 @@
     
   </head>
   <body>
-    Source: 0.106 QALYs (Artaso &amp; D&#237;ez, 2015). With the uncertainty the mean 
-    value is set to aproximately 0.1.
+    Source: 0.106 QALYs (Artaso &amp; D&#237;ez, 2015).
   </body>
 </html>]]></Comment>
         <UtilityVariable name="ΔQoL 1-&gt;2" timeSlice="0" />
@@ -4457,9 +4456,9 @@
   </body>
 </html>]]></Comment>
               <UtilityVariable name="ΔQoL 1-&gt;2" timeSlice="0" />
-              <Values>0.106</Values>
+              <Values>0.1048722353197</Values>
               <UncertainValues>
-                <Value distribution="Beta">0.3480063 3.1328828</Value>
+                <Value distribution="Gamma">22.83271 0.00459307</Value>
               </UncertainValues>
             </Potential>
           </Branch>
@@ -4520,7 +4519,7 @@
                     <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
                     <Values>674.9</Values>
                     <UncertainValues>
-                      <Value distribution="Gamma">1.634027472 397.0496</Value>
+                      <Value distribution="Gamma">155.9608 4.314402</Value>
                     </UncertainValues>
                   </Potential>
                 </Branch>
@@ -4538,7 +4537,7 @@
   </body>
 </html>]]></Comment>
                     <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
-                    <Values>1349.8</Values>
+                    <Values>1349.7999999999997</Values>
                     <UncertainValues>
                       <Value distribution="Gamma-mv">1349.8 269.96</Value>
                     </UncertainValues>
@@ -4586,7 +4585,7 @@
                     <UtilityVariable name="CF: Mainteinance" timeSlice="0" />
                     <Values>372.9</Values>
                     <UncertainValues>
-                      <Value distribution="Gamma">0.8497223 326.6455</Value>
+                      <Value distribution="Gamma">37.49123 9.865894</Value>
                     </UncertainValues>
                   </Potential>
                 </Branch>
@@ -4852,7 +4851,7 @@
           <Value distribution="Gamma-mv" name="habilitation-sequential">600.0 120.0</Value>
         </UncertainValues>
       </Potential>
-      <Potential type="Table" role="conditionalProbability">
+      <Potential type="Table" role="joinProbability">
         <Comment><![CDATA[<html>
   <head>
     
@@ -4960,8 +4959,8 @@
   <Evidence>
     <EvidenceCase>
       <Finding variable="Internal device 1 age [0]" state="0" />
-      <Finding variable="Processor 2 age [0]" state="0" />
       <Finding variable="Alive [0]" state="yes" />
+      <Finding variable="Processor 2 age [0]" state="0" />
       <Finding variable="Age [0]" numericValue="1.0" />
       <Finding variable="Internal device 2 age [0]" state="0" />
     </EvidenceCase>
