@@ -44,8 +44,8 @@
 </html>
 <!--StartFragment-->]]></Comment>
     <DecisionCriteria>
-      <Criterion name="cost" />
-      <Criterion name="effectiveness" />
+      <Criterion name="cost" unit="£" />
+      <Criterion name="effectiveness" unit="QALY" />
     </DecisionCriteria>
     <TimeUnit unit="YEAR" Value="1.0" />
     <AdditionalProperties />
@@ -231,12 +231,6 @@
         <Precision>0.01</Precision>
         <Criterion name="cost" />
       </Variable>
-      <Variable name="Total cost" timeSlice="0" type="numeric" role="utility">
-        <Coordinates x="217" y="500" />
-        <Unit>pound</Unit>
-        <Precision>0.01</Precision>
-        <Criterion name="cost" />
-      </Variable>
     </Variables>
     <Links>
       <Link directed="true">
@@ -370,18 +364,6 @@
       <Link directed="true">
         <Variable name="Therapy" />
         <Variable name="Outpatient costs" timeSlice="0" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Inpatient costs" timeSlice="0" />
-        <Variable name="Total cost" timeSlice="0" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Outpatient costs" timeSlice="0" />
-        <Variable name="Total cost" timeSlice="0" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Drug costs" timeSlice="0" />
-        <Variable name="Total cost" timeSlice="0" />
       </Link>
     </Links>
     <Potentials>
@@ -823,7 +805,7 @@
           </Branch>
         </Branches>
       </Potential>
-      <Potential type="Table" role="conditionalProbability">
+      <Potential type="Table" role="joinProbability">
         <Variables>
           <Variable name="AIDS" timeSlice="0" />
           <Variable name="State" timeSlice="0" />
@@ -1025,20 +1007,13 @@
         <UtilityVariable name="HIV test cost" />
         <Values>15.4</Values>
       </Potential>
-      <Potential type="Sum" role="utility">
-        <UtilityVariable name="Total cost" timeSlice="0" />
-        <Variables>
-          <Variable name="Inpatient costs" timeSlice="0" />
-          <Variable name="Outpatient costs" timeSlice="0" />
-          <Variable name="Drug costs" timeSlice="0" />
-        </Variables>
-      </Potential>
     </Potentials>
   </ProbNet>
   <InferenceOptions>
     <MulticriteriaOptions>
-      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
       <Unicriterion>
+        <Unit>£</Unit>
         <Scales>
           <Scale Criterion="cost" Value="1.0" />
           <Scale Criterion="effectiveness" Value="1.0" />
