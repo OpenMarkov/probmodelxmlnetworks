@@ -68,8 +68,8 @@
   </body>
 </html>]]></Comment>
     <DecisionCriteria>
-      <Criterion name="cost" />
-      <Criterion name="effectiveness" />
+      <Criterion name="cost" unit="£" />
+      <Criterion name="effectiveness" unit="QALY" />
     </DecisionCriteria>
     <TimeUnit unit="YEAR" Value="1.0" />
     <AdditionalProperties />

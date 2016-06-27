@@ -90,7 +90,7 @@
 <!--StartFragment-->
 <!--StartFragment-->]]></Comment>
     <DecisionCriteria>
-      <Criterion name="cost" />
+      <Criterion name="cost" unit="£" />
       <Criterion name="effectiveness" />
     </DecisionCriteria>
     <TimeUnit unit="YEAR" Value="1.0" />
