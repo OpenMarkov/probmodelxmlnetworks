@@ -107,12 +107,13 @@
         </States>
       </Variable>
       <Variable name="State" timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="222" y="131" />
+        <Coordinates x="227" y="131" />
         <States>
           <State name="normal epithelium" />
           <State name="small adenoma" />
           <State name="large adenoma" />
           <State name="pre-clinical CRC" />
+          <State name="f-up normal epithelium" />
           <State name="f-up after low-risk adenoma" />
           <State name="f-up after high-risk adenoma" />
           <State name="f-up CRC" />
@@ -126,6 +127,7 @@
           <State name="small adenoma" />
           <State name="large adenoma" />
           <State name="pre-clinical CRC" />
+          <State name="f-up normal epithelium" />
           <State name="f-up after low-risk adenoma" />
           <State name="f-up after high-risk adenoma" />
           <State name="f-up CRC" />
@@ -140,18 +142,28 @@
           <State name="2 yr" />
           <State name="3 yr" />
           <State name="4 yr" />
-          <State name="5+ yr" />
+          <State name="5 yr" />
+          <State name="6 yr" />
+          <State name="7 yr" />
+          <State name="8 yr" />
+          <State name="9 yr" />
+          <State name="10+ yr" />
         </States>
       </Variable>
       <Variable name="Time since colonoscopy" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="142" y="626" />
+        <Coordinates x="173" y="638" />
         <States>
           <State name="never done" />
           <State name="1 yr" />
           <State name="2 yr" />
           <State name="3 yr" />
           <State name="4 yr" />
-          <State name="5+ yr" />
+          <State name="5 yr" />
+          <State name="6 yr" />
+          <State name="7 yr" />
+          <State name="8 yr" />
+          <State name="9 yr" />
+          <State name="10+ yr" />
         </States>
       </Variable>
       <Variable name="CRC stage" timeSlice="1" type="finiteStates" role="chance">
@@ -242,44 +254,12 @@
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="Time since neg. colonosc." timeSlice="0" type="finiteStates" role="chance">
-        <Coordinates x="468" y="660" />
-        <States>
-          <State name="0 yr" />
-          <State name="1 yr" />
-          <State name="2 yr" />
-          <State name="3 yr" />
-          <State name="4 yr" />
-          <State name="5 yr" />
-          <State name="6 yr" />
-          <State name="7 yr" />
-          <State name="8 yr" />
-          <State name="9 yr" />
-          <State name="10+ yr" />
-        </States>
-      </Variable>
       <Variable name="Screening policy" type="finiteStates" role="decision">
         <Coordinates x="95" y="276" />
         <States>
           <State name="ImChem - start at 60" />
           <State name="ImChem - start at 50" />
           <State name="No screening" />
-        </States>
-      </Variable>
-      <Variable name="Time since neg. colonosc." timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="728" y="662" />
-        <States>
-          <State name="0 yr" />
-          <State name="1 yr" />
-          <State name="2 yr" />
-          <State name="3 yr" />
-          <State name="4 yr" />
-          <State name="5 yr" />
-          <State name="6 yr" />
-          <State name="7 yr" />
-          <State name="8 yr" />
-          <State name="9 yr" />
-          <State name="10+ yr" />
         </States>
       </Variable>
       <Variable name="Time since last FOB test" timeSlice="1" type="finiteStates" role="chance">
@@ -341,10 +321,6 @@
       <Link directed="true">
         <Variable name="Colonoscopy result" timeSlice="0" />
         <Variable name="State" timeSlice="1" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Colonoscopy result" timeSlice="0" />
-        <Variable name="Time since neg. colonosc." timeSlice="1" />
       </Link>
       <Link directed="true">
         <Variable name="Colonoscopy result" timeSlice="0" />
@@ -439,24 +415,12 @@
         <Variable name="Do FOBT" timeSlice="0" />
       </Link>
       <Link directed="true">
-        <Variable name="Time since neg. colonosc." timeSlice="0" />
-        <Variable name="Do FOBT" timeSlice="0" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Time since neg. colonosc." timeSlice="0" />
-        <Variable name="Time since neg. colonosc." timeSlice="1" />
-      </Link>
-      <Link directed="true">
         <Variable name="Screening policy" />
         <Variable name="Do FOBT" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Screening policy" />
         <Variable name="C: Invitation" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Screening policy" />
-        <Variable name="FOB test result" timeSlice="0" />
       </Link>
     </Links>
     <Potentials>
@@ -467,7 +431,6 @@
           <Variable name="Age" timeSlice="0" />
           <Variable name="State" timeSlice="0" />
           <Variable name="Participation" timeSlice="0" />
-          <Variable name="Time since neg. colonosc." timeSlice="0" />
           <Variable name="Screening policy" />
         </Variables>
         <TopVariable name="Screening policy" />
@@ -494,7 +457,6 @@
                 <Variable name="Age" timeSlice="0" />
                 <Variable name="State" timeSlice="0" />
                 <Variable name="Participation" timeSlice="0" />
-                <Variable name="Time since neg. colonosc." timeSlice="0" />
                 <Variable name="Screening policy" />
               </Variables>
               <TopVariable name="Age" timeSlice="0" />
@@ -523,13 +485,13 @@
                       <Variable name="Age" timeSlice="0" />
                       <Variable name="State" timeSlice="0" />
                       <Variable name="Participation" timeSlice="0" />
-                      <Variable name="Time since neg. colonosc." timeSlice="0" />
                       <Variable name="Screening policy" />
                     </Variables>
                     <TopVariable name="State" timeSlice="0" />
                     <Branches>
                       <Branch>
                         <States>
+                          <State name="f-up normal epithelium" />
                           <State name="f-up after low-risk adenoma" />
                           <State name="f-up after high-risk adenoma" />
                           <State name="f-up CRC" />
@@ -556,7 +518,6 @@
                             <Variable name="Age" timeSlice="0" />
                             <Variable name="State" timeSlice="0" />
                             <Variable name="Participation" timeSlice="0" />
-                            <Variable name="Time since neg. colonosc." timeSlice="0" />
                             <Variable name="Screening policy" />
                           </Variables>
                           <TopVariable name="Time since last FOB test" timeSlice="0" />
@@ -573,70 +534,30 @@
                                   <Variable name="Age" timeSlice="0" />
                                   <Variable name="State" timeSlice="0" />
                                   <Variable name="Participation" timeSlice="0" />
-                                  <Variable name="Time since neg. colonosc." timeSlice="0" />
                                   <Variable name="Screening policy" />
                                 </Variables>
-                                <TopVariable name="Time since neg. colonosc." timeSlice="0" />
+                                <TopVariable name="Participation" timeSlice="0" />
                                 <Branches>
                                   <Branch>
                                     <States>
-                                      <State name="0 yr" />
-                                      <State name="1 yr" />
-                                      <State name="2 yr" />
-                                      <State name="3 yr" />
-                                      <State name="4 yr" />
-                                      <State name="5 yr" />
-                                      <State name="6 yr" />
-                                      <State name="7 yr" />
-                                      <State name="8 yr" />
-                                      <State name="9 yr" />
+                                      <State name="yes" />
+                                    </States>
+                                    <Potential type="Delta">
+                                      <Variables>
+                                        <Variable name="Do FOBT" timeSlice="0" />
+                                      </Variables>
+                                      <State>yes</State>
+                                    </Potential>
+                                  </Branch>
+                                  <Branch>
+                                    <States>
+                                      <State name="no" />
                                     </States>
                                     <Potential type="Delta">
                                       <Variables>
                                         <Variable name="Do FOBT" timeSlice="0" />
                                       </Variables>
                                       <State>no</State>
-                                    </Potential>
-                                  </Branch>
-                                  <Branch>
-                                    <States>
-                                      <State name="10+ yr" />
-                                    </States>
-                                    <Potential type="Tree/ADD">
-                                      <Variables>
-                                        <Variable name="Do FOBT" timeSlice="0" />
-                                        <Variable name="Time since last FOB test" timeSlice="0" />
-                                        <Variable name="Age" timeSlice="0" />
-                                        <Variable name="State" timeSlice="0" />
-                                        <Variable name="Participation" timeSlice="0" />
-                                        <Variable name="Time since neg. colonosc." timeSlice="0" />
-                                        <Variable name="Screening policy" />
-                                      </Variables>
-                                      <TopVariable name="Participation" timeSlice="0" />
-                                      <Branches>
-                                        <Branch>
-                                          <States>
-                                            <State name="yes" />
-                                          </States>
-                                          <Potential type="Delta">
-                                            <Variables>
-                                              <Variable name="Do FOBT" timeSlice="0" />
-                                            </Variables>
-                                            <State>yes</State>
-                                          </Potential>
-                                        </Branch>
-                                        <Branch>
-                                          <States>
-                                            <State name="no" />
-                                          </States>
-                                          <Potential type="Delta">
-                                            <Variables>
-                                              <Variable name="Do FOBT" timeSlice="0" />
-                                            </Variables>
-                                            <State>no</State>
-                                          </Potential>
-                                        </Branch>
-                                      </Branches>
                                     </Potential>
                                   </Branch>
                                 </Branches>
@@ -685,7 +606,6 @@
                 <Variable name="Age" timeSlice="0" />
                 <Variable name="State" timeSlice="0" />
                 <Variable name="Participation" timeSlice="0" />
-                <Variable name="Time since neg. colonosc." timeSlice="0" />
                 <Variable name="Screening policy" />
               </Variables>
               <TopVariable name="Age" timeSlice="0" />
@@ -714,13 +634,13 @@
                       <Variable name="Age" timeSlice="0" />
                       <Variable name="State" timeSlice="0" />
                       <Variable name="Participation" timeSlice="0" />
-                      <Variable name="Time since neg. colonosc." timeSlice="0" />
                       <Variable name="Screening policy" />
                     </Variables>
                     <TopVariable name="State" timeSlice="0" />
                     <Branches>
                       <Branch>
                         <States>
+                          <State name="f-up normal epithelium" />
                           <State name="f-up after low-risk adenoma" />
                           <State name="f-up after high-risk adenoma" />
                           <State name="f-up CRC" />
@@ -747,7 +667,6 @@
                             <Variable name="Age" timeSlice="0" />
                             <Variable name="State" timeSlice="0" />
                             <Variable name="Participation" timeSlice="0" />
-                            <Variable name="Time since neg. colonosc." timeSlice="0" />
                             <Variable name="Screening policy" />
                           </Variables>
                           <TopVariable name="Time since last FOB test" timeSlice="0" />
@@ -764,70 +683,30 @@
                                   <Variable name="Age" timeSlice="0" />
                                   <Variable name="State" timeSlice="0" />
                                   <Variable name="Participation" timeSlice="0" />
-                                  <Variable name="Time since neg. colonosc." timeSlice="0" />
                                   <Variable name="Screening policy" />
                                 </Variables>
-                                <TopVariable name="Time since neg. colonosc." timeSlice="0" />
+                                <TopVariable name="Participation" timeSlice="0" />
                                 <Branches>
                                   <Branch>
                                     <States>
-                                      <State name="0 yr" />
-                                      <State name="1 yr" />
-                                      <State name="2 yr" />
-                                      <State name="3 yr" />
-                                      <State name="4 yr" />
-                                      <State name="5 yr" />
-                                      <State name="6 yr" />
-                                      <State name="7 yr" />
-                                      <State name="8 yr" />
-                                      <State name="9 yr" />
+                                      <State name="yes" />
+                                    </States>
+                                    <Potential type="Delta">
+                                      <Variables>
+                                        <Variable name="Do FOBT" timeSlice="0" />
+                                      </Variables>
+                                      <State>yes</State>
+                                    </Potential>
+                                  </Branch>
+                                  <Branch>
+                                    <States>
+                                      <State name="no" />
                                     </States>
                                     <Potential type="Delta">
                                       <Variables>
                                         <Variable name="Do FOBT" timeSlice="0" />
                                       </Variables>
                                       <State>no</State>
-                                    </Potential>
-                                  </Branch>
-                                  <Branch>
-                                    <States>
-                                      <State name="10+ yr" />
-                                    </States>
-                                    <Potential type="Tree/ADD">
-                                      <Variables>
-                                        <Variable name="Do FOBT" timeSlice="0" />
-                                        <Variable name="Time since last FOB test" timeSlice="0" />
-                                        <Variable name="Age" timeSlice="0" />
-                                        <Variable name="State" timeSlice="0" />
-                                        <Variable name="Participation" timeSlice="0" />
-                                        <Variable name="Time since neg. colonosc." timeSlice="0" />
-                                        <Variable name="Screening policy" />
-                                      </Variables>
-                                      <TopVariable name="Participation" timeSlice="0" />
-                                      <Branches>
-                                        <Branch>
-                                          <States>
-                                            <State name="yes" />
-                                          </States>
-                                          <Potential type="Delta">
-                                            <Variables>
-                                              <Variable name="Do FOBT" timeSlice="0" />
-                                            </Variables>
-                                            <State>yes</State>
-                                          </Potential>
-                                        </Branch>
-                                        <Branch>
-                                          <States>
-                                            <State name="no" />
-                                          </States>
-                                          <Potential type="Delta">
-                                            <Variables>
-                                              <Variable name="Do FOBT" timeSlice="0" />
-                                            </Variables>
-                                            <State>no</State>
-                                          </Potential>
-                                        </Branch>
-                                      </Branches>
                                     </Potential>
                                   </Branch>
                                 </Branches>
@@ -877,13 +756,12 @@
           <Variable name="FOB test result" timeSlice="0" />
           <Variable name="Do FOBT" timeSlice="0" />
           <Variable name="State" timeSlice="0" />
-          <Variable name="Screening policy" />
         </Variables>
-        <TopVariable name="Screening policy" />
+        <TopVariable name="Do FOBT" timeSlice="0" />
         <Branches>
           <Branch>
             <States>
-              <State name="No screening" />
+              <State name="no" />
             </States>
             <Potential type="Delta">
               <Variables>
@@ -894,108 +772,78 @@
           </Branch>
           <Branch>
             <States>
-              <State name="ImChem - start at 60" />
-              <State name="ImChem - start at 50" />
+              <State name="yes" />
             </States>
             <Potential type="Tree/ADD">
               <Variables>
                 <Variable name="FOB test result" timeSlice="0" />
                 <Variable name="Do FOBT" timeSlice="0" />
                 <Variable name="State" timeSlice="0" />
-                <Variable name="Time since neg. colonosc." timeSlice="0" />
-                <Variable name="Screening policy" />
               </Variables>
-              <TopVariable name="Do FOBT" timeSlice="0" />
+              <TopVariable name="State" timeSlice="0" />
               <Branches>
                 <Branch>
                   <States>
-                    <State name="no" />
+                    <State name="small adenoma" />
+                    <State name="large adenoma" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="FOB test result" timeSlice="0" />
+                    </Variables>
+                    <Values>0.0 0.718 0.28200000000000003</Values>
+                    <UncertainValues>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Beta">71.8 28.2</Value>
+                      <Value distribution="Complement">1.0</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="pre-clinical CRC" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="FOB test result" timeSlice="0" />
+                    </Variables>
+                    <Values>0.0 0.31200000000000006 0.688</Values>
+                    <UncertainValues>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">68.8 31.2</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="normal epithelium" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="FOB test result" timeSlice="0" />
+                    </Variables>
+                    <Values>0.0 0.9440000000000001 0.055999999999999946</Values>
+                    <UncertainValues>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Beta">94.4 5.6</Value>
+                      <Value distribution="Complement">1.0</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="f-up normal epithelium" />
+                    <State name="f-up after low-risk adenoma" />
+                    <State name="f-up after high-risk adenoma" />
+                    <State name="f-up CRC" />
+                    <State name="dead" />
                   </States>
                   <Potential type="Delta">
                     <Variables>
                       <Variable name="FOB test result" timeSlice="0" />
                     </Variables>
                     <State>not done</State>
-                  </Potential>
-                </Branch>
-                <Branch>
-                  <States>
-                    <State name="yes" />
-                  </States>
-                  <Potential type="Tree/ADD">
-                    <Variables>
-                      <Variable name="FOB test result" timeSlice="0" />
-                      <Variable name="Do FOBT" timeSlice="0" />
-                      <Variable name="State" timeSlice="0" />
-                      <Variable name="Time since neg. colonosc." timeSlice="0" />
-                      <Variable name="Screening policy" />
-                    </Variables>
-                    <TopVariable name="State" timeSlice="0" />
-                    <Branches>
-                      <Branch>
-                        <States>
-                          <State name="small adenoma" />
-                          <State name="large adenoma" />
-                        </States>
-                        <Potential type="Table">
-                          <Variables>
-                            <Variable name="FOB test result" timeSlice="0" />
-                          </Variables>
-                          <Values>0.0 0.718 0.28200000000000003</Values>
-                          <UncertainValues>
-                            <Value distribution="Exact">0.0</Value>
-                            <Value distribution="Beta">71.8 28.2</Value>
-                            <Value distribution="Complement">1.0</Value>
-                          </UncertainValues>
-                        </Potential>
-                      </Branch>
-                      <Branch>
-                        <States>
-                          <State name="pre-clinical CRC" />
-                        </States>
-                        <Potential type="Table">
-                          <Variables>
-                            <Variable name="FOB test result" timeSlice="0" />
-                          </Variables>
-                          <Values>0.0 0.31200000000000006 0.688</Values>
-                          <UncertainValues>
-                            <Value distribution="Exact">0.0</Value>
-                            <Value distribution="Complement">1.0</Value>
-                            <Value distribution="Beta">68.8 31.2</Value>
-                          </UncertainValues>
-                        </Potential>
-                      </Branch>
-                      <Branch>
-                        <States>
-                          <State name="normal epithelium" />
-                        </States>
-                        <Potential type="Table">
-                          <Variables>
-                            <Variable name="FOB test result" timeSlice="0" />
-                          </Variables>
-                          <Values>0.0 0.9440000000000001 0.055999999999999946</Values>
-                          <UncertainValues>
-                            <Value distribution="Exact">0.0</Value>
-                            <Value distribution="Beta">94.4 5.6</Value>
-                            <Value distribution="Complement">1.0</Value>
-                          </UncertainValues>
-                        </Potential>
-                      </Branch>
-                      <Branch>
-                        <States>
-                          <State name="f-up after low-risk adenoma" />
-                          <State name="f-up after high-risk adenoma" />
-                          <State name="f-up CRC" />
-                          <State name="dead" />
-                        </States>
-                        <Potential type="Delta">
-                          <Variables>
-                            <Variable name="FOB test result" timeSlice="0" />
-                          </Variables>
-                          <State>not done</State>
-                        </Potential>
-                      </Branch>
-                    </Branches>
                   </Potential>
                 </Branch>
               </Branches>
@@ -1249,6 +1097,7 @@
                 <Branch>
                   <States>
                     <State name="normal epithelium" />
+                    <State name="f-up normal epithelium" />
                     <State name="f-up after low-risk adenoma" />
                     <State name="f-up after high-risk adenoma" />
                   </States>
@@ -1285,7 +1134,7 @@
                     <Variables>
                       <Variable name="Colonoscopy result" timeSlice="0" />
                     </Variables>
-                    <Values>0.0 0.07099999999999995 0.0 0.929 0.0</Values>
+                    <Values>0.0 0.071 0.0 0.929 0.0</Values>
                     <UncertainValues>
                       <Value distribution="Exact">0.0</Value>
                       <Value distribution="Complement">1.0</Value>
@@ -1343,81 +1192,6 @@
           </Branch>
           <Branch>
             <States>
-              <State name="normal epithelium" />
-              <State name="small adenoma" />
-              <State name="large adenoma" />
-              <State name="pre-clinical CRC" />
-            </States>
-            <Potential type="Tree/ADD">
-              <Variables>
-                <Variable name="Do colonoscopy" timeSlice="0" />
-                <Variable name="FOB test result" timeSlice="0" />
-                <Variable name="State" timeSlice="0" />
-                <Variable name="Time since colonoscopy" timeSlice="0" />
-                <Variable name="Symptoms" timeSlice="0" />
-                <Variable name="Compliance" timeSlice="0" />
-                <Variable name="Time since neg. colonosc." timeSlice="0" />
-              </Variables>
-              <TopVariable name="FOB test result" timeSlice="0" />
-              <Branches>
-                <Branch>
-                  <States>
-                    <State name="positive" />
-                  </States>
-                  <Potential type="Delta">
-                    <Variables>
-                      <Variable name="Do colonoscopy" timeSlice="0" />
-                    </Variables>
-                    <State>yes</State>
-                  </Potential>
-                </Branch>
-                <Branch>
-                  <States>
-                    <State name="not done" />
-                    <State name="negative" />
-                  </States>
-                  <Potential type="Tree/ADD">
-                    <Variables>
-                      <Variable name="Do colonoscopy" timeSlice="0" />
-                      <Variable name="FOB test result" timeSlice="0" />
-                      <Variable name="State" timeSlice="0" />
-                      <Variable name="Time since colonoscopy" timeSlice="0" />
-                      <Variable name="Symptoms" timeSlice="0" />
-                      <Variable name="Compliance" timeSlice="0" />
-                      <Variable name="Time since neg. colonosc." timeSlice="0" />
-                    </Variables>
-                    <TopVariable name="Symptoms" timeSlice="0" />
-                    <Branches>
-                      <Branch>
-                        <States>
-                          <State name="yes" />
-                        </States>
-                        <Potential type="Delta">
-                          <Variables>
-                            <Variable name="Do colonoscopy" timeSlice="0" />
-                          </Variables>
-                          <State>yes</State>
-                        </Potential>
-                      </Branch>
-                      <Branch>
-                        <States>
-                          <State name="no" />
-                        </States>
-                        <Potential type="Delta">
-                          <Variables>
-                            <Variable name="Do colonoscopy" timeSlice="0" />
-                          </Variables>
-                          <State>no</State>
-                        </Potential>
-                      </Branch>
-                    </Branches>
-                  </Potential>
-                </Branch>
-              </Branches>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
               <State name="f-up after high-risk adenoma" />
             </States>
             <Potential type="Tree/ADD">
@@ -1428,7 +1202,6 @@
                 <Variable name="Time since colonoscopy" timeSlice="0" />
                 <Variable name="Symptoms" timeSlice="0" />
                 <Variable name="Compliance" timeSlice="0" />
-                <Variable name="Time since neg. colonosc." timeSlice="0" />
               </Variables>
               <TopVariable name="Time since colonoscopy" timeSlice="0" />
               <Branches>
@@ -1449,7 +1222,12 @@
                     <State name="never done" />
                     <State name="3 yr" />
                     <State name="4 yr" />
-                    <State name="5+ yr" />
+                    <State name="5 yr" />
+                    <State name="6 yr" />
+                    <State name="7 yr" />
+                    <State name="8 yr" />
+                    <State name="9 yr" />
+                    <State name="10+ yr" />
                   </States>
                   <Potential type="Tree/ADD">
                     <Variables>
@@ -1459,7 +1237,6 @@
                       <Variable name="Time since colonoscopy" timeSlice="0" />
                       <Variable name="Symptoms" timeSlice="0" />
                       <Variable name="Compliance" timeSlice="0" />
-                      <Variable name="Time since neg. colonosc." timeSlice="0" />
                     </Variables>
                     <TopVariable name="Compliance" timeSlice="0" />
                     <Branches>
@@ -1503,7 +1280,6 @@
                 <Variable name="Time since colonoscopy" timeSlice="0" />
                 <Variable name="Symptoms" timeSlice="0" />
                 <Variable name="Compliance" timeSlice="0" />
-                <Variable name="Time since neg. colonosc." timeSlice="0" />
               </Variables>
               <TopVariable name="Time since colonoscopy" timeSlice="0" />
               <Branches>
@@ -1524,7 +1300,12 @@
                 <Branch>
                   <States>
                     <State name="never done" />
-                    <State name="5+ yr" />
+                    <State name="5 yr" />
+                    <State name="6 yr" />
+                    <State name="7 yr" />
+                    <State name="8 yr" />
+                    <State name="9 yr" />
+                    <State name="10+ yr" />
                   </States>
                   <Potential type="Tree/ADD">
                     <Variables>
@@ -1534,7 +1315,6 @@
                       <Variable name="Time since colonoscopy" timeSlice="0" />
                       <Variable name="Symptoms" timeSlice="0" />
                       <Variable name="Compliance" timeSlice="0" />
-                      <Variable name="Time since neg. colonosc." timeSlice="0" />
                     </Variables>
                     <TopVariable name="Compliance" timeSlice="0" />
                     <Branches>
@@ -1561,6 +1341,157 @@
                         </Potential>
                       </Branch>
                     </Branches>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="f-up normal epithelium" />
+            </States>
+            <Potential type="Tree/ADD">
+              <Variables>
+                <Variable name="Do colonoscopy" timeSlice="0" />
+                <Variable name="FOB test result" timeSlice="0" />
+                <Variable name="State" timeSlice="0" />
+                <Variable name="Time since colonoscopy" timeSlice="0" />
+                <Variable name="Symptoms" timeSlice="0" />
+                <Variable name="Compliance" timeSlice="0" />
+              </Variables>
+              <TopVariable name="Time since colonoscopy" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="1 yr" />
+                    <State name="2 yr" />
+                    <State name="3 yr" />
+                    <State name="4 yr" />
+                    <State name="5 yr" />
+                    <State name="6 yr" />
+                    <State name="7 yr" />
+                    <State name="8 yr" />
+                    <State name="9 yr" />
+                  </States>
+                  <Potential type="Delta">
+                    <Variables>
+                      <Variable name="Do colonoscopy" timeSlice="0" />
+                    </Variables>
+                    <State>no</State>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="never done" />
+                    <State name="10+ yr" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <Variables>
+                      <Variable name="Do colonoscopy" timeSlice="0" />
+                      <Variable name="FOB test result" timeSlice="0" />
+                      <Variable name="State" timeSlice="0" />
+                      <Variable name="Time since colonoscopy" timeSlice="0" />
+                      <Variable name="Symptoms" timeSlice="0" />
+                      <Variable name="Compliance" timeSlice="0" />
+                    </Variables>
+                    <TopVariable name="Compliance" timeSlice="0" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="yes" />
+                        </States>
+                        <Potential type="Delta">
+                          <Variables>
+                            <Variable name="Do colonoscopy" timeSlice="0" />
+                          </Variables>
+                          <State>yes</State>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="no" />
+                        </States>
+                        <Potential type="Delta">
+                          <Variables>
+                            <Variable name="Do colonoscopy" timeSlice="0" />
+                          </Variables>
+                          <State>no</State>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="normal epithelium" />
+              <State name="small adenoma" />
+              <State name="large adenoma" />
+              <State name="pre-clinical CRC" />
+            </States>
+            <Potential type="Tree/ADD">
+              <Variables>
+                <Variable name="Do colonoscopy" timeSlice="0" />
+                <Variable name="FOB test result" timeSlice="0" />
+                <Variable name="State" timeSlice="0" />
+                <Variable name="Time since colonoscopy" timeSlice="0" />
+                <Variable name="Symptoms" timeSlice="0" />
+                <Variable name="Compliance" timeSlice="0" />
+              </Variables>
+              <TopVariable name="FOB test result" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="not done" />
+                    <State name="negative" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <Variables>
+                      <Variable name="Do colonoscopy" timeSlice="0" />
+                      <Variable name="FOB test result" timeSlice="0" />
+                      <Variable name="State" timeSlice="0" />
+                      <Variable name="Time since colonoscopy" timeSlice="0" />
+                      <Variable name="Symptoms" timeSlice="0" />
+                      <Variable name="Compliance" timeSlice="0" />
+                    </Variables>
+                    <TopVariable name="Symptoms" timeSlice="0" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="yes" />
+                        </States>
+                        <Potential type="Delta">
+                          <Variables>
+                            <Variable name="Do colonoscopy" timeSlice="0" />
+                          </Variables>
+                          <State>yes</State>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="no" />
+                        </States>
+                        <Potential type="Delta">
+                          <Variables>
+                            <Variable name="Do colonoscopy" timeSlice="0" />
+                          </Variables>
+                          <State>no</State>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="positive" />
+                  </States>
+                  <Potential type="Delta">
+                    <Variables>
+                      <Variable name="Do colonoscopy" timeSlice="0" />
+                    </Variables>
+                    <State>yes</State>
                   </Potential>
                 </Branch>
               </Branches>
@@ -1632,14 +1563,15 @@
                     <Variables>
                       <Variable name="State" timeSlice="1" />
                     </Variables>
-                    <Values>0.0 0.06 0.0 0.0 0.0 0.94 0.0 0.0</Values>
+                    <Values>0.0 0.06 0.0 0.0 0.0 0.0 0.94 0.0 0.0</Values>
                     <UncertainValues>
                       <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Beta">6.0 94.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Exact">0.0</Value>
                       <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Beta">94.0 6.0</Value>
                       <Value distribution="Exact">0.0</Value>
                       <Value distribution="Exact">0.0</Value>
                     </UncertainValues>
@@ -1653,13 +1585,14 @@
                     <Variables>
                       <Variable name="State" timeSlice="1" />
                     </Variables>
-                    <Values>0.0 0.05 0.0 0.0 0.9500000000000001 0.0 0.0 0.0</Values>
+                    <Values>0.0 0.050000000000000044 0.0 0.0 0.0 0.95 0.0 0.0 0.0</Values>
                     <UncertainValues>
                       <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Beta">5.0 95.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Exact">0.0</Value>
                       <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Exact">0.0</Value>
+                      <Value distribution="Beta">95.0 5.0</Value>
                       <Value distribution="Exact">0.0</Value>
                       <Value distribution="Exact">0.0</Value>
                       <Value distribution="Exact">0.0</Value>
@@ -1790,12 +1723,13 @@
                           <Variables>
                             <Variable name="State" timeSlice="1" />
                           </Variables>
-                          <Values>0.0 0.0 0.9673999999999999 0.03260000000000007 0.0 0.0 0.0 0.0</Values>
+                          <Values>0.0 0.0 0.9674 0.0326 0.0 0.0 0.0 0.0 0.0</Values>
                           <UncertainValues>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Beta">96.74 3.26</Value>
                             <Value distribution="Complement">1.0</Value>
+                            <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
@@ -1811,10 +1745,11 @@
                           <Variables>
                             <Variable name="State" timeSlice="1" />
                           </Variables>
-                          <Values>0.0 0.25 0.0 0.0 0.0 0.75 0.0 0.0</Values>
+                          <Values>0.0 0.25 0.0 0.0 0.0 0.0 0.75 0.0 0.0</Values>
                           <UncertainValues>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Complement">1.0</Value>
+                            <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
@@ -1852,11 +1787,12 @@
                           <Variables>
                             <Variable name="State" timeSlice="1" />
                           </Variables>
-                          <Values>0.0 0.9788 0.021199999999999997 0.0 0.0 0.0 0.0 0.0</Values>
+                          <Values>0.0 0.9788 0.0212 0.0 0.0 0.0 0.0 0.0 0.0</Values>
                           <UncertainValues>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Beta">97.88 2.12</Value>
                             <Value distribution="Complement">1.0</Value>
+                            <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
@@ -1873,10 +1809,11 @@
                           <Variables>
                             <Variable name="State" timeSlice="1" />
                           </Variables>
-                          <Values>0.0 0.18 0.0 0.0 0.82 0.0 0.0 0.0</Values>
+                          <Values>0.0 0.18 0.0 0.0 0.0 0.82 0.0 0.0 0.0</Values>
                           <UncertainValues>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Complement">1.0</Value>
+                            <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Exact">0.0</Value>
                             <Value distribution="Beta">82.0 18.0</Value>
@@ -1892,22 +1829,105 @@
                 <Branch>
                   <States>
                     <State name="normal epithelium" />
+                    <State name="f-up normal epithelium" />
                   </States>
-                  <Potential type="Table">
+                  <Potential type="Tree/ADD">
                     <Variables>
                       <Variable name="State" timeSlice="1" />
+                      <Variable name="OC death" timeSlice="0" />
+                      <Variable name="Colonoscopy result" timeSlice="0" />
+                      <Variable name="State" timeSlice="0" />
+                      <Variable name="CRC death" timeSlice="0" />
                     </Variables>
-                    <Values>0.9840000000000001 0.015999999999999903 0.0 0.0 0.0 0.0 0.0 0.0</Values>
-                    <UncertainValues>
-                      <Value distribution="Beta">98.4 1.6</Value>
-                      <Value distribution="Complement">1.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                      <Value distribution="Exact">0.0</Value>
-                    </UncertainValues>
+                    <TopVariable name="Colonoscopy result" timeSlice="0" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="negative" />
+                        </States>
+                        <Potential type="Table">
+                          <Variables>
+                            <Variable name="State" timeSlice="1" />
+                          </Variables>
+                          <Values>0.0 0.016 0.0 0.0 0.984 0.0 0.0 0.0 0.0</Values>
+                          <UncertainValues>
+                            <Value distribution="Exact">0.0</Value>
+                            <Value distribution="Complement">1.0</Value>
+                            <Value distribution="Exact">0.0</Value>
+                            <Value distribution="Exact">0.0</Value>
+                            <Value distribution="Beta">98.4 1.6</Value>
+                            <Value distribution="Exact">0.0</Value>
+                            <Value distribution="Exact">0.0</Value>
+                            <Value distribution="Exact">0.0</Value>
+                            <Value distribution="Exact">0.0</Value>
+                          </UncertainValues>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="not done" />
+                          <State name="low-risk adenoma" />
+                          <State name="high-risk adenoma" />
+                          <State name="cancer" />
+                        </States>
+                        <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="State" timeSlice="1" />
+                            <Variable name="OC death" timeSlice="0" />
+                            <Variable name="Colonoscopy result" timeSlice="0" />
+                            <Variable name="State" timeSlice="0" />
+                            <Variable name="CRC death" timeSlice="0" />
+                          </Variables>
+                          <TopVariable name="State" timeSlice="0" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="f-up normal epithelium" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="State" timeSlice="1" />
+                                </Variables>
+                                <Values>0.0 0.016 0.0 0.0 0.9839999999999999 0.0 0.0 0.0 0.0</Values>
+                                <UncertainValues>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Beta">1.6 98.4</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Complement">1.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                </UncertainValues>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="normal epithelium" />
+                              </States>
+                              <Potential type="Table">
+                                <Variables>
+                                  <Variable name="State" timeSlice="1" />
+                                </Variables>
+                                <Values>0.9839999999999999 0.016 0.0 0.0 0.0 0.0 0.0 0.0 0.0</Values>
+                                <UncertainValues>
+                                  <Value distribution="Complement">1.0</Value>
+                                  <Value distribution="Beta">1.6 98.4</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                  <Value distribution="Exact">0.0</Value>
+                                </UncertainValues>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                    </Branches>
                   </Potential>
                 </Branch>
               </Branches>
@@ -1948,7 +1968,7 @@
                 <Variable name="Time since colonoscopy" timeSlice="1" />
                 <Variable name="Time since colonoscopy" timeSlice="0" />
               </Variables>
-              <Values>1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
+              <Values>1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
             </Potential>
           </Branch>
         </Branches>
@@ -1978,6 +1998,7 @@
                     <State name="normal epithelium" />
                     <State name="small adenoma" />
                     <State name="large adenoma" />
+                    <State name="f-up normal epithelium" />
                     <State name="f-up after low-risk adenoma" />
                     <State name="f-up after high-risk adenoma" />
                     <State name="dead" />
@@ -2095,7 +2116,7 @@
           <Variable name="CRC death" timeSlice="0" />
           <Variable name="CRC stage" timeSlice="0" />
         </Variables>
-        <Values>1.0 0.0 1.0 0.0 0.99 0.010000000000000009 0.9398000000000001 0.06019999999999993 0.6133 0.3867</Values>
+        <Values>1.0 0.0 1.0 0.0 0.99 0.01 0.9398 0.0602 0.6133 0.3867</Values>
         <UncertainValues>
           <Value />
           <Value />
@@ -2123,19 +2144,12 @@
               <State name="small adenoma" />
               <State name="large adenoma" />
               <State name="pre-clinical CRC" />
+              <State name="f-up normal epithelium" />
               <State name="f-up after low-risk adenoma" />
               <State name="f-up after high-risk adenoma" />
               <State name="f-up CRC" />
             </States>
             <Potential type="Table">
-              <Comment><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    Ness et al. 1999
-  </body>
-</html>]]></Comment>
               <UtilityVariable name="QoL" timeSlice="0" />
               <Variables>
                 <Variable name="CRC stage" timeSlice="0" />
@@ -2267,47 +2281,6 @@
           </Branch>
         </Branches>
       </Potential>
-      <Potential type="Uniform" role="conditionalProbability">
-        <Variables>
-          <Variable name="Time since neg. colonosc." timeSlice="0" />
-        </Variables>
-      </Potential>
-      <Potential type="Tree/ADD" role="conditionalProbability">
-        <Variables>
-          <Variable name="Time since neg. colonosc." timeSlice="1" />
-          <Variable name="Time since neg. colonosc." timeSlice="0" />
-          <Variable name="Colonoscopy result" timeSlice="0" />
-        </Variables>
-        <TopVariable name="Colonoscopy result" timeSlice="0" />
-        <Branches>
-          <Branch>
-            <States>
-              <State name="not done" />
-              <State name="low-risk adenoma" />
-              <State name="high-risk adenoma" />
-              <State name="cancer" />
-            </States>
-            <Potential type="Table">
-              <Variables>
-                <Variable name="Time since neg. colonosc." timeSlice="1" />
-                <Variable name="Time since neg. colonosc." timeSlice="0" />
-              </Variables>
-              <Values>0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
-              <State name="negative" />
-            </States>
-            <Potential type="Delta">
-              <Variables>
-                <Variable name="Time since neg. colonosc." timeSlice="1" />
-              </Variables>
-              <State>0 yr</State>
-            </Potential>
-          </Branch>
-        </Branches>
-      </Potential>
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
           <Variable name="Time since last FOB test" timeSlice="1" />
@@ -2377,10 +2350,19 @@
         </Branches>
       </Potential>
       <Potential type="Tree/ADD" role="utility">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Based on the paper &quot;Estimaci&#243;n del coste hospitalario del c&#225;ncer 
+    colorrectal en Cataluna&quot; (Corral et. al 2015)
+  </body>
+</html>]]></Comment>
         <UtilityVariable name="C: Treatment" timeSlice="0" />
         <Variables>
-          <Variable name="State" timeSlice="0" />
           <Variable name="CRC stage" timeSlice="0" />
+          <Variable name="State" timeSlice="0" />
         </Variables>
         <TopVariable name="State" timeSlice="0" />
         <Branches>
@@ -2390,6 +2372,7 @@
               <State name="small adenoma" />
               <State name="large adenoma" />
               <State name="pre-clinical CRC" />
+              <State name="f-up normal epithelium" />
               <State name="f-up after low-risk adenoma" />
               <State name="f-up after high-risk adenoma" />
               <State name="dead" />
@@ -2406,8 +2389,8 @@
             <Potential type="Tree/ADD">
               <UtilityVariable name="C: Treatment" timeSlice="0" />
               <Variables>
-                <Variable name="State" timeSlice="0" />
                 <Variable name="CRC stage" timeSlice="0" />
+                <Variable name="State" timeSlice="0" />
               </Variables>
               <TopVariable name="CRC stage" timeSlice="0" />
               <Branches>
@@ -2417,9 +2400,9 @@
                   </States>
                   <Potential type="Table">
                     <UtilityVariable name="C: Treatment" timeSlice="0" />
-                    <Values>5527.000000000001</Values>
+                    <Values>6572.999999999999</Values>
                     <UncertainValues>
-                      <Value distribution="Gamma-mv">5527.0 552.7</Value>
+                      <Value distribution="Gamma-mv">6573.0 657.3</Value>
                     </UncertainValues>
                   </Potential>
                 </Branch>
@@ -2429,9 +2412,9 @@
                   </States>
                   <Potential type="Table">
                     <UtilityVariable name="C: Treatment" timeSlice="0" />
-                    <Values>14522.000000000004</Values>
+                    <Values>20298.0</Values>
                     <UncertainValues>
-                      <Value distribution="Gamma-mv">14522.0 1452.2</Value>
+                      <Value distribution="Gamma-mv">20298.0 2029.8</Value>
                     </UncertainValues>
                   </Potential>
                 </Branch>
@@ -2441,9 +2424,9 @@
                   </States>
                   <Potential type="Table">
                     <UtilityVariable name="C: Treatment" timeSlice="0" />
-                    <Values>16006.0</Values>
+                    <Values>28251.0</Values>
                     <UncertainValues>
-                      <Value distribution="Gamma-mv">16006.0 1600.6</Value>
+                      <Value distribution="Gamma-mv">28251.0 2825.1</Value>
                     </UncertainValues>
                   </Potential>
                 </Branch>
@@ -2453,9 +2436,9 @@
                   </States>
                   <Potential type="Table">
                     <UtilityVariable name="C: Treatment" timeSlice="0" />
-                    <Values>18123.0</Values>
+                    <Values>36894.00000000001</Values>
                     <UncertainValues>
-                      <Value distribution="Gamma-mv">18123.0 1812.3</Value>
+                      <Value distribution="Gamma-mv">36894.0 3689.4</Value>
                     </UncertainValues>
                   </Potential>
                 </Branch>
@@ -2465,9 +2448,9 @@
                   </States>
                   <Potential type="Table">
                     <UtilityVariable name="C: Treatment" timeSlice="0" />
-                    <Values>17914.0</Values>
+                    <Values>27001.0</Values>
                     <UncertainValues>
-                      <Value distribution="Gamma-mv">17914.0 1791.4</Value>
+                      <Value distribution="Gamma-mv">27001.0 2700.1</Value>
                     </UncertainValues>
                   </Potential>
                 </Branch>
@@ -2510,12 +2493,11 @@
   </InferenceOptions>
   <Evidence>
     <EvidenceCase>
+      <Finding variable="State [0]" state="normal epithelium" />
       <Finding variable="Age [0]" numericValue="30.0" />
-      <Finding variable="Time since neg. colonosc. [0]" state="10+ yr" />
+      <Finding variable="CRC stage [0]" state="none" />
       <Finding variable="Time since colonoscopy [0]" state="never done" />
       <Finding variable="Time since last FOB test [0]" state="never done" />
-      <Finding variable="CRC stage [0]" state="none" />
-      <Finding variable="State [0]" state="normal epithelium" />
     </EvidenceCase>
   </Evidence>
 </ProbModelXML>
