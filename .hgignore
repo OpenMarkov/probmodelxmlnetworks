@@ -1,0 +1,9 @@
+##### Files to ignore 
+syntax: glob
+
+### General files to ignore
+*~
+*.bak
+
+### Microsoft Office backups
+*.wbk
