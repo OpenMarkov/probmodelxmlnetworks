@@ -621,12 +621,12 @@
   </ProbNet>
   <InferenceOptions>
     <MulticriteriaOptions>
-      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
       <Unicriterion>
-        <Unit>AVAC</Unit>
+        <Unit>€</Unit>
         <Scales>
-          <Scale Criterion="coste" Value="1.0" />
-          <Scale Criterion="efectividad" Value="1.0" />
+          <Scale Criterion="coste" Value="-1.0" />
+          <Scale Criterion="efectividad" Value="30000.0" />
         </Scales>
       </Unicriterion>
       <CostEffectiveness>
