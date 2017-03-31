@@ -144,20 +144,10 @@
               <State name="sí" />
             </States>
             <Potential type="Table">
-              <Comment><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    Las columnas en que la puerta escogida por el presentador es la misma que 
-    la escogida por el concursante corresponden a escenarios imposibles y por 
-    tanto las probabilidades contenidas en ellas son irrelevantes.
-  </body>
-</html>]]></Comment>
               <Variables>
                 <Variable name="Puerta escogida 2" />
-                <Variable name="Puerta escogida por el presentador" />
                 <Variable name="Puerta escogida 1" />
+                <Variable name="Puerta escogida por el presentador" />
               </Variables>
               <Values>0.3333333333 0.3333333333 0.3333333333 0.0 0.0 1.0 0.0 1.0 0.0 0.0 0.0 1.0 0.3333333333 0.3333333333 0.3333333333 1.0 0.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 0.3333333333 0.3333333333 0.3333333333</Values>
             </Potential>
