@@ -36,7 +36,7 @@
         <Criterion name="Effectiveness" />
       </Variable>
       <Variable name="Cost" type="numeric" role="utility">
-        <Coordinates x="353" y="236" />
+        <Coordinates x="391" y="234" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
@@ -73,10 +73,10 @@
     <MulticriteriaOptions>
       <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
       <Unicriterion>
-        <Unit>QALY</Unit>
+        <Unit>€</Unit>
         <Scales>
           <Scale Criterion="Cost" Value="1.0" />
-          <Scale Criterion="Effectiveness" Value="1.0" />
+          <Scale Criterion="Effectiveness" Value="30000.0" />
         </Scales>
       </Unicriterion>
       <CostEffectiveness>
