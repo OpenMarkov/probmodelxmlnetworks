@@ -2,8 +2,8 @@
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="DAN">
     <DecisionCriteria>
-      <Criterion name="cost" />
-      <Criterion name="effectiveness" />
+      <Criterion name="cost" unit="€" />
+      <Criterion name="effectiveness" unit="QALY" />
     </DecisionCriteria>
     <AdditionalProperties>
       <Property name="Version" value="1.0" />
