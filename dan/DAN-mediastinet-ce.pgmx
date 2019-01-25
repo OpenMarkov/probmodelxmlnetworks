@@ -110,13 +110,9 @@
       <Criterion name="Cost" unit="€" />
       <Criterion name="Effectiveness" unit="QALY" />
     </DecisionCriteria>
-    <AdditionalProperties>
-      <Property name="Version" value="1.0" />
-      <Property name="VisualPrecision" value="0.0" />
-      <Property name="KindOfGraph" value="directed" />
-    </AdditionalProperties>
+    <Properties />
     <Variables>
-      <Variable name="N2 N3" type="finiteStates" role="chance">
+      <Variable name="N2_N3" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -132,15 +128,12 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="326" y="23" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="CT scan" type="finiteStates" role="chance">
+      <Variable name="CT_scan" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -152,9 +145,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="634" y="23" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <AlwaysObserved />
         <States>
           <State name="negative" />
@@ -173,9 +163,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="196" y="177" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -193,9 +180,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="357" y="177" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="no result" />
           <State name="negative" />
@@ -213,10 +197,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="480" y="239" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
+        <Coordinates x="476" y="231" />
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -233,10 +214,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="646" y="230" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
+        <Coordinates x="640" y="231" />
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -254,9 +232,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="866" y="230" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -274,9 +249,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="938" y="269" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -294,9 +266,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="134" y="93" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -314,9 +283,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="295" y="107" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -334,9 +300,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="904" y="124" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -344,9 +307,6 @@
       </Variable>
       <Variable name="Treatment" type="finiteStates" role="decision">
         <Coordinates x="611" y="395" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-        </AdditionalProperties>
         <States>
           <State name="palliative" />
           <State name="chemotherapy" />
@@ -389,48 +349,24 @@
       </Variable>
       <Variable name="TBNA Morbidity" type="numeric" role="utility">
         <Coordinates x="164" y="244" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="MED Morbidity" type="numeric" role="utility">
         <Coordinates x="998" y="335" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Effectiveness" />
       </Variable>
       <Variable name="EUS Morbidity" type="numeric" role="utility">
         <Coordinates x="778" y="313" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Effectiveness" />
       </Variable>
       <Variable name="EBUS Morbidity" type="numeric" role="utility">
         <Coordinates x="566" y="318" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Effectiveness" />
@@ -447,12 +383,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="89" y="184" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
@@ -469,12 +399,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="531" y="276" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
@@ -491,12 +415,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="709" y="275" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
@@ -513,12 +431,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="979" y="188" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
@@ -535,12 +447,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="331" y="240" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
@@ -568,12 +474,6 @@
   </body>
 </html>]]></Comment>
         <Coordinates x="570" y="501" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="7.0" />
-          <Property name="Min" value="0.0" />
-          <Property name="Precision" value="2.0" />
-          <Property name="Max" value="1.0" />
-        </AdditionalProperties>
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Effectiveness" />
@@ -581,64 +481,52 @@
     </Variables>
     <Links>
       <Link directed="true">
-        <Variable name="N2 N3" />
-        <Variable name="CT scan" />
+        <Variable name="N2_N3" />
+        <Variable name="CT_scan" />
       </Link>
       <Link directed="true">
-        <Variable name="N2 N3" />
+        <Variable name="N2_N3" />
         <Variable name="EBUS" />
       </Link>
       <Link directed="true">
-        <Variable name="N2 N3" />
+        <Variable name="N2_N3" />
         <Variable name="EUS" />
       </Link>
       <Link directed="true">
-        <Variable name="N2 N3" />
+        <Variable name="N2_N3" />
         <Variable name="MED" />
       </Link>
       <Link directed="true">
-        <Variable name="N2 N3" />
+        <Variable name="N2_N3" />
         <Variable name="PET" />
       </Link>
       <Link directed="true">
-        <Variable name="N2 N3" />
+        <Variable name="N2_N3" />
         <Variable name="TBNA" />
       </Link>
       <Link directed="true">
-        <Variable name="N2 N3" />
+        <Variable name="N2_N3" />
         <Variable name="Effectiveness" />
       </Link>
       <Link directed="true">
-        <Variable name="CT scan" />
+        <Variable name="CT_scan" />
         <Variable name="EBUS" />
       </Link>
       <Link directed="true">
-        <Variable name="CT scan" />
+        <Variable name="CT_scan" />
         <Variable name="MED" />
       </Link>
       <Link directed="true">
-        <Variable name="CT scan" />
+        <Variable name="CT_scan" />
         <Variable name="PET" />
       </Link>
       <Link directed="true">
-        <Variable name="CT scan" />
+        <Variable name="CT_scan" />
         <Variable name="TBNA" />
       </Link>
       <Link directed="true">
-        <Variable name="CT scan" />
+        <Variable name="CT_scan" />
         <Variable name="EUS" />
-      </Link>
-      <Link directed="true">
-        <Variable name="PET" />
-        <Variable name="EBUS" />
-      </Link>
-      <Link directed="true">
-        <Variable name="PET" />
-        <Variable name="EUS" />
-      </Link>
-      <Link directed="true">
-        <Variable name="PET" />
-        <Variable name="MED" />
       </Link>
       <Link directed="true">
         <Variable name="MED Survival" />
@@ -783,14 +671,14 @@
     <Potentials>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="N2 N3" />
+          <Variable name="N2_N3" />
         </Variables>
-        <Values>0.7192982456140351 0.2807017543859649</Values>
+        <Values>0.7 0.3</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="CT scan" />
-          <Variable name="N2 N3" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
         </Variables>
         <Values>0.8567567567567568 0.14324324324324322 0.4896551724137931 0.5103448275862069</Values>
       </Potential>
@@ -798,49 +686,46 @@
         <Variables>
           <Variable name="TBNA" />
           <Variable name="Dec:TBNA" />
-          <Variable name="CT scan" />
-          <Variable name="N2 N3" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
         </Variables>
-        <Values>0.0 0.0 0.9214285714 0.0785714286 0.0 0.0 0.9043478261 0.0956521739 0.0 0.0 0.98 0.02 0.0 0.0 0.5403225806 0.4596774194</Values>
+        <Values>0.0 0.0 0.971 0.029 0.0 0.0 0.995 0.005 0.0 0.0 0.96 0.04 0.0 0.0 0.22 0.78</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="PET" />
-          <Variable name="CT scan" />
-          <Variable name="N2 N3" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
           <Variable name="Dec:PET" />
         </Variables>
-        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.9247311828 0.0752688172 0.0 0.775 0.225 0.0 0.2597402597 0.7402597403 0.0 0.0952380952 0.9047619048</Values>
+        <Values>1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.93 0.07 0.0 0.78 0.22 0.0 0.25 0.75 0.0 0.09 0.91</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="EBUS" />
-          <Variable name="PET" />
-          <Variable name="CT scan" />
-          <Variable name="N2 N3" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
           <Variable name="Dec:EBUS" />
         </Variables>
-        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.9777777778 0.0222222222 0.975 0.025 0.9666666667 0.0333333333 0.9736842105 0.0263157895 0.9756097561 0.0243902439 0.9655172414 0.0344827586 0.1081081081 0.8918918919 0.119047619 0.880952381 0.1081081081 0.8918918919 0.0810810811 0.9189189189 0.1111111111 0.8888888889 0.1212121212 0.8787878788</Values>
+        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.995 0.005 0.995 0.005 0.308 0.692 0.075 0.925</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="EUS" />
-          <Variable name="PET" />
-          <Variable name="CT scan" />
-          <Variable name="N2 N3" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
           <Variable name="Dec:EUS" />
         </Variables>
-        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.9230769231 0.0769230769 0.9375 0.0625 0.9259259259 0.0740740741 0.9285714286 0.0714285714 0.9333333333 0.0666666667 0.935483871 0.064516129 0.2380952381 0.7619047619 0.4333333333 0.5666666667 0.4193548387 0.5806451613 0.1428571429 0.8571428571 0.1315789474 0.8684210526 0.1388888889 0.8611111111</Values>
+        <Values>0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.995 0.005 0.995 0.005 0.42 0.58 0.1 0.9</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
           <Variable name="MED" />
           <Variable name="Dec:MED" />
-          <Variable name="PET" />
-          <Variable name="CT scan" />
-          <Variable name="N2 N3" />
+          <Variable name="CT_scan" />
+          <Variable name="N2_N3" />
         </Variables>
-        <Values>0.0 0.0 0.9444444444 0.0555555556 0.0 0.0 0.9375 0.0625 0.0 0.0 0.9473684211 0.0526315789 0.0 0.0 0.9285714286 0.0714285714 0.0 0.0 0.9411764706 0.0588235294 0.0 0.0 0.95 0.05 0.0 0.0 0.2727272727 0.7272727273 0.0 0.0 0.2 0.8 0.0 0.0 0.2142857143 0.7857142857 0.0 0.0 0.1875 0.8125 0.0 0.0 0.1875 0.8125 0.0 0.0 0.2 0.8</Values>
+        <Values>0.0 0.0 0.999 0.001 0.0 0.0 0.999 0.001 0.0 0.0 0.53 0.47 0.0 0.0 0.17 0.83</Values>
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
@@ -857,6 +742,7 @@
         <Values>0.0 -1.0E-4</Values>
       </Potential>
       <Potential type="Table" role="utility">
+        <UtilityVariable name="MED Morbidity" />
         <Comment><![CDATA[<html>
   <head>
     
@@ -867,7 +753,6 @@
     the test, we do not discount any effectiveness.)
   </body>
 </html>]]></Comment>
-        <UtilityVariable name="MED Morbidity" />
         <Variables>
           <Variable name="MED Survival" />
         </Variables>
@@ -932,7 +817,7 @@
       <Potential type="Tree/ADD" role="utility">
         <UtilityVariable name="Effectiveness" />
         <Variables>
-          <Variable name="N2 N3" />
+          <Variable name="N2_N3" />
           <Variable name="Treatment" />
           <Variable name="Immediate survival" />
           <Variable name="MED Survival" />
@@ -955,7 +840,7 @@
             <Potential type="Tree/ADD">
               <UtilityVariable name="Effectiveness" />
               <Variables>
-                <Variable name="N2 N3" />
+                <Variable name="N2_N3" />
                 <Variable name="Treatment" />
                 <Variable name="Immediate survival" />
                 <Variable name="MED Survival" />
@@ -978,7 +863,7 @@
                   <Potential type="Table">
                     <UtilityVariable name="Effectiveness" />
                     <Variables>
-                      <Variable name="N2 N3" />
+                      <Variable name="N2_N3" />
                       <Variable name="Treatment" />
                     </Variables>
                     <Values>1.25 0.5 2.0 0.83 3.0 0.66</Values>
