@@ -179,7 +179,7 @@
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="MED_Sv" type="finiteStates" role="chance">
+      <Variable name="MED_Survival" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -234,7 +234,7 @@
           <State name="thoracotomy" />
         </States>
       </Variable>
-      <Variable name="QALE" type="numeric" role="utility">
+      <Variable name="Net_QALE" type="numeric" role="utility">
         <Coordinates x="908" y="489" />
         <Unit />
         <Precision>2.0</Precision>
@@ -264,49 +264,49 @@
         <Precision>2.0</Precision>
         <Criterion name="Effectiveness" />
       </Variable>
-      <Variable name="C: CT_scan" type="numeric" role="utility">
+      <Variable name="Cost:CT_scan" type="numeric" role="utility">
         <Coordinates x="116" y="120" />
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="C: TBNA" type="numeric" role="utility">
+      <Variable name="Cost:TBNA" type="numeric" role="utility">
         <Coordinates x="85" y="251" />
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="C: EBUS" type="numeric" role="utility">
+      <Variable name="Cost:EBUS" type="numeric" role="utility">
         <Coordinates x="958" y="259" />
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="C: EUS" type="numeric" role="utility">
+      <Variable name="Cost:EUS" type="numeric" role="utility">
         <Coordinates x="980" y="224" />
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="C: MED" type="numeric" role="utility">
+      <Variable name="Cost:MED" type="numeric" role="utility">
         <Coordinates x="1334" y="109" />
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="C: PET" type="numeric" role="utility">
+      <Variable name="Cost:PET" type="numeric" role="utility">
         <Coordinates x="451" y="244" />
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="C: Treatment" type="numeric" role="utility">
+      <Variable name="Cost:Treatment" type="numeric" role="utility">
         <Coordinates x="1442" y="348" />
         <Unit />
         <Precision>2.0</Precision>
         <Criterion name="Cost" />
       </Variable>
-      <Variable name="Treatment_Sv" type="finiteStates" role="chance">
+      <Variable name="Treatment_Survival" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
     
@@ -317,7 +317,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="1212" y="421" />
+        <Coordinates x="1221" y="418" />
         <States>
           <State name="no" />
           <State name="yes" />
@@ -347,7 +347,7 @@
       </Link>
       <Link directed="true">
         <Variable name="N2_N3" />
-        <Variable name="QALE" />
+        <Variable name="Net_QALE" />
       </Link>
       <Link directed="true">
         <Variable name="N2_N3" />
@@ -355,7 +355,7 @@
       </Link>
       <Link directed="true">
         <Variable name="N2_N3" />
-        <Variable name="Treatment_Sv" />
+        <Variable name="Treatment_Survival" />
       </Link>
       <Link directed="true">
         <Variable name="CT_scan" />
@@ -402,16 +402,16 @@
         <Variable name="Treatment" />
       </Link>
       <Link directed="true">
-        <Variable name="MED_Sv" />
+        <Variable name="MED_Survival" />
         <Variable name="MED_Morbidity" />
       </Link>
       <Link directed="true">
-        <Variable name="MED_Sv" />
-        <Variable name="QALE" />
+        <Variable name="MED_Survival" />
+        <Variable name="Net_QALE" />
       </Link>
       <Link directed="true">
         <Variable name="Dec:TBNA" />
-        <Variable name="C: TBNA" />
+        <Variable name="Cost:TBNA" />
       </Link>
       <Link directed="true">
         <Variable name="Dec:TBNA" />
@@ -423,7 +423,7 @@
       </Link>
       <Link directed="true">
         <Variable name="Dec:PET" />
-        <Variable name="C: PET" />
+        <Variable name="Cost:PET" />
       </Link>
       <Link directed="true">
         <Variable name="Dec:PET" />
@@ -431,7 +431,7 @@
       </Link>
       <Link directed="true">
         <Variable name="Dec:MED" />
-        <Variable name="C: MED" />
+        <Variable name="Cost:MED" />
       </Link>
       <Link directed="true">
         <Variable name="Dec:MED" />
@@ -443,7 +443,7 @@
       </Link>
       <Link directed="true">
         <Variable name="Dec:MED" />
-        <Variable name="MED_Sv" />
+        <Variable name="MED_Survival" />
       </Link>
       <Link directed="true">
         <Variable name="Dec:EBUS_EUS" />
@@ -463,27 +463,27 @@
       </Link>
       <Link directed="true">
         <Variable name="Dec:EBUS_EUS" />
-        <Variable name="C: EBUS" />
+        <Variable name="Cost:EBUS" />
       </Link>
       <Link directed="true">
         <Variable name="Dec:EBUS_EUS" />
-        <Variable name="C: EUS" />
+        <Variable name="Cost:EUS" />
       </Link>
       <Link directed="true">
         <Variable name="Treatment" />
-        <Variable name="C: Treatment" />
+        <Variable name="Cost:Treatment" />
       </Link>
       <Link directed="true">
         <Variable name="Treatment" />
-        <Variable name="QALE" />
+        <Variable name="Net_QALE" />
       </Link>
       <Link directed="true">
         <Variable name="Treatment" />
-        <Variable name="Treatment_Sv" />
+        <Variable name="Treatment_Survival" />
       </Link>
       <Link directed="true">
-        <Variable name="Treatment_Sv" />
-        <Variable name="QALE" />
+        <Variable name="Treatment_Survival" />
+        <Variable name="Net_QALE" />
       </Link>
     </Links>
     <Potentials>
@@ -547,27 +547,27 @@
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="MED_Sv" />
+          <Variable name="MED_Survival" />
           <Variable name="Dec:MED" />
         </Variables>
-        <Values>0.0 1.0 8.045896592737689E-4 0.9991954103407262</Values>
+        <Values>0.0 1.0 0.001 0.999</Values>
       </Potential>
       <Potential type="Tree/ADD" role="utility">
-        <UtilityVariable name="QALE" />
+        <UtilityVariable name="Net_QALE" />
         <Variables>
           <Variable name="N2_N3" />
           <Variable name="Treatment" />
-          <Variable name="MED_Sv" />
-          <Variable name="Treatment_Sv" />
+          <Variable name="MED_Survival" />
+          <Variable name="Treatment_Survival" />
         </Variables>
-        <TopVariable name="MED_Sv" />
+        <TopVariable name="MED_Survival" />
         <Branches>
           <Branch>
             <States>
               <State name="no" />
             </States>
             <Potential type="Table">
-              <UtilityVariable name="QALE" />
+              <UtilityVariable name="Net_QALE" />
               <Values>0.0</Values>
             </Potential>
           </Branch>
@@ -576,21 +576,21 @@
               <State name="yes" />
             </States>
             <Potential type="Tree/ADD">
-              <UtilityVariable name="QALE" />
+              <UtilityVariable name="Net_QALE" />
               <Variables>
                 <Variable name="N2_N3" />
                 <Variable name="Treatment" />
-                <Variable name="MED_Sv" />
-                <Variable name="Treatment_Sv" />
+                <Variable name="MED_Survival" />
+                <Variable name="Treatment_Survival" />
               </Variables>
-              <TopVariable name="Treatment_Sv" />
+              <TopVariable name="Treatment_Survival" />
               <Branches>
                 <Branch>
                   <States>
                     <State name="no" />
                   </States>
                   <Potential type="Table">
-                    <UtilityVariable name="QALE" />
+                    <UtilityVariable name="Net_QALE" />
                     <Values>0.0</Values>
                   </Potential>
                 </Branch>
@@ -599,12 +599,12 @@
                     <State name="yes" />
                   </States>
                   <Potential type="Table">
-                    <UtilityVariable name="QALE" />
+                    <UtilityVariable name="Net_QALE" />
                     <Variables>
                       <Variable name="N2_N3" />
                       <Variable name="Treatment" />
                     </Variables>
-                    <Values>2.0833333333 0.4166666667 2.64 1.25 5.75 1.1666666667</Values>
+                    <Values>2.08 0.42 2.64 1.25 5.75 1.17</Values>
                   </Potential>
                 </Branch>
               </Branches>
@@ -617,15 +617,15 @@
         <Variables>
           <Variable name="Dec:TBNA" />
         </Variables>
-        <Values>0.0 -1.083333E-4</Values>
+        <Values>0.0 -1.08E-4</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="MED_Morbidity" />
         <Variables>
           <Variable name="Dec:MED" />
-          <Variable name="MED_Sv" />
+          <Variable name="MED_Survival" />
         </Variables>
-        <Values>0.0 0.0 0.0 -8.333333333333334E-4</Values>
+        <Values>0.0 0.0 0.0 -8.33E-4</Values>
       </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="EUS_Morbidity" />
@@ -639,122 +639,61 @@
         <Variables>
           <Variable name="Dec:EBUS_EUS" />
         </Variables>
-        <Values>0.0 0.0 -2.0833333333333333E-5 -2.0833333333333333E-5</Values>
+        <Values>0.0 0.0 -2.1E-5 -2.1E-5</Values>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="C: CT_scan" />
+        <UtilityVariable name="Cost:CT_scan" />
         <Values>199.00000000000003</Values>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="C: TBNA" />
+        <UtilityVariable name="Cost:TBNA" />
         <Variables>
           <Variable name="Dec:TBNA" />
         </Variables>
         <Values>0.0 80.0</Values>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="C: EBUS" />
+        <UtilityVariable name="Cost:EBUS" />
         <Variables>
           <Variable name="Dec:EBUS_EUS" />
         </Variables>
         <Values>0.0 0.0 620.0000000000001 620.0000000000001</Values>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="C: EUS" />
+        <UtilityVariable name="Cost:EUS" />
         <Variables>
           <Variable name="Dec:EBUS_EUS" />
         </Variables>
         <Values>0.0 620.0000000000001 0.0 620.0000000000001</Values>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="C: MED" />
+        <UtilityVariable name="Cost:MED" />
         <Variables>
           <Variable name="Dec:MED" />
         </Variables>
         <Values>0.0 3000.000000000001</Values>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="C: PET" />
+        <UtilityVariable name="Cost:PET" />
         <Variables>
           <Variable name="Dec:PET" />
         </Variables>
         <Values>0.0 1290.0000000000002</Values>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="C: Treatment" />
+        <UtilityVariable name="Cost:Treatment" />
         <Variables>
           <Variable name="Treatment" />
         </Variables>
-        <Values>0.01 4142.560846560847 9764.375000000002</Values>
+        <Values>0.0 4142.6 9764.4</Values>
       </Potential>
-      <Potential type="Tree/ADD" role="conditionalProbability">
+      <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="Treatment_Sv" />
+          <Variable name="Treatment_Survival" />
           <Variable name="Treatment" />
           <Variable name="N2_N3" />
         </Variables>
-        <TopVariable name="Treatment" />
-        <Branches>
-          <Branch>
-            <States>
-              <State name="palliative" />
-            </States>
-            <Potential type="Delta">
-              <Variables>
-                <Variable name="Treatment_Sv" />
-              </Variables>
-              <State>yes</State>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
-              <State name="chemotherapy" />
-            </States>
-            <Potential type="Table">
-              <Variables>
-                <Variable name="Treatment_Sv" />
-              </Variables>
-              <Values>0.02 0.98</Values>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
-              <State name="thoracotomy" />
-            </States>
-            <Potential type="Tree/ADD">
-              <Variables>
-                <Variable name="Treatment_Sv" />
-                <Variable name="Treatment" />
-                <Variable name="N2_N3" />
-              </Variables>
-              <TopVariable name="N2_N3" />
-              <Branches>
-                <Branch>
-                  <States>
-                    <State name="positive" />
-                  </States>
-                  <Potential type="Table">
-                    <Variables>
-                      <Variable name="Treatment_Sv" />
-                    </Variables>
-                    <Values>0.04 0.96</Values>
-                  </Potential>
-                </Branch>
-                <Branch>
-                  <States>
-                    <State name="negative" />
-                  </States>
-                  <Potential type="Table">
-                    <Variables>
-                      <Variable name="Treatment_Sv" />
-                    </Variables>
-                    <Values>0.022 0.978</Values>
-                  </Potential>
-                </Branch>
-              </Branches>
-            </Potential>
-          </Branch>
-        </Branches>
+        <Values>0.0 1.0 0.02 0.98 0.022 0.978 0.0 1.0 0.02 0.98 0.04 0.96</Values>
       </Potential>
     </Potentials>
   </ProbNet>
