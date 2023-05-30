@@ -10,17 +10,19 @@
       In this ID, when <i>Do test?</i> = <i>no </i>the probabilities for the 
       outcomes are the same for <i>Disease</i> = <i>present</i> as for <i>Disease</i> 
       = <i>absent</i>. This way the test does not contribute any information 
-      and its diagnostic value is null. Those probabilities (in this example 
-      we have arbitrarily chosen 0.75 and 0.25) are irrelevant: the expected 
-      utilities and the optimal policies are the same as if we had added a 
-      dummy state for <i>Result of test</i>. Even the probabilities of <i>Result 
-      of test</i> are the same for the optimal strategy, in which the test is 
-      done. Only if we impose the policy <i>Do test?</i> = <i>no</i> can we 
-      see any effect of those probabilities: as expected, the probabilities of <i>Result 
-      of test</i> for this sub-optimal strategy are just the probabilities we 
-      have arbitrarily chosen. One drawback of this ID is that its equivalent 
-      decision tree contains branches with non-null probability that should 
-      not be there.
+      and its diagnostic value is null. Those probabilities are irrelevant (in 
+      this example we have arbitrarily chosen 0.75 and 0.25) because when <i>Do 
+      test?</i> = <i>no </i>the expected utilities and the optimal policies do 
+      not depend on the &quot;result&quot; of the test, i.e., they are the same for <i>Result 
+      of test = positive</i> as for <i>Result of test = negative</i>, and the 
+      same as in the influence diagram that has a dummy state for <i>Result of 
+      test</i>. When evaluating this model, the posterior probabilities for <i>Result 
+      of test</i> are also the same as the influence diagram with a dummy 
+      state. Only if we impose the policy <i>Do test?</i> = <i>no</i> can we 
+      see any effect of the probabilities that we have arbitrarily chosen, as 
+      they will be the posterior probabilities of <i>Result of test</i>. One 
+      drawback of this ID is that its equivalent decision tree contains 
+      branches with non-null probability that should not be there.
     </p>
   </body>
 </html>]]></Comment>

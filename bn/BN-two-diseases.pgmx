@@ -12,15 +12,13 @@
     </p>
   </body>
 </html>]]></Comment>
-    <AdditionalProperties />
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
+    <Properties />
     <Variables>
       <Variable name="Virus A" type="finiteStates" role="chance">
         <Coordinates x="135" y="82" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Disease" />
-          <Property name="Relevance" value="9.0" />
-          <Property name="Title" value="A" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -28,11 +26,6 @@
       </Variable>
       <Variable name="Virus B" type="finiteStates" role="chance">
         <Coordinates x="346" y="83" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Disease" />
-          <Property name="Relevance" value="9.0" />
-          <Property name="Title" value="B" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -40,11 +33,6 @@
       </Variable>
       <Variable name="Disease 1" type="finiteStates" role="chance">
         <Coordinates x="244" y="212" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Disease" />
-          <Property name="Relevance" value="10.0" />
-          <Property name="Title" value="C" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -52,11 +40,6 @@
       </Variable>
       <Variable name="Disease 2" type="finiteStates" role="chance">
         <Coordinates x="556" y="216" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Disease" />
-          <Property name="Relevance" value="10.0" />
-          <Property name="Title" value="D" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -64,11 +47,6 @@
       </Variable>
       <Variable name="Symptom" type="finiteStates" role="chance">
         <Coordinates x="384" y="329" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Symptom" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="E" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -76,11 +54,6 @@
       </Variable>
       <Variable name="Sign" type="finiteStates" role="chance">
         <Coordinates x="163" y="446" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Sign" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="F" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -88,23 +61,13 @@
       </Variable>
       <Variable name="X-ray" type="finiteStates" role="chance">
         <Coordinates x="566" y="452" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Test" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="H" />
-        </AdditionalProperties>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="Ecography" type="finiteStates" role="chance">
+      <Variable name="Ultrasound" type="finiteStates" role="chance">
         <Coordinates x="795" y="452" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Test" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="I" />
-        </AdditionalProperties>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -112,11 +75,6 @@
       </Variable>
       <Variable name="Vaccination" type="finiteStates" role="chance">
         <Coordinates x="595" y="82" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Factor_de_riesgo" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="J" />
-        </AdditionalProperties>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -124,10 +82,6 @@
       </Variable>
       <Variable name="Anomaly" type="finiteStates" role="chance">
         <Coordinates x="664" y="330" />
-        <AdditionalProperties>
-          <Property name="Relevance" value="6.0" />
-          <Property name="Title" value="G" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -169,7 +123,7 @@
       </Link>
       <Link directed="true">
         <Variable name="Anomaly" />
-        <Variable name="Ecography" />
+        <Variable name="Ultrasound" />
       </Link>
     </Links>
     <Potentials>
@@ -246,7 +200,7 @@
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="Ecography" />
+          <Variable name="Ultrasound" />
           <Variable name="Anomaly" />
         </Variables>
         <Values>0.95 0.05 0.14 0.86</Values>
@@ -269,6 +223,19 @@
   <InferenceOptions>
     <MulticriteriaOptions>
       <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
     </MulticriteriaOptions>
   </InferenceOptions>
 </ProbModelXML>

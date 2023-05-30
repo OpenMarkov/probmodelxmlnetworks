@@ -71,12 +71,12 @@
   </ProbNet>
   <InferenceOptions>
     <MulticriteriaOptions>
-      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
       <Unicriterion>
         <Unit>€</Unit>
         <Scales>
           <Scale Criterion="Cost" Value="1.0" />
-          <Scale Criterion="Effectiveness" Value="30000.0" />
+          <Scale Criterion="Effectiveness" Value="25000.0" />
         </Scales>
       </Unicriterion>
       <CostEffectiveness>

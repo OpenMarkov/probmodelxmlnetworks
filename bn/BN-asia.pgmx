@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="BayesianNetwork">
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
     <AdditionalProperties>
       <Property name="Version" value="1.0" />
       <Property name="VisualPrecision" value="0.0" />
@@ -11,7 +14,7 @@
     <Variables>
       <Variable name="X-ray" type="finiteStates" role="chance">
         <Comment><![CDATA[Indica si el test de rayos X ha sido positivo]]></Comment>
-        <Coordinates x="214" y="397" />
+        <Coordinates x="159" y="419" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="X" />
@@ -22,7 +25,7 @@
         </States>
       </Variable>
       <Variable name="Bronchitis" type="finiteStates" role="chance">
-        <Coordinates x="701" y="216" />
+        <Coordinates x="613" y="252" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="B" />
@@ -33,7 +36,7 @@
         </States>
       </Variable>
       <Variable name="Dyspnea" type="finiteStates" role="chance">
-        <Coordinates x="509" y="400" />
+        <Coordinates x="402" y="420" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="D" />
@@ -44,7 +47,7 @@
         </States>
       </Variable>
       <Variable name="VisitToAsia" type="finiteStates" role="chance">
-        <Coordinates x="204" y="55" />
+        <Coordinates x="159" y="72" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="A" />
@@ -55,7 +58,7 @@
         </States>
       </Variable>
       <Variable name="Smoker" type="finiteStates" role="chance">
-        <Coordinates x="625" y="61" />
+        <Coordinates x="582" y="75" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="S" />
@@ -66,7 +69,7 @@
         </States>
       </Variable>
       <Variable name="LungCancer" type="finiteStates" role="chance">
-        <Coordinates x="444" y="163" />
+        <Coordinates x="401" y="177" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="L" />
@@ -77,7 +80,7 @@
         </States>
       </Variable>
       <Variable name="Tuberculosis" type="finiteStates" role="chance">
-        <Coordinates x="202" y="163" />
+        <Coordinates x="159" y="177" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="T" />
@@ -88,7 +91,7 @@
         </States>
       </Variable>
       <Variable name="TuberculosisOrCancer" type="finiteStates" role="chance">
-        <Coordinates x="325" y="284" />
+        <Coordinates x="280" y="298" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
           <Property name="Title" value="E" />
@@ -195,6 +198,19 @@
   <InferenceOptions>
     <MulticriteriaOptions>
       <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
     </MulticriteriaOptions>
   </InferenceOptions>
 </ProbModelXML>

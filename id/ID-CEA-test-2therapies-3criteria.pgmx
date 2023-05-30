@@ -207,7 +207,7 @@
         <Scales>
           <Scale Criterion="direct costs" Value="-1.0" />
           <Scale Criterion="private costs" Value="0.0" />
-          <Scale Criterion="effectiveness" Value="30000.0" />
+          <Scale Criterion="effectiveness" Value="25000.0" />
         </Scales>
       </Unicriterion>
       <CostEffectiveness>

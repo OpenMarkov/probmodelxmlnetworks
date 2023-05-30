@@ -6,17 +6,16 @@
       <Criterion name="Cost" unit="£" />
       <Criterion name="Effectiveness" unit="QALY" />
     </DecisionCriteria>
-    <AdditionalProperties />
     <Variables>
       <Variable name="Disease" type="finiteStates" role="chance">
-        <Coordinates x="246" y="53" />
+        <Coordinates x="270" y="51" />
         <States>
           <State name="absent" />
           <State name="present" />
         </States>
       </Variable>
       <Variable name="New test" type="finiteStates" role="chance">
-        <Coordinates x="428" y="406" />
+        <Coordinates x="471" y="377" />
         <States>
           <State name="not done" />
           <State name="negative" />
@@ -24,20 +23,20 @@
         </States>
       </Variable>
       <Variable name="Dec: New test" type="finiteStates" role="decision">
-        <Coordinates x="657" y="315" />
+        <Coordinates x="684" y="273" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="C: Test" type="numeric" role="utility">
-        <Coordinates x="888" y="409" />
+        <Coordinates x="915" y="379" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="Therapy" type="finiteStates" role="decision">
-        <Coordinates x="431" y="561" />
+        <Coordinates x="471" y="512" />
         <States>
           <State name="no" />
           <State name="therapy 1" />
@@ -55,19 +54,19 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="179" y="689" />
+        <Coordinates x="270" y="650" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Effectiveness" />
       </Variable>
       <Variable name="C: Therapy" type="numeric" role="utility">
-        <Coordinates x="742" y="696" />
+        <Coordinates x="634" y="655" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
       </Variable>
       <Variable name="Test" type="finiteStates" role="chance">
-        <Coordinates x="457" y="191" />
+        <Coordinates x="477" y="167" />
         <States>
           <State name="not done" />
           <State name="negative" />
@@ -75,14 +74,14 @@
         </States>
       </Variable>
       <Variable name="Dec: Test" type="finiteStates" role="decision">
-        <Coordinates x="664" y="65" />
+        <Coordinates x="685" y="66" />
         <States>
           <State name="no" />
           <State name="yes" />
         </States>
       </Variable>
       <Variable name="C: Cheap test" type="numeric" role="utility">
-        <Coordinates x="881" y="164" />
+        <Coordinates x="897" y="164" />
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Cost" />
@@ -236,7 +235,7 @@
         <Unit>£</Unit>
         <Scales>
           <Scale Criterion="Cost" Value="-1.0" />
-          <Scale Criterion="Effectiveness" Value="30000.0" />
+          <Scale Criterion="Effectiveness" Value="25000.0" />
         </Scales>
       </Unicriterion>
       <CostEffectiveness>

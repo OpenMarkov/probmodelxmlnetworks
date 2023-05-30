@@ -1,24 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="BayesianNetwork">
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
     <Variables>
       <Variable name="HISTORY" type="finiteStates" role="chance">
-        <Coordinates x="173" y="258" />
+        <Coordinates x="245" y="293" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="CVP" type="finiteStates" role="chance">
-        <Coordinates x="76" y="274" />
+        <Coordinates x="148" y="309" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -26,11 +27,10 @@
         </States>
       </Variable>
       <Variable name="PCWP" type="finiteStates" role="chance">
-        <Coordinates x="508" y="13" />
+        <Coordinates x="580" y="48" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -38,22 +38,20 @@
         </States>
       </Variable>
       <Variable name="HYPOVOLEMIA" type="finiteStates" role="chance">
-        <Coordinates x="342" y="69" />
+        <Coordinates x="414" y="104" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="LVEDVOLUME" type="finiteStates" role="chance">
-        <Coordinates x="111" y="82" />
+        <Coordinates x="183" y="117" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -61,22 +59,20 @@
         </States>
       </Variable>
       <Variable name="LVFAILURE" type="finiteStates" role="chance">
-        <Coordinates x="283" y="13" />
+        <Coordinates x="355" y="48" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="STROKEVOLUME" type="finiteStates" role="chance">
-        <Coordinates x="129" y="424" />
+        <Coordinates x="201" y="459" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -84,22 +80,20 @@
         </States>
       </Variable>
       <Variable name="ERRLOWOUTPUT" type="finiteStates" role="chance">
-        <Coordinates x="30" y="387" />
+        <Coordinates x="102" y="422" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="HRBP" type="finiteStates" role="chance">
-        <Coordinates x="19" y="331" />
+        <Coordinates x="91" y="366" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -107,11 +101,10 @@
         </States>
       </Variable>
       <Variable name="HREKG" type="finiteStates" role="chance">
-        <Coordinates x="570" y="49" />
+        <Coordinates x="642" y="84" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -119,22 +112,20 @@
         </States>
       </Variable>
       <Variable name="ERRCAUTER" type="finiteStates" role="chance">
-        <Coordinates x="509" y="101" />
+        <Coordinates x="581" y="136" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="HRSAT" type="finiteStates" role="chance">
-        <Coordinates x="534" y="198" />
+        <Coordinates x="606" y="233" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -142,33 +133,30 @@
         </States>
       </Variable>
       <Variable name="INSUFFANESTH" type="finiteStates" role="chance">
-        <Coordinates x="460" y="355" />
+        <Coordinates x="532" y="390" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="ANAPHYLAXIS" type="finiteStates" role="chance">
-        <Coordinates x="312" y="428" />
+        <Coordinates x="384" y="463" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="TPR" type="finiteStates" role="chance">
-        <Coordinates x="252" y="378" />
+        <Coordinates x="324" y="413" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -176,11 +164,10 @@
         </States>
       </Variable>
       <Variable name="EXPCO2" type="finiteStates" role="chance">
-        <Coordinates x="489" y="301" />
+        <Coordinates x="561" y="336" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -189,22 +176,20 @@
         </States>
       </Variable>
       <Variable name="KINKEDTUBE" type="finiteStates" role="chance">
-        <Coordinates x="349" y="358" />
+        <Coordinates x="421" y="393" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="MINVOL" type="finiteStates" role="chance">
-        <Coordinates x="242" y="338" />
+        <Coordinates x="314" y="373" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -213,22 +198,20 @@
         </States>
       </Variable>
       <Variable name="FIO2" type="finiteStates" role="chance">
-        <Coordinates x="290" y="297" />
+        <Coordinates x="362" y="332" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="NORMAL" />
           <State name="LOW" />
         </States>
       </Variable>
       <Variable name="PVSAT" type="finiteStates" role="chance">
-        <Coordinates x="371" y="286" />
+        <Coordinates x="443" y="321" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -236,11 +219,10 @@
         </States>
       </Variable>
       <Variable name="SAO2" type="finiteStates" role="chance">
-        <Coordinates x="361" y="209" />
+        <Coordinates x="433" y="244" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -248,11 +230,10 @@
         </States>
       </Variable>
       <Variable name="PAP" type="finiteStates" role="chance">
-        <Coordinates x="478" y="187" />
+        <Coordinates x="550" y="222" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -260,33 +241,30 @@
         </States>
       </Variable>
       <Variable name="PULMEMBOLUS" type="finiteStates" role="chance">
-        <Coordinates x="350" y="189" />
+        <Coordinates x="422" y="224" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="SHUNT" type="finiteStates" role="chance">
-        <Coordinates x="34" y="230" />
+        <Coordinates x="106" y="265" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
         </States>
       </Variable>
       <Variable name="INTUBATION" type="finiteStates" role="chance">
-        <Coordinates x="240" y="220" />
+        <Coordinates x="312" y="255" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="ONESIDED" />
           <State name="ESOPHAGEAL" />
@@ -294,11 +272,10 @@
         </States>
       </Variable>
       <Variable name="PRESS" type="finiteStates" role="chance">
-        <Coordinates x="30" y="154" />
+        <Coordinates x="102" y="189" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -307,22 +284,20 @@
         </States>
       </Variable>
       <Variable name="DISCONNECT" type="finiteStates" role="chance">
-        <Coordinates x="92" y="27" />
+        <Coordinates x="164" y="62" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="FALSE" />
           <State name="TRUE" />
         </States>
       </Variable>
       <Variable name="MINVOLSET" type="finiteStates" role="chance">
-        <Coordinates x="40" y="66" />
+        <Coordinates x="112" y="101" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -330,11 +305,10 @@
         </States>
       </Variable>
       <Variable name="VENTMACH" type="finiteStates" role="chance">
-        <Coordinates x="424" y="45" />
+        <Coordinates x="496" y="80" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -343,11 +317,10 @@
         </States>
       </Variable>
       <Variable name="VENTTUBE" type="finiteStates" role="chance">
-        <Coordinates x="286" y="48" />
+        <Coordinates x="358" y="83" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -356,11 +329,10 @@
         </States>
       </Variable>
       <Variable name="VENTLUNG" type="finiteStates" role="chance">
-        <Coordinates x="265" y="104" />
+        <Coordinates x="337" y="139" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -369,11 +341,10 @@
         </States>
       </Variable>
       <Variable name="VENTALV" type="finiteStates" role="chance">
-        <Coordinates x="139" y="140" />
+        <Coordinates x="211" y="175" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -382,11 +353,10 @@
         </States>
       </Variable>
       <Variable name="ARTCO2" type="finiteStates" role="chance">
-        <Coordinates x="267" y="138" />
+        <Coordinates x="339" y="173" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -394,22 +364,20 @@
         </States>
       </Variable>
       <Variable name="CATECHOL" type="finiteStates" role="chance">
-        <Coordinates x="451" y="112" />
+        <Coordinates x="523" y="147" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
         </States>
       </Variable>
       <Variable name="HR" type="finiteStates" role="chance">
-        <Coordinates x="147" y="216" />
+        <Coordinates x="219" y="251" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -417,11 +385,10 @@
         </States>
       </Variable>
       <Variable name="CO" type="finiteStates" role="chance">
-        <Coordinates x="110" y="329" />
+        <Coordinates x="182" y="364" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -429,11 +396,10 @@
         </States>
       </Variable>
       <Variable name="BP" type="finiteStates" role="chance">
-        <Coordinates x="201" y="432" />
+        <Coordinates x="273" y="467" />
         <AdditionalProperties>
           <Property name="Relevance" value="7.0" />
         </AdditionalProperties>
-        <Precision>0.01</Precision>
         <States>
           <State name="HIGH" />
           <State name="NORMAL" />
@@ -898,8 +864,22 @@
       </Potential>
     </Potentials>
   </ProbNet>
-  <Evidence>
-    <EvidenceCase />
-  </Evidence>
+  <InferenceOptions>
+    <MulticriteriaOptions>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
+    </MulticriteriaOptions>
+  </InferenceOptions>
 </ProbModelXML>
-

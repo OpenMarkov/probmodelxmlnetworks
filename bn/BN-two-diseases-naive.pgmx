@@ -12,15 +12,13 @@
     </p>
   </body>
 </html>]]></Comment>
-    <AdditionalProperties />
+    <DecisionCriteria>
+      <Criterion name="---" unit="---" />
+    </DecisionCriteria>
+    <Properties />
     <Variables>
       <Variable name="Virus A" type="finiteStates" role="chance">
         <Coordinates x="134" y="200" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Disease" />
-          <Property name="Relevance" value="9.0" />
-          <Property name="Title" value="A" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -28,11 +26,6 @@
       </Variable>
       <Variable name="Virus B" type="finiteStates" role="chance">
         <Coordinates x="171" y="288" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Disease" />
-          <Property name="Relevance" value="9.0" />
-          <Property name="Title" value="B" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -40,11 +33,6 @@
       </Variable>
       <Variable name="Symptom" type="finiteStates" role="chance">
         <Coordinates x="454" y="387" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Symptom" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="E" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -52,11 +40,6 @@
       </Variable>
       <Variable name="Sign" type="finiteStates" role="chance">
         <Coordinates x="667" y="371" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Sign" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="F" />
-        </AdditionalProperties>
         <States>
           <State name="absent" />
           <State name="present" />
@@ -64,23 +47,13 @@
       </Variable>
       <Variable name="X-ray" type="finiteStates" role="chance">
         <Coordinates x="749" y="290" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Test" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="H" />
-        </AdditionalProperties>
         <States>
           <State name="negative" />
           <State name="positive" />
         </States>
       </Variable>
-      <Variable name="Ecography" type="finiteStates" role="chance">
+      <Variable name="Ultrasound" type="finiteStates" role="chance">
         <Coordinates x="797" y="206" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Test" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="I" />
-        </AdditionalProperties>
         <States>
           <State name="negative" />
           <State name="positive" />
@@ -88,11 +61,6 @@
       </Variable>
       <Variable name="Vaccination" type="finiteStates" role="chance">
         <Coordinates x="244" y="371" />
-        <AdditionalProperties>
-          <Property name="Purpose" value="Factor_de_riesgo" />
-          <Property name="Relevance" value="7.0" />
-          <Property name="Title" value="J" />
-        </AdditionalProperties>
         <States>
           <State name="no" />
           <State name="yes" />
@@ -134,7 +102,7 @@
       </Link>
       <Link directed="true">
         <Variable name="Diagnosis" />
-        <Variable name="Ecography" />
+        <Variable name="Ultrasound" />
       </Link>
     </Links>
     <Potentials>
@@ -175,7 +143,7 @@
       </Potential>
       <Potential type="Table" role="conditionalProbability">
         <Variables>
-          <Variable name="Ecography" />
+          <Variable name="Ultrasound" />
           <Variable name="Diagnosis" />
         </Variables>
         <Values>0.9419 0.0581 0.1562 0.8438 0.9419 0.0581</Values>
@@ -198,6 +166,19 @@
   <InferenceOptions>
     <MulticriteriaOptions>
       <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
+      <Unicriterion>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+      </Unicriterion>
+      <CostEffectiveness>
+        <Scales>
+          <Scale Criterion="---" Value="1.0" />
+        </Scales>
+        <CE_Criteria>
+          <CE_Criterion Criterion="---" Value="Cost" />
+        </CE_Criteria>
+      </CostEffectiveness>
     </MulticriteriaOptions>
   </InferenceOptions>
 </ProbModelXML>

@@ -7,7 +7,7 @@
       <Criterion name="Effectiveness" unit="QALY" />
     </DecisionCriteria>
     <TimeUnit unit="YEAR" Value="1.0" />
-    <AdditionalProperties />
+    <Properties />
     <Variables>
       <Variable name="Do FOBT" timeSlice="0" type="finiteStates" role="chance">
         <Coordinates x="442" y="331" />
@@ -2463,7 +2463,7 @@
   </ProbNet>
   <InferenceOptions>
     <MulticriteriaOptions>
-      <SelectedAnalysisType>COST_EFFECTIVENESS</SelectedAnalysisType>
+      <SelectedAnalysisType>UNICRITERION</SelectedAnalysisType>
       <Unicriterion>
         <Unit>QALY</Unit>
         <Scales>
@@ -2483,7 +2483,7 @@
       </CostEffectiveness>
     </MulticriteriaOptions>
     <TemporalOptions>
-      <Slices>70</Slices>
+      <Slices>40</Slices>
       <Transition>BEGINNING</Transition>
       <DiscountRates>
         <DiscountRate Criterion="Cost" value="0.03" unit="YEAR" />
@@ -2494,10 +2494,10 @@
   <Evidence>
     <EvidenceCase>
       <Finding variable="State [0]" state="normal epithelium" />
-      <Finding variable="Age [0]" numericValue="30.0" />
       <Finding variable="CRC stage [0]" state="none" />
-      <Finding variable="Time since colonoscopy [0]" state="never done" />
+      <Finding variable="Age [0]" numericValue="30.0" />
       <Finding variable="Time since last FOB test [0]" state="never done" />
+      <Finding variable="Time since colonoscopy [0]" state="never done" />
     </EvidenceCase>
   </Evidence>
 </ProbModelXML>

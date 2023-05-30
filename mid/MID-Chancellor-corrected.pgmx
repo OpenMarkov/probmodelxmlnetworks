@@ -94,7 +94,7 @@
       <Criterion name="effectiveness" />
     </DecisionCriteria>
     <TimeUnit unit="YEAR" Value="1.0" />
-    <AdditionalProperties />
+    <Properties />
     <Variables>
       <Variable name="State" timeSlice="0" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
