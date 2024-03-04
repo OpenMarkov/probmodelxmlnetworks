@@ -30,7 +30,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="925" y="36" />
+        <Coordinates x="937" y="35" />
         <States>
           <State name="female" />
           <State name="male" />
@@ -65,7 +65,7 @@
     </p>
   </body>
 </html>]]></Comment>
-        <Coordinates x="1021" y="36" />
+        <Coordinates x="1035" y="36" />
         <Unit />
         <Precision>1.0</Precision>
         <Thresholds>
@@ -4450,9 +4450,9 @@
   <Evidence>
     <EvidenceCase>
       <Finding variable="Alive [0]" state="yes" />
-      <Finding variable="Internal device 2 age [0]" state="0" />
       <Finding variable="Age [0]" numericValue="1.0" />
       <Finding variable="Processor 2 age [0]" state="0" />
+      <Finding variable="Internal device 2 age [0]" state="0" />
     </EvidenceCase>
   </Evidence>
 </ProbModelXML>

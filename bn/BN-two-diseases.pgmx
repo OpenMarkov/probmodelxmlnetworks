@@ -15,7 +15,6 @@
     <DecisionCriteria>
       <Criterion name="---" unit="---" />
     </DecisionCriteria>
-    <Properties />
     <Variables>
       <Variable name="Virus A" type="finiteStates" role="chance">
         <Coordinates x="135" y="82" />
