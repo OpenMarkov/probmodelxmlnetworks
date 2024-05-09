@@ -1,14 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="MID">
-    <Comment showWhenOpeningNetwork="false"><![CDATA[<html>
+    <Comment showWhenOpeningNetwork="true"><![CDATA[<html>
   <head>
     
   </head>
   <body>
-    We have included the cost of fixing the processor 2 into the maintenance 
-    costs (because it was included in the survey). We have not included the 
-    yearly tuning costs because we assume they are covered by the manufacturer.
+    <p style="margin-top: 0">
+      MID for analyzing the cost-effectiveness of a pediatric bilateral 
+      cochlear implantation in Spain.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Reference:
+    </p>
+    <p style="margin-top: 0">
+      P&#233;rez-Mart&#237;n J, Artaso MA, D&#237;ez FJ.
+    </p>
+    <p style="margin-top: 0">
+      Cost-effectiveness of pediatric bilateral cochlear implantation in Spain
+    </p>
+    <p style="margin-top: 0">
+      <i>Laryngoscope</i> 2017;127:2866-2872.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Built in June 2015.
+    </p>
+    <p style="margin-top: 0">
+      Revised: 26 May 2016.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Open the properties dialog of each node to obtain additional 
+      information. See also the chapter on MIDs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      tutorial</a>.
+    </p>
   </body>
 </html>]]></Comment>
     <DecisionCriteria>
@@ -17,7 +50,6 @@
       <Criterion name="Effectiveness" unit="QALY" />
     </DecisionCriteria>
     <TimeUnit unit="YEAR" Value="1.0" />
-    <Properties />
     <Variables>
       <Variable name="Gender" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
@@ -223,6 +255,105 @@
           <State name="yes" />
         </States>
       </Variable>
+      <Variable name="Elective non use 2" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Elective non use of the second cochlear implant
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="1393" y="237" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="External device 2 failure" timeSlice="0" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Failure of the external device that requires its replacement. This node 
+      does not include failures that can be repaired, because they are 
+      considered as maintenance costs.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="266" y="568" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Processor 2 age" timeSlice="0" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Age of the second external device in the current slice
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="109" y="627" />
+        <States>
+          <State name="0" />
+          <State name="1" />
+          <State name="2" />
+          <State name="3" />
+          <State name="4" />
+          <State name="5" />
+          <State name="6" />
+          <State name="7+" />
+        </States>
+      </Variable>
+      <Variable name="Processor 2 age" timeSlice="1" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Age of the second external device in the current slice
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="433" y="625" />
+        <States>
+          <State name="0" />
+          <State name="1" />
+          <State name="2" />
+          <State name="3" />
+          <State name="4" />
+          <State name="5" />
+          <State name="6" />
+          <State name="7+" />
+        </States>
+      </Variable>
+      <Variable name="CS: Processor 2 replace" timeSlice="0" type="numeric" role="utility">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Cost of replacing the external processor of the second implant. In Spain 
+      it is replaced by the health system when it is 7 or more y.o. and fails.
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="180" y="696" />
+        <Unit />
+        <Precision>0.01</Precision>
+        <Criterion name="Cost HCS" />
+      </Variable>
       <Variable name="Internal device 2 failure" timeSlice="0" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
   <head>
@@ -351,6 +482,58 @@
         <Precision>0.01</Precision>
         <Criterion name="Cost HCS" />
       </Variable>
+      <Variable name="Major complic 1" timeSlice="0" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Major medical/surgical complication in the first implanted ear, other 
+      than the failure of the internal device. Following Bond et al. [2007], 
+      &quot;a major complication is defined as one which leads to revision surgery 
+      under general anaesthetic&quot;--see also [Summerfield et al., 2010].
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="829" y="375" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Explant 1" timeSlice="0" type="finiteStates" role="chance">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      Permanent explantation of the first cochlear implant. See comment on <i>Major 
+      complic 1</i>. Wang et al. [2014]
+    </p>
+  </body>
+</html>]]></Comment>
+        <Coordinates x="1032" y="377" />
+        <States>
+          <State name="no" />
+          <State name="yes" />
+        </States>
+      </Variable>
+      <Variable name="Internal device 1 age" timeSlice="0" type="finiteStates" role="chance">
+        <Coordinates x="654" y="266" />
+        <States>
+          <State name="0" />
+          <State name="1+" />
+        </States>
+      </Variable>
+      <Variable name="Internal device 1 age" timeSlice="1" type="finiteStates" role="chance">
+        <Coordinates x="915" y="266" />
+        <States>
+          <State name="0" />
+          <State name="1+" />
+        </States>
+      </Variable>
       <Variable name="CS: Surgery" type="numeric" role="utility">
         <Comment><![CDATA[<html>
   <head>
@@ -414,88 +597,6 @@
         <Unit />
         <Precision>0.01</Precision>
         <Criterion name="Effectiveness" />
-      </Variable>
-      <Variable name="Processor 2 age" timeSlice="0" type="finiteStates" role="chance">
-        <Comment><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    <p style="margin-top: 0">
-      Age of the second external device in the current slice
-    </p>
-  </body>
-</html>]]></Comment>
-        <Coordinates x="109" y="627" />
-        <States>
-          <State name="0" />
-          <State name="1" />
-          <State name="2" />
-          <State name="3" />
-          <State name="4" />
-          <State name="5" />
-          <State name="6" />
-          <State name="7+" />
-        </States>
-      </Variable>
-      <Variable name="External device 2 failure" timeSlice="0" type="finiteStates" role="chance">
-        <Comment><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    <p style="margin-top: 0">
-      Failure of the external device that requires its replacement. This node 
-      does not include failures that can be repaired, because they are 
-      considered as maintenance costs.
-    </p>
-  </body>
-</html>]]></Comment>
-        <Coordinates x="266" y="568" />
-        <States>
-          <State name="no" />
-          <State name="yes" />
-        </States>
-      </Variable>
-      <Variable name="Processor 2 age" timeSlice="1" type="finiteStates" role="chance">
-        <Comment><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    <p style="margin-top: 0">
-      Age of the second external device in the current slice
-    </p>
-  </body>
-</html>]]></Comment>
-        <Coordinates x="433" y="625" />
-        <States>
-          <State name="0" />
-          <State name="1" />
-          <State name="2" />
-          <State name="3" />
-          <State name="4" />
-          <State name="5" />
-          <State name="6" />
-          <State name="7+" />
-        </States>
-      </Variable>
-      <Variable name="CS: Processor 2 replace" timeSlice="0" type="numeric" role="utility">
-        <Comment><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    <p style="margin-top: 0">
-      Cost of replacing the external processor of the second implant. In Spain 
-      it is replaced by the health system when it is 7 or more y.o. and fails.
-    </p>
-  </body>
-</html>]]></Comment>
-        <Coordinates x="180" y="696" />
-        <Unit />
-        <Precision>0.01</Precision>
-        <Criterion name="Cost HCS" />
       </Variable>
     </Variables>
     <Links>
@@ -569,6 +670,10 @@
       </Link>
       <Link directed="true">
         <Variable name="Implants used" timeSlice="0" />
+        <Variable name="External device 2 failure" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Implants used" timeSlice="0" />
         <Variable name="Internal device 2 failure" timeSlice="0" />
       </Link>
       <Link directed="true">
@@ -581,15 +686,39 @@
       </Link>
       <Link directed="true">
         <Variable name="Implants used" timeSlice="0" />
-        <Variable name="ΔQoL 0-&gt;1" timeSlice="0" />
+        <Variable name="Major complic 1" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Implants used" timeSlice="0" />
-        <Variable name="External device 2 failure" timeSlice="0" />
+        <Variable name="ΔQoL 0-&gt;1" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Explant 2" timeSlice="0" />
         <Variable name="Implants used" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Elective non use 2" />
+        <Variable name="Implants used" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="External device 2 failure" timeSlice="0" />
+        <Variable name="CS: Processor 2 replace" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="External device 2 failure" timeSlice="0" />
+        <Variable name="Processor 2 age" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Processor 2 age" timeSlice="0" />
+        <Variable name="Processor 2 age" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Processor 2 age" timeSlice="0" />
+        <Variable name="CS: Processor 2 replace" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Processor 2 age" timeSlice="0" />
+        <Variable name="External device 2 failure" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="Internal device 2 failure" timeSlice="0" />
@@ -620,6 +749,22 @@
         <Variable name="Major complic 2" timeSlice="0" />
       </Link>
       <Link directed="true">
+        <Variable name="Major complic 1" timeSlice="0" />
+        <Variable name="Explant 1" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Explant 1" timeSlice="0" />
+        <Variable name="Implants used" timeSlice="1" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Internal device 1 age" timeSlice="0" />
+        <Variable name="Major complic 1" timeSlice="0" />
+      </Link>
+      <Link directed="true">
+        <Variable name="Internal device 1 age" timeSlice="0" />
+        <Variable name="Internal device 1 age" timeSlice="1" />
+      </Link>
+      <Link directed="true">
         <Variable name="Intervention applied" />
         <Variable name="CS: Device" />
       </Link>
@@ -630,26 +775,6 @@
       <Link directed="true">
         <Variable name="Intervention applied" />
         <Variable name="CS: Habilitation" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Processor 2 age" timeSlice="0" />
-        <Variable name="Processor 2 age" timeSlice="1" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Processor 2 age" timeSlice="0" />
-        <Variable name="External device 2 failure" timeSlice="0" />
-      </Link>
-      <Link directed="true">
-        <Variable name="Processor 2 age" timeSlice="0" />
-        <Variable name="CS: Processor 2 replace" timeSlice="0" />
-      </Link>
-      <Link directed="true">
-        <Variable name="External device 2 failure" timeSlice="0" />
-        <Variable name="CS: Processor 2 replace" timeSlice="0" />
-      </Link>
-      <Link directed="true">
-        <Variable name="External device 2 failure" timeSlice="0" />
-        <Variable name="Processor 2 age" timeSlice="1" />
       </Link>
     </Links>
     <Potentials>
@@ -3497,13 +3622,274 @@
           </Branch>
         </Branches>
       </Potential>
-      <Potential type="Uniform" role="conditionalProbability">
+      <Potential type="Tree/ADD" role="conditionalProbability">
         <Variables>
           <Variable name="Implants used" timeSlice="1" />
           <Variable name="Alive" timeSlice="1" />
           <Variable name="Implants used" timeSlice="0" />
           <Variable name="Explant 2" timeSlice="0" />
+          <Variable name="Elective non use 2" />
+          <Variable name="Explant 1" timeSlice="0" />
         </Variables>
+        <TopVariable name="Alive" timeSlice="1" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="no" />
+            </States>
+            <Potential type="Delta">
+              <Variables>
+                <Variable name="Implants used" timeSlice="1" />
+              </Variables>
+              <State>none</State>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="yes" />
+            </States>
+            <Potential type="Tree/ADD">
+              <Variables>
+                <Variable name="Implants used" timeSlice="1" />
+                <Variable name="Implants used" timeSlice="0" />
+                <Variable name="Explant 2" timeSlice="0" />
+                <Variable name="Elective non use 2" />
+                <Variable name="Explant 1" timeSlice="0" />
+              </Variables>
+              <TopVariable name="Implants used" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="none" />
+                  </States>
+                  <Potential type="Delta">
+                    <Variables>
+                      <Variable name="Implants used" timeSlice="1" />
+                    </Variables>
+                    <State>none</State>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="both implants" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <Variables>
+                      <Variable name="Implants used" timeSlice="1" />
+                      <Variable name="Explant 2" timeSlice="0" />
+                      <Variable name="Elective non use 2" />
+                      <Variable name="Explant 1" timeSlice="0" />
+                    </Variables>
+                    <TopVariable name="Explant 1" timeSlice="0" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="no" />
+                        </States>
+                        <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="Implants used" timeSlice="1" />
+                            <Variable name="Explant 2" timeSlice="0" />
+                            <Variable name="Elective non use 2" />
+                          </Variables>
+                          <TopVariable name="Explant 2" timeSlice="0" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="no" />
+                              </States>
+                              <Potential type="Tree/ADD">
+                                <Variables>
+                                  <Variable name="Implants used" timeSlice="1" />
+                                  <Variable name="Elective non use 2" />
+                                </Variables>
+                                <TopVariable name="Elective non use 2" />
+                                <Branches>
+                                  <Branch>
+                                    <States>
+                                      <State name="no" />
+                                    </States>
+                                    <Potential type="Delta">
+                                      <Variables>
+                                        <Variable name="Implants used" timeSlice="1" />
+                                      </Variables>
+                                      <State>both implants</State>
+                                    </Potential>
+                                  </Branch>
+                                  <Branch>
+                                    <States>
+                                      <State name="yes" />
+                                    </States>
+                                    <Potential type="Delta">
+                                      <Variables>
+                                        <Variable name="Implants used" timeSlice="1" />
+                                      </Variables>
+                                      <State>only first implant</State>
+                                    </Potential>
+                                  </Branch>
+                                </Branches>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="yes" />
+                              </States>
+                              <Potential type="Delta">
+                                <Variables>
+                                  <Variable name="Implants used" timeSlice="1" />
+                                </Variables>
+                                <State>only first implant</State>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="yes" />
+                        </States>
+                        <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="Implants used" timeSlice="1" />
+                            <Variable name="Explant 2" timeSlice="0" />
+                            <Variable name="Elective non use 2" />
+                          </Variables>
+                          <TopVariable name="Explant 2" timeSlice="0" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="no" />
+                              </States>
+                              <Potential type="Delta">
+                                <Variables>
+                                  <Variable name="Implants used" timeSlice="1" />
+                                </Variables>
+                                <State>only second implant</State>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="yes" />
+                              </States>
+                              <Potential type="Delta">
+                                <Variables>
+                                  <Variable name="Implants used" timeSlice="1" />
+                                </Variables>
+                                <State>none</State>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="only first implant" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <Variables>
+                      <Variable name="Implants used" timeSlice="1" />
+                      <Variable name="Explant 2" timeSlice="0" />
+                      <Variable name="Elective non use 2" />
+                      <Variable name="Explant 1" timeSlice="0" />
+                    </Variables>
+                    <TopVariable name="Explant 1" timeSlice="0" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="yes" />
+                        </States>
+                        <Potential type="Delta">
+                          <Variables>
+                            <Variable name="Implants used" timeSlice="1" />
+                          </Variables>
+                          <State>none</State>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="no" />
+                        </States>
+                        <Potential type="Delta">
+                          <Variables>
+                            <Variable name="Implants used" timeSlice="1" />
+                          </Variables>
+                          <State>only first implant</State>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="only second implant" />
+                  </States>
+                  <Potential type="Tree/ADD">
+                    <Variables>
+                      <Variable name="Implants used" timeSlice="1" />
+                      <Variable name="Explant 2" timeSlice="0" />
+                      <Variable name="Elective non use 2" />
+                      <Variable name="Explant 1" timeSlice="0" />
+                    </Variables>
+                    <TopVariable name="Elective non use 2" />
+                    <Branches>
+                      <Branch>
+                        <States>
+                          <State name="yes" />
+                        </States>
+                        <Potential type="Delta">
+                          <Variables>
+                            <Variable name="Implants used" timeSlice="1" />
+                          </Variables>
+                          <State>none</State>
+                        </Potential>
+                      </Branch>
+                      <Branch>
+                        <States>
+                          <State name="no" />
+                        </States>
+                        <Potential type="Tree/ADD">
+                          <Variables>
+                            <Variable name="Implants used" timeSlice="1" />
+                            <Variable name="Explant 2" timeSlice="0" />
+                            <Variable name="Explant 1" timeSlice="0" />
+                          </Variables>
+                          <TopVariable name="Explant 2" timeSlice="0" />
+                          <Branches>
+                            <Branch>
+                              <States>
+                                <State name="yes" />
+                              </States>
+                              <Potential type="Delta">
+                                <Variables>
+                                  <Variable name="Implants used" timeSlice="1" />
+                                </Variables>
+                                <State>none</State>
+                              </Potential>
+                            </Branch>
+                            <Branch>
+                              <States>
+                                <State name="no" />
+                              </States>
+                              <Potential type="Delta">
+                                <Variables>
+                                  <Variable name="Implants used" timeSlice="1" />
+                                </Variables>
+                                <State>only second implant</State>
+                              </Potential>
+                            </Branch>
+                          </Branches>
+                        </Potential>
+                      </Branch>
+                    </Branches>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+        </Branches>
       </Potential>
       <Potential type="Tree/ADD" role="conditionalProbability">
         <Comment><![CDATA[<html>
@@ -3552,6 +3938,284 @@
                 <Variable name="Explant 2" timeSlice="0" />
               </Variables>
               <State>no</State>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Delta" role="conditionalProbability">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Source: Specialists
+  </body>
+</html>]]></Comment>
+        <Variables>
+          <Variable name="Elective non use 2" />
+        </Variables>
+        <State>no</State>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Source: Bond et al. (2007)
+  </body>
+</html>]]></Comment>
+        <Variables>
+          <Variable name="External device 2 failure" timeSlice="0" />
+          <Variable name="Implants used" timeSlice="0" />
+          <Variable name="Processor 2 age" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Implants used" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="only second implant" />
+              <State name="both implants" />
+            </States>
+            <Potential type="Tree/ADD">
+              <Variables>
+                <Variable name="External device 2 failure" timeSlice="0" />
+                <Variable name="Processor 2 age" timeSlice="0" />
+              </Variables>
+              <TopVariable name="Processor 2 age" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="5" />
+                    <State name="6" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="External device 2 failure" timeSlice="0" />
+                    </Variables>
+                    <Values>0.89604 0.10396</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">10.396 89.604</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="7+" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="External device 2 failure" timeSlice="0" />
+                    </Variables>
+                    <Values>0.84 0.16</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">16.0 84.0</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="1" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="External device 2 failure" timeSlice="0" />
+                    </Variables>
+                    <Values>0.885 0.115</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">11.5 88.5</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="0" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="External device 2 failure" timeSlice="0" />
+                    </Variables>
+                    <Values>0.84 0.16</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">16.0 84.0</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="2" />
+                    <State name="3" />
+                    <State name="4" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="External device 2 failure" timeSlice="0" />
+                    </Variables>
+                    <Values>0.905 0.095</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">9.5 90.5</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="none" />
+              <State name="only first implant" />
+            </States>
+            <Potential type="Delta">
+              <Variables>
+                <Variable name="External device 2 failure" timeSlice="0" />
+              </Variables>
+              <State>no</State>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Delta" role="conditionalProbability">
+        <Variables>
+          <Variable name="Processor 2 age" timeSlice="0" />
+        </Variables>
+        <State>0</State>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Processor 2 age" timeSlice="1" />
+          <Variable name="External device 2 failure" timeSlice="0" />
+          <Variable name="Processor 2 age" timeSlice="0" />
+        </Variables>
+        <TopVariable name="External device 2 failure" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="yes" />
+            </States>
+            <Potential type="Delta">
+              <Variables>
+                <Variable name="Processor 2 age" timeSlice="1" />
+              </Variables>
+              <State>0</State>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="no" />
+            </States>
+            <Potential type="Table">
+              <Variables>
+                <Variable name="Processor 2 age" timeSlice="1" />
+                <Variable name="Processor 2 age" timeSlice="0" />
+              </Variables>
+              <Values>0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Variables>
+          <Variable name="Processor 2 age" timeSlice="1" />
+          <Variable name="External device 2 failure" timeSlice="0" />
+          <Variable name="Processor 2 age" timeSlice="0" />
+        </Variables>
+        <TopVariable name="External device 2 failure" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="yes" />
+            </States>
+            <Potential type="Delta">
+              <Variables>
+                <Variable name="Processor 2 age" timeSlice="1" />
+              </Variables>
+              <State>0</State>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="no" />
+            </States>
+            <Potential type="Table">
+              <Variables>
+                <Variable name="Processor 2 age" timeSlice="1" />
+                <Variable name="Processor 2 age" timeSlice="0" />
+              </Variables>
+              <Values>0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="utility">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Source: MED-EL
+  </body>
+</html>]]></Comment>
+        <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
+        <Variables>
+          <Variable name="External device 2 failure" timeSlice="0" />
+          <Variable name="Processor 2 age" timeSlice="0" />
+        </Variables>
+        <TopVariable name="External device 2 failure" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="no" />
+            </States>
+            <Potential type="Table">
+              <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
+              <Values>0.0</Values>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="yes" />
+            </States>
+            <Potential type="Tree/ADD">
+              <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
+              <Variables>
+                <Variable name="Processor 2 age" timeSlice="0" />
+                <Variable name="CS: Processor 2 replace" timeSlice="0" />
+              </Variables>
+              <TopVariable name="Processor 2 age" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="0" />
+                    <State name="1" />
+                    <State name="2" />
+                    <State name="3" />
+                    <State name="4" />
+                    <State name="5" />
+                    <State name="6" />
+                  </States>
+                  <Potential type="Table">
+                    <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
+                    <Values>0.0</Values>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="7+" />
+                  </States>
+                  <Potential type="Table">
+                    <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
+                    <Values>6300.0</Values>
+                    <UncertainValues>
+                      <Value distribution="Gamma-mv" name="processor2-replace">6300.0 1260.0</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+              </Branches>
             </Potential>
           </Branch>
         </Branches>
@@ -4031,6 +4695,147 @@
           </Branch>
         </Branches>
       </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Sources: Bond et al. (2007); Summerfield et al. (2010)
+  </body>
+</html>]]></Comment>
+        <Variables>
+          <Variable name="Major complic 1" timeSlice="0" />
+          <Variable name="Implants used" timeSlice="0" />
+          <Variable name="Internal device 1 age" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Implants used" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="only first implant" />
+              <State name="both implants" />
+            </States>
+            <Potential type="Tree/ADD">
+              <Variables>
+                <Variable name="Major complic 1" timeSlice="0" />
+                <Variable name="Implants used" timeSlice="0" />
+                <Variable name="Internal device 1 age" timeSlice="0" />
+              </Variables>
+              <TopVariable name="Internal device 1 age" timeSlice="0" />
+              <Branches>
+                <Branch>
+                  <States>
+                    <State name="0" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Major complic 1" timeSlice="0" />
+                    </Variables>
+                    <Values>0.959 0.041</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">4.1 95.9</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+                <Branch>
+                  <States>
+                    <State name="1+" />
+                  </States>
+                  <Potential type="Table">
+                    <Variables>
+                      <Variable name="Major complic 1" timeSlice="0" />
+                    </Variables>
+                    <Values>0.996 0.004</Values>
+                    <UncertainValues>
+                      <Value distribution="Complement">1.0</Value>
+                      <Value distribution="Beta">0.4 99.6</Value>
+                    </UncertainValues>
+                  </Potential>
+                </Branch>
+              </Branches>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="only second implant" />
+            </States>
+            <Potential type="Delta">
+              <Variables>
+                <Variable name="Major complic 1" timeSlice="0" />
+              </Variables>
+              <State>no</State>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="none" />
+            </States>
+            <Potential type="Delta">
+              <Variables>
+                <Variable name="Major complic 1" timeSlice="0" />
+              </Variables>
+              <State>no</State>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Tree/ADD" role="conditionalProbability">
+        <Comment><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    Source: Wang et al. (2014)
+  </body>
+</html>]]></Comment>
+        <Variables>
+          <Variable name="Explant 1" timeSlice="0" />
+          <Variable name="Major complic 1" timeSlice="0" />
+        </Variables>
+        <TopVariable name="Major complic 1" timeSlice="0" />
+        <Branches>
+          <Branch>
+            <States>
+              <State name="yes" />
+            </States>
+            <Potential type="Table">
+              <Variables>
+                <Variable name="Explant 1" timeSlice="0" />
+              </Variables>
+              <Values>0.9570000000000001 0.043</Values>
+              <UncertainValues>
+                <Value distribution="Complement">1.0</Value>
+                <Value distribution="Beta">4.3 95.7</Value>
+              </UncertainValues>
+            </Potential>
+          </Branch>
+          <Branch>
+            <States>
+              <State name="no" />
+            </States>
+            <Potential type="Delta">
+              <Variables>
+                <Variable name="Explant 1" timeSlice="0" />
+              </Variables>
+              <State>no</State>
+            </Potential>
+          </Branch>
+        </Branches>
+      </Potential>
+      <Potential type="Uniform" role="conditionalProbability">
+        <Variables>
+          <Variable name="Internal device 1 age" timeSlice="0" />
+        </Variables>
+      </Potential>
+      <Potential type="Table" role="conditionalProbability">
+        <Variables>
+          <Variable name="Internal device 1 age" timeSlice="1" />
+          <Variable name="Internal device 1 age" timeSlice="0" />
+        </Variables>
+        <Values>0.0 1.0 0.0 1.0</Values>
+      </Potential>
       <Potential type="Table" role="utility">
         <UtilityVariable name="CS: Surgery" />
         <Comment><![CDATA[<html>
@@ -4147,270 +4952,6 @@
           </Branch>
         </Branches>
       </Potential>
-      <Potential type="Delta" role="conditionalProbability">
-        <Variables>
-          <Variable name="Processor 2 age" timeSlice="0" />
-        </Variables>
-        <State>0</State>
-      </Potential>
-      <Potential type="Tree/ADD" role="conditionalProbability">
-        <Comment><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    Source: Bond et al. (2007)
-  </body>
-</html>]]></Comment>
-        <Variables>
-          <Variable name="External device 2 failure" timeSlice="0" />
-          <Variable name="Implants used" timeSlice="0" />
-          <Variable name="Processor 2 age" timeSlice="0" />
-        </Variables>
-        <TopVariable name="Implants used" timeSlice="0" />
-        <Branches>
-          <Branch>
-            <States>
-              <State name="only second implant" />
-              <State name="both implants" />
-            </States>
-            <Potential type="Tree/ADD">
-              <Variables>
-                <Variable name="External device 2 failure" timeSlice="0" />
-                <Variable name="Processor 2 age" timeSlice="0" />
-              </Variables>
-              <TopVariable name="Processor 2 age" timeSlice="0" />
-              <Branches>
-                <Branch>
-                  <States>
-                    <State name="5" />
-                    <State name="6" />
-                  </States>
-                  <Potential type="Table">
-                    <Variables>
-                      <Variable name="External device 2 failure" timeSlice="0" />
-                    </Variables>
-                    <Values>0.89604 0.10396</Values>
-                    <UncertainValues>
-                      <Value distribution="Complement">1.0</Value>
-                      <Value distribution="Beta">10.396 89.604</Value>
-                    </UncertainValues>
-                  </Potential>
-                </Branch>
-                <Branch>
-                  <States>
-                    <State name="7+" />
-                  </States>
-                  <Potential type="Table">
-                    <Variables>
-                      <Variable name="External device 2 failure" timeSlice="0" />
-                    </Variables>
-                    <Values>0.84 0.16</Values>
-                    <UncertainValues>
-                      <Value distribution="Complement">1.0</Value>
-                      <Value distribution="Beta">16.0 84.0</Value>
-                    </UncertainValues>
-                  </Potential>
-                </Branch>
-                <Branch>
-                  <States>
-                    <State name="1" />
-                  </States>
-                  <Potential type="Table">
-                    <Variables>
-                      <Variable name="External device 2 failure" timeSlice="0" />
-                    </Variables>
-                    <Values>0.885 0.115</Values>
-                    <UncertainValues>
-                      <Value distribution="Complement">1.0</Value>
-                      <Value distribution="Beta">11.5 88.5</Value>
-                    </UncertainValues>
-                  </Potential>
-                </Branch>
-                <Branch>
-                  <States>
-                    <State name="0" />
-                  </States>
-                  <Potential type="Table">
-                    <Variables>
-                      <Variable name="External device 2 failure" timeSlice="0" />
-                    </Variables>
-                    <Values>0.84 0.16</Values>
-                    <UncertainValues>
-                      <Value distribution="Complement">1.0</Value>
-                      <Value distribution="Beta">16.0 84.0</Value>
-                    </UncertainValues>
-                  </Potential>
-                </Branch>
-                <Branch>
-                  <States>
-                    <State name="2" />
-                    <State name="3" />
-                    <State name="4" />
-                  </States>
-                  <Potential type="Table">
-                    <Variables>
-                      <Variable name="External device 2 failure" timeSlice="0" />
-                    </Variables>
-                    <Values>0.905 0.095</Values>
-                    <UncertainValues>
-                      <Value distribution="Complement">1.0</Value>
-                      <Value distribution="Beta">9.5 90.5</Value>
-                    </UncertainValues>
-                  </Potential>
-                </Branch>
-              </Branches>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
-              <State name="none" />
-              <State name="only first implant" />
-            </States>
-            <Potential type="Delta">
-              <Variables>
-                <Variable name="External device 2 failure" timeSlice="0" />
-              </Variables>
-              <State>no</State>
-            </Potential>
-          </Branch>
-        </Branches>
-      </Potential>
-      <Potential type="Tree/ADD" role="conditionalProbability">
-        <Variables>
-          <Variable name="Processor 2 age" timeSlice="1" />
-          <Variable name="External device 2 failure" timeSlice="0" />
-          <Variable name="Processor 2 age" timeSlice="0" />
-        </Variables>
-        <TopVariable name="External device 2 failure" timeSlice="0" />
-        <Branches>
-          <Branch>
-            <States>
-              <State name="yes" />
-            </States>
-            <Potential type="Delta">
-              <Variables>
-                <Variable name="Processor 2 age" timeSlice="1" />
-              </Variables>
-              <State>0</State>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
-              <State name="no" />
-            </States>
-            <Potential type="Table">
-              <Variables>
-                <Variable name="Processor 2 age" timeSlice="1" />
-                <Variable name="Processor 2 age" timeSlice="0" />
-              </Variables>
-              <Values>0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
-            </Potential>
-          </Branch>
-        </Branches>
-      </Potential>
-      <Potential type="Tree/ADD" role="conditionalProbability">
-        <Variables>
-          <Variable name="Processor 2 age" timeSlice="1" />
-          <Variable name="External device 2 failure" timeSlice="0" />
-          <Variable name="Processor 2 age" timeSlice="0" />
-        </Variables>
-        <TopVariable name="External device 2 failure" timeSlice="0" />
-        <Branches>
-          <Branch>
-            <States>
-              <State name="yes" />
-            </States>
-            <Potential type="Delta">
-              <Variables>
-                <Variable name="Processor 2 age" timeSlice="1" />
-              </Variables>
-              <State>0</State>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
-              <State name="no" />
-            </States>
-            <Potential type="Table">
-              <Variables>
-                <Variable name="Processor 2 age" timeSlice="1" />
-                <Variable name="Processor 2 age" timeSlice="0" />
-              </Variables>
-              <Values>0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0</Values>
-            </Potential>
-          </Branch>
-        </Branches>
-      </Potential>
-      <Potential type="Tree/ADD" role="utility">
-        <Comment><![CDATA[<html>
-  <head>
-    
-  </head>
-  <body>
-    Source: MED-EL
-  </body>
-</html>]]></Comment>
-        <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
-        <Variables>
-          <Variable name="External device 2 failure" timeSlice="0" />
-          <Variable name="Processor 2 age" timeSlice="0" />
-        </Variables>
-        <TopVariable name="External device 2 failure" timeSlice="0" />
-        <Branches>
-          <Branch>
-            <States>
-              <State name="no" />
-            </States>
-            <Potential type="Table">
-              <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
-              <Values>0.0</Values>
-            </Potential>
-          </Branch>
-          <Branch>
-            <States>
-              <State name="yes" />
-            </States>
-            <Potential type="Tree/ADD">
-              <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
-              <Variables>
-                <Variable name="Processor 2 age" timeSlice="0" />
-                <Variable name="CS: Processor 2 replace" timeSlice="0" />
-              </Variables>
-              <TopVariable name="Processor 2 age" timeSlice="0" />
-              <Branches>
-                <Branch>
-                  <States>
-                    <State name="0" />
-                    <State name="1" />
-                    <State name="2" />
-                    <State name="3" />
-                    <State name="4" />
-                    <State name="5" />
-                    <State name="6" />
-                  </States>
-                  <Potential type="Table">
-                    <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
-                    <Values>0.0</Values>
-                  </Potential>
-                </Branch>
-                <Branch>
-                  <States>
-                    <State name="7+" />
-                  </States>
-                  <Potential type="Table">
-                    <UtilityVariable name="CS: Processor 2 replace" timeSlice="0" />
-                    <Values>6300.0</Values>
-                    <UncertainValues>
-                      <Value distribution="Gamma-mv" name="processor2-replace">6300.0 1260.0</Value>
-                    </UncertainValues>
-                  </Potential>
-                </Branch>
-              </Branches>
-            </Potential>
-          </Branch>
-        </Branches>
-      </Potential>
     </Potentials>
   </ProbNet>
   <InferenceOptions>
@@ -4449,10 +4990,11 @@
   </InferenceOptions>
   <Evidence>
     <EvidenceCase>
-      <Finding variable="Alive [0]" state="yes" />
       <Finding variable="Age [0]" numericValue="1.0" />
-      <Finding variable="Processor 2 age [0]" state="0" />
+      <Finding variable="Alive [0]" state="yes" />
       <Finding variable="Internal device 2 age [0]" state="0" />
+      <Finding variable="Internal device 1 age [0]" state="0" />
+      <Finding variable="Processor 2 age [0]" state="0" />
     </EvidenceCase>
   </Evidence>
 </ProbModelXML>

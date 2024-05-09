@@ -1,13 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ProbModelXML formatVersion="0.2.0">
   <ProbNet type="MID">
-    <Comment showWhenOpeningNetwork="false"><![CDATA[<<Double click to add/modify comment>>]]></Comment>
+    <Comment showWhenOpeningNetwork="false"><![CDATA[<html>
+  <head>
+    
+  </head>
+  <body>
+    <p style="margin-top: 0">
+      MID for analyzing the cost-effectiveness of the immunochemical fecal 
+      occult blood test (iFOBT) for colorectal cancer screening in Spain.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Built by Marta Lalana, Jorge L&#243;pez and F. Javier D&#237;ez in 2016.
+    </p>
+    <p style="margin-top: 0">
+      
+    </p>
+    <p style="margin-top: 0">
+      Open the properties dialog of each node to obtain additional 
+      information. See also the chapter on MIDs in <a href="http://www.openmarkov.org/docs/tutorial">OpenMarkov's 
+      tutorial</a>.
+    </p>
+  </body>
+</html>]]></Comment>
     <DecisionCriteria>
       <Criterion name="Cost" unit="€" />
       <Criterion name="Effectiveness" unit="QALY" />
     </DecisionCriteria>
     <TimeUnit unit="YEAR" Value="1.0" />
-    <Properties />
     <Variables>
       <Variable name="Do FOBT" timeSlice="0" type="finiteStates" role="chance">
         <Coordinates x="442" y="331" />
@@ -255,7 +278,7 @@
         <Criterion name="Cost" />
       </Variable>
       <Variable name="Screening policy" type="finiteStates" role="decision">
-        <Coordinates x="95" y="276" />
+        <Coordinates x="113" y="305" />
         <States>
           <State name="ImChem - start at 60" />
           <State name="ImChem - start at 50" />
@@ -263,7 +286,7 @@
         </States>
       </Variable>
       <Variable name="Time since last FOB test" timeSlice="1" type="finiteStates" role="chance">
-        <Coordinates x="891" y="202" />
+        <Coordinates x="917" y="201" />
         <States>
           <State name="never done" />
           <State name="1 yr" />
@@ -2493,11 +2516,11 @@
   </InferenceOptions>
   <Evidence>
     <EvidenceCase>
-      <Finding variable="State [0]" state="normal epithelium" />
-      <Finding variable="CRC stage [0]" state="none" />
       <Finding variable="Age [0]" numericValue="30.0" />
       <Finding variable="Time since last FOB test [0]" state="never done" />
       <Finding variable="Time since colonoscopy [0]" state="never done" />
+      <Finding variable="CRC stage [0]" state="none" />
+      <Finding variable="State [0]" state="normal epithelium" />
     </EvidenceCase>
   </Evidence>
 </ProbModelXML>

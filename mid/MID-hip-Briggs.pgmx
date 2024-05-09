@@ -7,8 +7,7 @@
   </head>
   <body>
     <p style="margin-top: 0">
-      MID for analyzing the cost-effectiveness of a new type of hip 
-      prosthesis.
+      MID for analyzing the cost-effectiveness of a new type of hip prosthesis.
     </p>
     <p style="margin-top: 0">
       
@@ -42,11 +41,7 @@
       Oxford University Press, 2006
     </p>
     <p style="margin-top: 0">
-      <a href="http://www.herc.ox.ac.uk/pubs/books/material_modelling">http://www.herc.ox.ac.uk/pubs/books/material_modelling</a>, 
-      exercise 5.7, or
-    </p>
-    <p style="margin-top: 0">
-      <a href="http://www.herc.ox.ac.uk/pubs/books/decision/Ex57sol">http://www.herc.ox.ac.uk/pubs/books/decision/Ex57sol</a>.
+      <a href="https://www.herc.ox.ac.uk/downloads/supporting-material-for-decision-modelling-for-health-economic-evaluation/ex57sol.xls" cr="true">https://www.herc.ox.ac.uk/downloads/supporting-material-for-decision-modelling-for-health-economic-evaluation/ex57sol.xls</a>
     </p>
     <p style="margin-top: 0">
       
@@ -72,7 +67,6 @@
       <Criterion name="effectiveness" unit="QALY" />
     </DecisionCriteria>
     <TimeUnit unit="YEAR" Value="1.0" />
-    <AdditionalProperties />
     <Variables>
       <Variable name="State" timeSlice="0" type="finiteStates" role="chance">
         <Comment><![CDATA[<html>
@@ -248,7 +242,7 @@
         <Precision>0.01</Precision>
         <Criterion name="cost" />
       </Variable>
-      <Variable name="QoL" timeSlice="0" type="numeric" role="utility">
+      <Variable name="Eff" timeSlice="0" type="numeric" role="utility">
         <Coordinates x="213" y="379" />
         <Unit />
         <Precision>0.01</Precision>
@@ -264,7 +258,7 @@
     <Links>
       <Link directed="true">
         <Variable name="State" timeSlice="0" />
-        <Variable name="QoL" timeSlice="0" />
+        <Variable name="Eff" timeSlice="0" />
       </Link>
       <Link directed="true">
         <Variable name="State" timeSlice="0" />
@@ -801,7 +795,7 @@
         </UncertainValues>
       </Potential>
       <Potential type="Table" role="utility">
-        <UtilityVariable name="QoL" timeSlice="0" />
+        <UtilityVariable name="Eff" timeSlice="0" />
         <Variables>
           <Variable name="State" timeSlice="0" />
         </Variables>
